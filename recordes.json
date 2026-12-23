@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "tema": "Corpo humano e figuras incríveis",
+    "nome": "Qual era a altura de Robert Wadlow, o homem mais alto já registrado?",
+    "descricao": "O americano ficou conhecido como o Gigante de Alton, sua cidade natal.",
+    "valor": 272.0,
+    "casas": 0,
+    "unidade": "cm",
+    "imagem": "recorde-01.jpg"
+  },
+  {
+    "id": 2,
+    "tema": "Corpo humano e figuras incríveis",
+    "nome": "Qual é a altura de Sultan Kösen, recordista entre os homens vivos?",
+    "descricao": "O agricultor turco teve a altura oficial medida pelo Guinness.",
+    "valor": 251.0,
+    "casas": 0,
+    "unidade": "cm",
+    "imagem": "recorde-02.jpg"
+  },
+  {
+    "id": 3,
+    "tema": "Corpo humano e figuras incríveis",
+    "nome": "Qual era a altura de Chandra Dangi, o homem mais baixo já medido?",
+    "descricao": "O nepalês já era idoso quando sua estatura foi oficialmente reconhecida.",
+    "valor": 54.6,
+    "casas": 1,
+    "unidade": "cm",
+    "imagem": "recorde-03.jpg"
+  },
+  {
+    "id": 4,
+    "tema": "Corpo humano e figuras incríveis",
+    "nome": "Qual é a altura de Jyoti Amge, a mulher viva mais baixa?",
+    "descricao": "A atriz indiana recebeu o reconhecimento do Guinness ao atingir a maioridade.",
+    "valor": 62.8,
+    "casas": 1,
+    "unidade": "cm",
+    "imagem": "recorde-04.jpg"
+  },
+  {
+    "id": 5,
+    "tema": "Corpo humano e figuras incríveis",
+    "nome": "Com quantos anos morreu Jeanne Calment?",
+    "descricao": "A francesa viveu em Arles e detém o recorde de longevidade humana documentada.",
+    "valor": 122.0,
+    "casas": 0,
+    "unidade": "anos",
+    "imagem": "recorde-05.jpg"
+  },
+  {
+    "id": 6,
+    "tema": "Corpo humano e figuras incríveis",
+    "nome": "Com quantos anos morreu Jiroemon Kimura?",
+    "descricao": "O japonês trabalhou nos correios e se tornou o homem mais longevo já registrado.",
+    "valor": 116.0,
+    "casas": 0,
+    "unidade": "anos",
+    "imagem": "recorde-06.jpg"
+  },
+  {
+    "id": 7,
+    "tema": "Corpo humano e figuras incríveis",
+    "nome": "Quanto mediam, juntas, as unhas das mãos de Lee Redmond?",
+    "descricao": "A americana cultivou as unhas por décadas. Some os comprimentos de todos os dedos.",
+    "valor": 8.65,
+    "casas": 2,
+    "unidade": "m",
+    "imagem": "recorde-07.jpg"
+  },
+  {
+    "id": 8,
+    "tema": "Corpo humano e figuras incríveis",
+    "nome": "Quanto media o cabelo de Xie Qiuping?",
+    "descricao": "A chinesa deixou o cabelo crescer desde a adolescência. Vale a medição oficial de 2004.",
+    "valor": 5.62,
+    "casas": 2,
+    "unidade": "m",
+    "imagem": "recorde-08.jpg"
+  },
+  {
+    "id": 9,
+    "tema": "Corpo humano e figuras incríveis",
+    "nome": "Quanto media o bigode de Ram Singh Chauhan?",
+    "descricao": "O indiano apresentou o bigode recordista em um programa de televisão na Itália.",
+    "valor": 4.29,
+    "casas": 2,
+    "unidade": "m",
+    "imagem": "recorde-09.jpg"
+  },
+  {
+    "id": 10,
+    "tema": "Corpo humano e figuras incríveis",
+    "nome": "Quanto media o nariz de Mehmet Özyürek?",
+    "descricao": "O recorde do turco considerou a distância da base até a ponta do nariz.",
+    "valor": 8.8,
+    "casas": 1,
+    "unidade": "cm",
+    "imagem": "recorde-10.jpg"
+  },
+  {
+    "id": 11,
+    "tema": "Corpo humano e figuras incríveis",
+    "nome": "Qual era a largura da boca de Francisco Domingo Joaquim?",
+    "descricao": "O angolano demonstrou sua elasticidade encaixando uma lata de refrigerante na boca.",
+    "valor": 17.0,
+    "casas": 0,
+    "unidade": "cm",
+    "imagem": "recorde-11.jpg"
+  },
+  {
+    "id": 12,
+    "tema": "Corpo humano e figuras incríveis",
+    "nome": "Quantas vezes Roy Sullivan sobreviveu a um raio?",
+    "descricao": "O guarda florestal americano trabalhava no Parque Nacional de Shenandoah.",
+    "valor": 7.0,
+    "casas": 0,
+    "unidade": "vezes",
+    "imagem": "recorde-12.jpg"
+  },
+  {
+    "id": 13,
+    "tema": "Corpo humano e figuras incríveis",
+    "nome": "Por quantas horas Randy Gardner ficou sem dormir?",
+    "descricao": "O episódio ocorreu em um experimento escolar na Califórnia na década de 1960.",
+    "valor": 264.0,
+    "casas": 0,
+    "unidade": "h",
+    "imagem": "recorde-13.jpg"
+  },
+  {
+    "id": 14,
+    "tema": "Animais e natureza",
+    "nome": "Qual era a altura do dogue alemão Zeus?",
+    "descricao": "O cão recordista de Michigan foi medido do chão até a cernelha, na altura dos ombros.",
+    "valor": 111.8,
+    "casas": 1,
+    "unidade": "cm",
+    "imagem": "recorde-14.jpg"
+  },
+  {
+    "id": 15,
+    "tema": "Animais e natureza",
+    "nome": "Quanto media o gato Stewie, do nariz à ponta da cauda?",
+    "descricao": "O Maine Coon americano ficou conhecido pelo extraordinário comprimento do corpo.",
+    "valor": 123.0,
+    "casas": 0,
+    "unidade": "cm",
+    "imagem": "recorde-15.jpg"
+  },
+  {
+    "id": 16,
+    "tema": "Animais e natureza",
+    "nome": "Quanto media Medusa, a píton recordista em cativeiro?",
+    "descricao": "A píton-reticulada vivia em Kansas City, nos Estados Unidos.",
+    "valor": 7.67,
+    "casas": 2,
+    "unidade": "m",
+    "imagem": "recorde-16.jpg"
+  },
+  {
+    "id": 17,
+    "tema": "Animais e natureza",
+    "nome": "Qual era a altura da árvore Hyperion na medição de 2019?",
+    "descricao": "Esta sequoia cresce na Califórnia. Dê o valor em metros inteiros.",
+    "valor": 116.0,
+    "casas": 0,
+    "unidade": "m",
+    "imagem": "recorde-17.jpg"
+  },
+  {
+    "id": 18,
+    "tema": "Animais e natureza",
+    "nome": "Qual a menor temperatura do ar registrada em uma estação terrestre?",
+    "descricao": "O registro ocorreu na estação Vostok, na Antártida. Use o sinal de menos.",
+    "valor": -89.2,
+    "casas": 1,
+    "unidade": "°C",
+    "imagem": "recorde-18.png"
+  },
+  {
+    "id": 19,
+    "tema": "Animais e natureza",
+    "nome": "Qual a maior temperatura do ar oficialmente reconhecida?",
+    "descricao": "O registro histórico foi feito no Vale da Morte, na Califórnia.",
+    "valor": 56.7,
+    "casas": 1,
+    "unidade": "°C",
+    "imagem": "recorde-19.jpg"
+  },
+  {
+    "id": 20,
+    "tema": "Animais e natureza",
+    "nome": "Qual a altura total do Salto Ángel?",
+    "descricao": "A cachoeira venezuelana despenca do alto de uma montanha de topo plano.",
+    "valor": 979.0,
+    "casas": 0,
+    "unidade": "m",
+    "imagem": "recorde-20.jpg"
+  },
+  {
+    "id": 21,
+    "tema": "Construções e máquinas",
+    "nome": "Qual a altura do Burj Khalifa?",
+    "descricao": "O arranha-céu de Dubai tem uma longa agulha no topo da estrutura.",
+    "valor": 828.0,
+    "casas": 0,
+    "unidade": "m",
+    "imagem": "recorde-21.jpg"
+  },
+  {
+    "id": 22,
+    "tema": "Construções e máquinas",
+    "nome": "Qual o comprimento da ponte Danyang–Kunshan?",
+    "descricao": "O viaduto chinês faz parte da linha ferroviária entre Pequim e Xangai. Use quilômetros inteiros.",
+    "valor": 164.0,
+    "casas": 0,
+    "unidade": "km",
+    "imagem": "recorde-22.jpg"
+  },
+  {
+    "id": 23,
+    "tema": "Construções e máquinas",
+    "nome": "Qual o comprimento do túnel de base de São Gotardo?",
+    "descricao": "A ferrovia passa sob os Alpes suíços. Responda em quilômetros inteiros.",
+    "valor": 57.0,
+    "casas": 0,
+    "unidade": "km",
+    "imagem": "recorde-23.jpg"
+  },
+  {
+    "id": 24,
+    "tema": "Construções e máquinas",
+    "nome": "Qual velocidade marcou o recorde terrestre do ThrustSSC?",
+    "descricao": "O carro supersônico britânico fez a prova no deserto de Black Rock, em Nevada.",
+    "valor": 1228.0,
+    "casas": 0,
+    "unidade": "km/h",
+    "imagem": "recorde-24.jpg"
+  },
+  {
+    "id": 25,
+    "tema": "Construções e máquinas",
+    "nome": "Quantos minutos durou o voo recorde do Concorde de Nova York a Londres?",
+    "descricao": "O jato comercial supersônico cruzou o Atlântico nessa rota em 1996.",
+    "valor": 173.0,
+    "casas": 0,
+    "unidade": "min",
+    "imagem": "recorde-25.jpg"
+  },
+  {
+    "id": 26,
+    "tema": "Espaço e exploração",
+    "nome": "Quantos dias seguidos Valeri Polyakov passou no espaço?",
+    "descricao": "O médico e cosmonauta russo viveu na estação Mir em uma única missão.",
+    "valor": 437.0,
+    "casas": 0,
+    "unidade": "dias",
+    "imagem": "recorde-26.jpg"
+  },
+  {
+    "id": 27,
+    "tema": "Espaço e exploração",
+    "nome": "De que altitude Alan Eustace saltou em 2014?",
+    "descricao": "Um balão levou o paraquedista até a estratosfera sobre o Novo México.",
+    "valor": 41419.0,
+    "casas": 0,
+    "unidade": "m",
+    "imagem": "recorde-27.jpg"
+  },
+  {
+    "id": 28,
+    "tema": "Espaço e exploração",
+    "nome": "A que profundidade chegou o batiscafo Trieste em 1960?",
+    "descricao": "Considere a medida revisada do mergulho na Fossa das Marianas.",
+    "valor": 10916.0,
+    "casas": 0,
+    "unidade": "m",
+    "imagem": "recorde-28.jpg"
+  },
+  {
+    "id": 29,
+    "tema": "Atletismo",
+    "nome": "Qual o tempo do recorde de Usain Bolt nos 100 m?",
+    "descricao": "O jamaicano alcançou a marca na final do Mundial de Berlim, em 2009.",
+    "valor": 9.58,
+    "casas": 2,
+    "unidade": "s",
+    "imagem": "recorde-29.jpg"
+  },
+  {
+    "id": 30,
+    "tema": "Atletismo",
+    "nome": "Qual o tempo do recorde de Usain Bolt nos 200 m?",
+    "descricao": "Na mesma competição em Berlim, Bolt também brilhou na prova que começa na curva.",
+    "valor": 19.19,
+    "casas": 2,
+    "unidade": "s",
+    "imagem": "recorde-30.jpg"
+  },
+  {
+    "id": 31,
+    "tema": "Atletismo",
+    "nome": "Qual o tempo recorde de Florence Griffith-Joyner nos 100 m?",
+    "descricao": "A velocista americana estabeleceu a marca em Indianápolis, em 1988.",
+    "valor": 10.49,
+    "casas": 2,
+    "unidade": "s",
+    "imagem": "recorde-31.jpg"
+  },
+  {
+    "id": 32,
+    "tema": "Atletismo",
+    "nome": "Qual a altura do salto recorde de Javier Sotomayor?",
+    "descricao": "O atleta cubano superou o sarrafo em Salamanca, na Espanha.",
+    "valor": 2.45,
+    "casas": 2,
+    "unidade": "m",
+    "imagem": "recorde-32.jpg"
+  },
+  {
+    "id": 33,
+    "tema": "Atletismo",
+    "nome": "Quanto Mike Powell saltou em distância no recorde mundial?",
+    "descricao": "A marca surgiu em um duelo com Carl Lewis no Mundial de Tóquio.",
+    "valor": 8.95,
+    "casas": 2,
+    "unidade": "m",
+    "imagem": "recorde-33.png"
+  },
+  {
+    "id": 34,
+    "tema": "Atletismo",
+    "nome": "Quanto Bob Beamon saltou em distância na Olimpíada de 1968?",
+    "descricao": "O salto aconteceu na altitude da Cidade do México.",
+    "valor": 8.9,
+    "casas": 2,
+    "unidade": "m",
+    "imagem": "recorde-34.jpg"
+  },
+  {
+    "id": 35,
+    "tema": "Atletismo",
+    "nome": "A que distância Jan Železný lançou o dardo em seu recorde?",
+    "descricao": "O atleta tcheco fez o lançamento em Jena, na Alemanha, em 1996.",
+    "valor": 98.48,
+    "casas": 2,
+    "unidade": "m",
+    "imagem": "recorde-35.jpg"
+  },
+  {
+    "id": 36,
+    "tema": "Atletismo",
+    "nome": "Em quantos segundos El Guerrouj correu os 1.500 m?",
+    "descricao": "O marroquino estabeleceu o recorde em Roma. Responda em segundos inteiros.",
+    "valor": 206.0,
+    "casas": 0,
+    "unidade": "s",
+    "imagem": "recorde-36.jpg"
+  },
+  {
+    "id": 37,
+    "tema": "Atletismo",
+    "nome": "Quantas vezes Sergey Bubka bateu o recorde mundial do salto com vara?",
+    "descricao": "Conte as marcas obtidas em pistas cobertas e ao ar livre.",
+    "valor": 35.0,
+    "casas": 0,
+    "unidade": "vezes",
+    "imagem": "recorde-37.jpg"
+  },
+  {
+    "id": 38,
+    "tema": "Atletismo",
+    "nome": "Quantas vezes Yelena Isinbayeva bateu o recorde mundial do salto com vara?",
+    "descricao": "A russa acumulou marcas em competições de pista coberta e ao ar livre.",
+    "valor": 28.0,
+    "casas": 0,
+    "unidade": "vezes",
+    "imagem": "recorde-38.jpg"
+  },
+  {
+    "id": 39,
+    "tema": "Olimpíadas e natação",
+    "nome": "Quantos ouros olímpicos Michael Phelps conquistou?",
+    "descricao": "Some as vitórias em provas individuais e revezamentos.",
+    "valor": 23.0,
+    "casas": 0,
+    "unidade": "ouros",
+    "imagem": "recorde-39.jpg"
+  },
+  {
+    "id": 40,
+    "tema": "Olimpíadas e natação",
+    "nome": "Quantas medalhas olímpicas Michael Phelps ganhou no total?",
+    "descricao": "Inclua ouro, prata e bronze ao longo da carreira do nadador.",
+    "valor": 28.0,
+    "casas": 0,
+    "unidade": "medalhas",
+    "imagem": "recorde-40.jpg"
+  },
+  {
+    "id": 41,
+    "tema": "Olimpíadas e natação",
+    "nome": "Quantos ouros Michael Phelps ganhou só em Pequim 2008?",
+    "descricao": "Naquela edição, o americano venceu todas as provas de que participou.",
+    "valor": 8.0,
+    "casas": 0,
+    "unidade": "ouros",
+    "imagem": "recorde-41.jpg"
+  },
+  {
+    "id": 42,
+    "tema": "Olimpíadas e natação",
+    "nome": "Quantas medalhas olímpicas Rebeca Andrade conquistou até Paris 2024?",
+    "descricao": "Some as conquistas da ginasta brasileira em Tóquio e Paris.",
+    "valor": 6.0,
+    "casas": 0,
+    "unidade": "medalhas",
+    "imagem": "recorde-42.jpg"
+  },
+  {
+    "id": 43,
+    "tema": "Olimpíadas e natação",
+    "nome": "Quantos pontos Oscar Schmidt somou em Olimpíadas?",
+    "descricao": "O Mão Santa defendeu o Brasil em cinco edições dos Jogos.",
+    "valor": 1093.0,
+    "casas": 0,
+    "unidade": "pontos",
+    "imagem": "recorde-43.jpg"
+  },
+  {
+    "id": 44,
+    "tema": "Olimpíadas e natação",
+    "nome": "Qual foi o máximo de pontos de Oscar Schmidt em um jogo olímpico?",
+    "descricao": "A atuação aconteceu contra a Espanha, em Seul, em 1988.",
+    "valor": 55.0,
+    "casas": 0,
+    "unidade": "pontos",
+    "imagem": "recorde-44.jpg"
+  },
+  {
+    "id": 45,
+    "tema": "Outros esportes",
+    "nome": "Quantos pontos Wilt Chamberlain fez em um único jogo da NBA?",
+    "descricao": "A partida contra o New York Knicks foi disputada em Hershey, em 1962.",
+    "valor": 100.0,
+    "casas": 0,
+    "unidade": "pontos",
+    "imagem": "recorde-45.jpg"
+  },
+  {
+    "id": 46,
+    "tema": "Outros esportes",
+    "nome": "Quantos minutos durou a partida entre Isner e Mahut?",
+    "descricao": "O duelo de Wimbledon começou em um dia e terminou dois dias depois. Conte apenas o tempo de jogo.",
+    "valor": 665.0,
+    "casas": 0,
+    "unidade": "min",
+    "imagem": "recorde-46.jpg"
+  },
+  {
+    "id": 47,
+    "tema": "Outros esportes",
+    "nome": "Quantos títulos de Roland Garros Rafael Nadal ganhou?",
+    "descricao": "Considere os troféus de simples do espanhol no saibro parisiense.",
+    "valor": 14.0,
+    "casas": 0,
+    "unidade": "títulos",
+    "imagem": "recorde-47.jpg"
+  },
+  {
+    "id": 48,
+    "tema": "Outros esportes",
+    "nome": "Quantos títulos de simples Martina Navratilova ganhou em Wimbledon?",
+    "descricao": "Conte apenas as conquistas individuais na grama londrina.",
+    "valor": 9.0,
+    "casas": 0,
+    "unidade": "títulos",
+    "imagem": "recorde-48.jpg"
+  },
+  {
+    "id": 49,
+    "tema": "Outros esportes",
+    "nome": "Quantos títulos de simples Roger Federer ganhou em Wimbledon?",
+    "descricao": "O suíço venceu sua primeira final nesse torneio em 2003.",
+    "valor": 8.0,
+    "casas": 0,
+    "unidade": "títulos",
+    "imagem": "recorde-49.jpg"
+  },
+  {
+    "id": 50,
+    "tema": "Outros esportes",
+    "nome": "Quantas vezes Ayrton Senna venceu o GP de Mônaco?",
+    "descricao": "O circuito de rua de Monte Carlo foi palco de algumas das vitórias mais famosas do brasileiro.",
+    "valor": 6.0,
+    "casas": 0,
+    "unidade": "vitórias",
+    "imagem": "recorde-50.jpg"
+  },
+  {
+    "id": 51,
+    "tema": "Outros esportes",
+    "nome": "Quantos títulos mundiais de F1 Michael Schumacher ganhou?",
+    "descricao": "Some os campeonatos de pilotos conquistados pela Benetton e pela Ferrari.",
+    "valor": 7.0,
+    "casas": 0,
+    "unidade": "títulos",
+    "imagem": "recorde-51.jpg"
+  },
+  {
+    "id": 52,
+    "tema": "Outros esportes",
+    "nome": "Quantos títulos mundiais de surfe Kelly Slater conquistou?",
+    "descricao": "O americano marcou diferentes gerações do circuito profissional.",
+    "valor": 11.0,
+    "casas": 0,
+    "unidade": "títulos",
+    "imagem": "recorde-52.jpg"
+  },
+  {
+    "id": 53,
+    "tema": "Outros esportes",
+    "nome": "Quantos pontos Wayne Gretzky somou na temporada regular da NHL?",
+    "descricao": "Some os gols e as assistências na carreira, sem contar os playoffs.",
+    "valor": 2857.0,
+    "casas": 0,
+    "unidade": "pontos",
+    "imagem": "recorde-53.jpg"
+  },
+  {
+    "id": 54,
+    "tema": "Outros esportes",
+    "nome": "Quantas corridas Brian Lara fez em seu turno recorde no críquete de Test?",
+    "descricao": "A atuação pelas Índias Ocidentais ocorreu contra a Inglaterra em Antígua.",
+    "valor": 400.0,
+    "casas": 0,
+    "unidade": "corridas",
+    "imagem": "recorde-54.jpg"
+  },
+  {
+    "id": 55,
+    "tema": "Cultura pop",
+    "nome": "Quantos Oscars competitivos Walt Disney ganhou?",
+    "descricao": "Exclua os prêmios honorários recebidos pelo produtor americano.",
+    "valor": 22.0,
+    "casas": 0,
+    "unidade": "Oscars",
+    "imagem": "recorde-55.jpg"
+  },
+  {
+    "id": 56,
+    "tema": "Cultura pop",
+    "nome": "Quantos Oscars o filme Ben-Hur de 1959 ganhou?",
+    "descricao": "O épico ficou marcado pela corrida de quadrigas. Conte apenas as vitórias.",
+    "valor": 11.0,
+    "casas": 0,
+    "unidade": "Oscars",
+    "imagem": "recorde-56.jpg"
+  },
+  {
+    "id": 57,
+    "tema": "Cultura pop",
+    "nome": "Quantos Grammys Beyoncé acumulava após a cerimônia de 2025?",
+    "descricao": "Inclua os prêmios conquistados em grupo e na carreira solo até aquela edição.",
+    "valor": 35.0,
+    "casas": 0,
+    "unidade": "Grammys",
+    "imagem": "recorde-57.jpg"
+  },
+  {
+    "id": 58,
+    "tema": "Cultura pop",
+    "nome": "Quantos episódios teve a novela Redenção?",
+    "descricao": "A longa produção da TV Excelsior foi exibida na década de 1960.",
+    "valor": 596.0,
+    "casas": 0,
+    "unidade": "episódios",
+    "imagem": "recorde-58.jpg"
+  },
+  {
+    "id": 59,
+    "tema": "Cultura pop",
+    "nome": "Quantos anos se passaram da estreia de Chaves no SBT em 1984 até sua saída em 2020?",
+    "descricao": "A série mexicana ficou conhecida no Brasil pelas histórias em torno do pátio de uma vila.",
+    "valor": 36.0,
+    "casas": 0,
+    "unidade": "anos",
+    "imagem": "recorde-59.jpg"
+  },
+  {
+    "id": 60,
+    "tema": "Cultura pop",
+    "nome": "Quantos filhos teve a russa citada pelo Guinness como a mãe mais prolífica?",
+    "descricao": "O relato histórico atribuído à família Vassilyev inclui vários partos múltiplos.",
+    "valor": 69.0,
+    "casas": 0,
+    "unidade": "filhos",
+    "imagem": "recorde-60.jpg"
+  }
+]

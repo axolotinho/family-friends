@@ -1,0 +1,4 @@
+Coloque as suas imagens aqui. Exemplo: minha-monalisa.jpg
+Em leilao.json, altere o campo do item para "imagem": "minha-monalisa.jpg".
+Use nomes simples com letras, números, hífen e sublinhado e a extensão .png, .jpg, .jpeg, .webp ou .avif.
+Salve antes da próxima partida. Sem recompilar. Para voltar à imagem da Mona Lisa use "imagem": "lote-01.jpg".

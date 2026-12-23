@@ -1,0 +1,697 @@
+import BeatFrame from "./BeatFrame";
+import { useState, useEffect } from "react";
+import { QRCodeSVG } from "qrcode.react";
+import {
+  Gavel,
+  Film,
+  Trophy,
+  Car,
+  Sparkles,
+  Clapperboard,
+  Landmark,
+  ShoppingCart,
+  Gem,
+  Monitor,
+  PawPrint,
+  Music2,
+  X,
+} from "lucide-react";
+import "./games.css";
+const topics = [
+  "Misturado",
+  "Arte e história",
+  "Mercado",
+  "Luxo",
+  "Eletrônicos",
+  "Animais",
+  "Música",
+  "Carros",
+  "Beleza",
+];
+const isAge = (g) => g.kind === "age";
+const title = (g) =>
+  ({
+    movies: "Cinéfilo",
+    records: "Recordes",
+    age: "Etarismo",
+    auction: "Leilão",
+  })[g.kind];
+const quiz = (g) => g.kind !== "auction";
+const answer = (g, value) => {
+  if (g.kind === "records")
+    return (
+      value.toLocaleString("pt-BR", {
+        minimumFractionDigits:
+          g.phase === "result" && value === g.price ? g.digits || 0 : 0,
+        maximumFractionDigits: 2,
+      }) +
+      " " +
+      g.unit
+    );
+  if (g.kind === "movies") return String(value);
+  return isAge(g) ? value + " anos" : cash(value);
+};
+const cash = (n) =>
+  n.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+const QR = ({ link }) => (
+  <a className="scan" href={link} target="_blank" rel="noreferrer">
+    <QRCodeSVG value={link} level="M" size={340} fgColor="#111111" />
+  </a>
+);
+export function RequestQR({ link }) {
+  return (
+    <section className="cornerQR">
+      <QR link={link} />
+      <b>Peça uma música</b>
+    </section>
+  );
+}
+function Art({ item }) {
+  const [broken, set] = useState(false);
+  return (
+    <div className="art">
+      {item.imagem && !broken ? (
+        <img
+          key={item.imagem}
+          src={"/imagens/" + encodeURIComponent(item.imagem)}
+          alt={item.nome}
+          style={{ "--face": item.foco, "--zoom": item.zoom || 1 }}
+          onError={() => set(true)}
+        />
+      ) : (
+        <b>{item.nome}</b>
+      )}
+    </div>
+  );
+}
+function Scores({ people }) {
+  const sorted = [...people].sort((a, b) => b.score - a.score);
+  return (
+    <div className="scores">
+      {sorted.map((p) => (
+        <div key={p.id}>
+          <b>{1 + sorted.findIndex((x) => x.score === p.score)}º</b> {p.name}{" "}
+          <strong>{p.score} pt</strong>
+        </div>
+      ))}
+    </div>
+  );
+}
+function clock(g) {
+  return g.remaining == null ? "Sem limite" : g.remaining + " s";
+}
+function BidStrip({ bids, g }) {
+  const [page, change] = useState(0);
+  const pages = Math.ceil(bids.length / 4);
+  useEffect(() => {
+    change(0);
+    if (pages > 1) {
+      const timer = setInterval(() => change((p) => (p + 1) % pages), 3000);
+      return () => clearInterval(timer);
+    }
+  }, [bids.length, pages]);
+  return (
+    <div className="bids">
+      {bids.slice(page * 4, page * 4 + 4).map((p) => (
+        <div
+          className={g.winners?.includes(p.name) ? "won" : ""}
+          key={p.id + g.roundId}
+        >
+          <span>{p.name}</span>
+          {quiz(g) && g.phase === "bid" ? "✓" : answer(g, p.bid / 100)}
+        </div>
+      ))}
+    </div>
+  );
+}
+export function Board({ g, owner, url, tempo }) {
+  const { phase, item, people, rank, round, total } = g;
+  const age = quiz(g);
+  const theme =
+    g.kind === "movies"
+      ? 10
+      : g.kind === "records"
+        ? 11
+        : age && g.kind === "age"
+          ? 9
+          : topics.indexOf(item?.tema);
+  const Motif = [
+    Gavel,
+    Landmark,
+    ShoppingCart,
+    Gem,
+    Monitor,
+    PawPrint,
+    Music2,
+    Car,
+    Sparkles,
+    Clapperboard,
+    Film,
+    Trophy,
+  ][Math.max(0, theme)];
+  const bids = people.filter((p) => p.bid != null).sort((a, b) => b.at - a.at);
+  return (
+    <section className={"board theme" + theme}>
+      <div className="texture">
+        {Array.from({ length: 100 }, (_, i) => (
+          <Motif key={i} />
+        ))}
+      </div>
+      <BeatFrame tempo={tempo} />
+      {phase === "waiting" ? (
+        <h1>Aguardando o sinal do {owner}</h1>
+      ) : phase === "lobby" ? (
+        <div className="inviteTV">
+          <div className="eyebrow">
+            {g.kind === "movies"
+              ? "Adivinhe o ano de lançamento"
+              : g.kind === "records"
+                ? "Qual é a marca?"
+                : age
+                  ? "Adivinhe a idade de hoje"
+                  : "Descubra o valor disso"}
+          </div>
+          <h1>{title(g)}</h1>
+          <section className="cornerQR">
+            <QR link={url("play", g.code)} />
+            <b>Entre no jogo</b>
+          </section>
+          <b>{people.length} na sala</b>
+          <p>
+            {g.theme} · {total} rodada{total === 1 ? "" : "s"} ·{" "}
+            {g.seconds ? g.seconds + " s" : "Sem limite"}
+          </p>
+        </div>
+      ) : phase === "final" ? (
+        <div className="final">
+          <Motif size={54} />
+          <h1>{rank ? "Placar final" : "Fim da partida"}</h1>
+          {rank && <Scores people={people} />}
+        </div>
+      ) : (
+        <div className="lot">
+          <div className="eyebrow">
+            {item.tema} · {round} / {total} ·{" "}
+            {phase === "bid"
+              ? clock(g)
+              : age
+                ? "Resultado"
+                : bids.length
+                  ? "Vendido!"
+                  : "Encerrado"}
+          </div>
+          <div className="showcase">
+            <Art key={item.id} item={item} />
+            <div className="clue">
+              <h1>{item.nome}</h1>
+              <p>
+                {isAge(g)
+                  ? phase === "result"
+                    ? "Nascimento em " + g.born.split("-").reverse().join("/")
+                    : "Quantos anos tem hoje?"
+                  : item.descricao}
+              </p>
+              {phase === "result" ? (
+                <>
+                  <strong>{answer(g, g.price)}</strong>
+                  <b>
+                    {g.limit && bids.length && !g.winners.length
+                      ? "Todos estouraram"
+                      : g.winners.length
+                        ? "★ " + g.winners.join(" e ")
+                        : age
+                          ? "Sem palpites"
+                          : "Sem lances"}
+                  </b>
+                </>
+              ) : (
+                <b>
+                  {bids.length} de {people.length} {age ? "palpites" : "lances"}
+                </b>
+              )}
+              {g.kind === "movies" ? (
+                <small>Em que ano o filme estreou?</small>
+              ) : g.kind === "records" ? (
+                <small>
+                  Responda em {g.unit} ·{" "}
+                  {g.limit
+                    ? "Só vale até a marca, inclusive."
+                    : "Vence o palpite mais próximo."}
+                </small>
+              ) : age ? (
+                <small>
+                  {phase === "result"
+                    ? "A menor diferença vence."
+                    : "A foto pode ser antiga. Os palpites só aparecem no fim."}
+                </small>
+              ) : (
+                <small>
+                  Valor de referência do jogo{" "}
+                  {theme === 1 ? "· estimativa fictícia" : ""}
+                </small>
+              )}
+            </div>
+          </div>
+          <BidStrip bids={bids} g={g} />
+        </div>
+      )}
+    </section>
+  );
+}
+export function Games({ g, send, url }) {
+  const act = (a, v) => send("game:" + a, v);
+  if (!g)
+    return (
+      <div className="gameMenu">
+        <h2>Jogos</h2>
+        <p>A música continua enquanto vocês jogam.</p>
+        <button onClick={() => act("games")}>Iniciar jogos na TV</button>
+      </div>
+    );
+  const { phase, people, rank, round, total } = g;
+  const age = quiz(g);
+  const host = people.find((p) => p.id === "host");
+  const option = (key, label, values) => (
+    <label>
+      {label}
+      <select
+        value={g[key]}
+        onChange={(e) =>
+          act("setup", {
+            [key]: key === "theme" ? e.target.value : +e.target.value,
+          })
+        }
+      >
+        {values.map((n) => (
+          <option value={n} key={n}>
+            {key === "seconds" ? (n ? n + " segundos" : "Sem limite") : n}
+          </option>
+        ))}
+      </select>
+    </label>
+  );
+  return (
+    <div className="gameMenu">
+      {phase === "waiting" ? (
+        <>
+          <h2>Biblioteca de jogos</h2>
+          <button className="library" onClick={() => act("movies")}>
+            <Film size={35} />
+            <span>
+              Cinéfilo<small>Ano de estreia · 40 filmes</small>
+            </span>
+          </button>
+          <button className="library" onClick={() => act("records")}>
+            <Trophy size={35} />
+            <span>
+              Recordes<small>Acerte a marca · 60 perguntas</small>
+            </span>
+          </button>
+          <button className="library" onClick={() => act("auction")}>
+            <Gavel size={35} />
+            <span>
+              Leilão<small>Descubra o valor disso · 180 itens</small>
+            </span>
+          </button>
+          <button className="library" onClick={() => act("age")}>
+            <Clapperboard size={35} />
+            <span>
+              Etarismo<small>Adivinhe a idade · 60 artistas</small>
+            </span>
+          </button>
+        </>
+      ) : (
+        <>
+          <h2>{title(g)}</h2>
+          {phase === "lobby" ? (
+            <>
+              <a target="_blank" rel="noreferrer" href={url("play", g.code)}>
+                Link para entrar no jogo
+              </a>
+              {g.kind === "auction" ? (
+                <fieldset className="themeChoices">
+                  <legend>Temas · {g.maxRounds} itens</legend>
+                  {Object.entries(g.counts).map(([name, count]) => {
+                    const all = name === "Misturado",
+                      checked = all
+                        ? !g.themes.length
+                        : g.themes.includes(name);
+                    return (
+                      <label key={name} className={checked ? "chosen" : ""}>
+                        <input
+                          type="checkbox"
+                          checked={checked}
+                          onChange={() =>
+                            act(
+                              "setup",
+                              all ? { theme: name } : { toggleTheme: name },
+                            )
+                          }
+                        />
+                        <span>{all ? "Todos os temas" : name}</span>
+                        <small>{count}</small>
+                      </label>
+                    );
+                  })}
+                </fieldset>
+              ) : (
+                option("theme", "Tema", Object.keys(g.counts))
+              )}
+              {option("seconds", "Tempo", [0, 10, 15, 20, 30, 45, 60, 90, 120])}
+              {option(
+                "total",
+                "Rodadas",
+                Array.from(
+                  {
+                    length: g.maxRounds,
+                  },
+                  (_, i) => i + 1,
+                ),
+              )}
+              {g.kind === "records" && (
+                <>
+                  <label>
+                    Modo estouro
+                    <input
+                      type="checkbox"
+                      checked={g.limit}
+                      onChange={(e) =>
+                        act("setup", { limit: e.target.checked })
+                      }
+                    />
+                  </label>
+                  <small>
+                    {g.limit
+                      ? "Quem passar da marca fica de fora. Para valores negativos, números menores valem."
+                      : "O palpite mais próximo vence, por cima ou por baixo."}
+                  </small>
+                </>
+              )}
+              <label>
+                Ranking
+                <input
+                  type="checkbox"
+                  checked={rank}
+                  onChange={(e) => act("setup", { rank: e.target.checked })}
+                />
+              </label>
+              <button disabled={!people.length} onClick={() => act("start")}>
+                Começar
+              </button>
+            </>
+          ) : phase === "final" ? (
+            <>
+              <h3>Fim da partida</h3>
+              {rank && <Scores people={people} />}
+              <button onClick={() => act("again")}>Jogar novamente</button>
+            </>
+          ) : (
+            <>
+              <b>
+                Rodada {round} de {total}
+              </b>
+              {phase === "bid" ? (
+                <>
+                  <p>
+                    {people.filter((p) => p.bid != null).length} de{" "}
+                    {people.length} {age ? "palpites" : "lances"}
+                  </p>
+                  {host?.bid == null ? (
+                    <Bid key={g.roundId} g={g} send={act} />
+                  ) : (
+                    <p>
+                      {age ? "Seu palpite" : "Seu lance"}{" "}
+                      <b>{answer(g, host.bid / 100)}</b> · {clock(g)}
+                    </p>
+                  )}
+                  <button
+                    className="plain"
+                    onClick={() => {
+                      if (
+                        host?.bid != null ||
+                        confirm(
+                          age
+                            ? "Encerrar sem dar seu palpite?"
+                            : "Encerrar sem dar seu lance?",
+                        )
+                      )
+                        act("reveal");
+                    }}
+                  >
+                    {age ? "Encerrar palpites" : "Encerrar lances"}
+                  </button>
+                </>
+              ) : (
+                <>
+                  <p>
+                    {answer(g, g.price)} ·{" "}
+                    {g.winners.join(", ") ||
+                      (g.limit && people.some((p) => p.bid != null)
+                        ? "Todos estouraram"
+                        : "") ||
+                      (age ? "Sem palpites" : "Sem lances")}
+                  </p>
+                  <button onClick={() => act("advance", g.roundId)}>
+                    {round === total ? "Finalizar partida" : "Próxima rodada"}
+                  </button>
+                </>
+              )}
+            </>
+          )}
+          <h3>Jogadores · {people.length}</h3>
+          {people.map((p) => (
+            <article key={p.id}>
+              <div>
+                {p.name}
+                {p.id === "host" ? " (você)" : ""}{" "}
+                {rank ? " · " + p.score + " pt" : ""}
+              </div>
+              {p.id !== "host" && (
+                <button
+                  aria-label={"Retirar " + p.name}
+                  onClick={() =>
+                    confirm("Retirar " + p.name + "?") && act("kick", p.id)
+                  }
+                >
+                  <X />
+                </button>
+              )}
+            </article>
+          ))}
+          {phase !== "waiting" && (
+            <button
+              className="plain"
+              onClick={() =>
+                confirm("Voltar à biblioteca e remover os jogadores?") &&
+                act("games")
+              }
+            >
+              Biblioteca
+            </button>
+          )}
+        </>
+      )}
+      <button
+        className="plain"
+        onClick={() => {
+          if (!people.length || confirm("Encerrar o jogo para todos?"))
+            act("leaveGame");
+        }}
+      >
+        Voltar à música
+      </button>
+    </div>
+  );
+}
+export function Bidder({ g, join, send }) {
+  const age = quiz(g);
+  const [name, set] = useState("");
+  return (
+    <main className="remote paddle">
+      <section className="panel">
+        {age ? <Clapperboard size={42} /> : <Gavel size={42} />}
+        <h2>{title(g)}</h2>
+        {g.phase === "join" ? (
+          <form
+            onSubmit={(e) => {
+              e.preventDefault();
+              join(name);
+            }}
+          >
+            <input
+              placeholder="Seu nome"
+              maxLength={18}
+              required
+              value={name}
+              onChange={(e) => set(e.target.value)}
+            />
+            <button>Entrar no jogo</button>
+          </form>
+        ) : (
+          <>
+            <b>{g.me}</b>
+            {g.phase === "lobby" ? (
+              <p>Você entrou! Aguarde o início na TV.</p>
+            ) : g.phase === "final" ? (
+              <p>Partida encerrada. Confira a TV.</p>
+            ) : (
+              <>
+                <p>
+                  Rodada {g.round} de {g.total}
+                </p>
+                {g.phase === "bid" && g.bid == null ? (
+                  <Bid key={g.roundId} g={g} send={send} />
+                ) : (
+                  <>
+                    <h2>
+                      {g.bid == null
+                        ? age
+                          ? "Sem palpite"
+                          : "Sem lance"
+                        : answer(g, g.bid / 100)}
+                    </h2>
+                    <p>
+                      {g.phase === "bid"
+                        ? age
+                          ? "Palpite enviado!"
+                          : "Lance enviado!"
+                        : g.won
+                          ? "Você venceu a rodada!"
+                          : "Rodada encerrada"}
+                    </p>
+                  </>
+                )}
+              </>
+            )}
+          </>
+        )}
+      </section>
+    </main>
+  );
+}
+function Bid({ g, send }) {
+  const [value, set] = useState(""),
+    [busy, wait] = useState(false);
+  if (g.kind === "movies" || g.kind === "records") {
+    const film = g.kind === "movies";
+    const number = Number(value.replace(",", "."));
+    const valid =
+      value !== "" &&
+      Number.isFinite(number) &&
+      (film
+        ? value.length === 4 &&
+          number >= 1888 &&
+          number <= new Date().getFullYear()
+        : Math.abs(number) < 1e9);
+    return (
+      <form
+        className="years"
+        onSubmit={async (e) => {
+          e.preventDefault();
+          if (!valid || busy) return;
+          wait(true);
+          await send("bid", {
+            cents: Math.round(number * 100),
+            roundId: g.roundId,
+          });
+          wait(false);
+        }}
+      >
+        <small>
+          {clock(g)} · {film ? "Ano de lançamento" : g.unit}
+        </small>
+        <div className="numericEntry">
+          {!film && g.unit === "°C" && (
+            <button
+              type="button"
+              aria-label="Inverter sinal"
+              onClick={() =>
+                set(value.startsWith("-") ? value.slice(1) : "-" + value)
+              }
+            >
+              ±
+            </button>
+          )}
+          <input
+            inputMode={film ? "numeric" : "decimal"}
+            aria-label="Seu palpite"
+            value={value}
+            placeholder={film ? "Ano (4 dígitos)" : "Valor em " + g.unit}
+            onChange={(e) => {
+              let n = e.target.value.trim();
+              if (!film && /^-?\d{1,3}(\.\d{3})+(,\d{0,2})?$/.test(n))
+                n = n.replaceAll(".", "");
+              if (
+                film ? /^\d{0,4}$/.test(n) : /^-?\d{0,9}([.,]\d{0,2})?$/.test(n)
+              )
+                set(n);
+            }}
+          />
+        </div>
+        <button disabled={busy || !valid}>
+          Enviar palpite {valid && answer(g, number)}
+        </button>
+      </form>
+    );
+  }
+  if (isAge(g)) {
+    const years = Number(value);
+    return (
+      <form
+        className="years"
+        onSubmit={async (e) => {
+          e.preventDefault();
+          if (years < 1 || years > 120 || busy) return;
+          wait(true);
+          await send("bid", { years, roundId: g.roundId });
+          wait(false);
+        }}
+      >
+        <small>{clock(g)}</small>
+        <input
+          type="text"
+          inputMode="numeric"
+          aria-label="Seu palpite"
+          placeholder="Idade em anos"
+          maxLength={3}
+          required
+          value={value}
+          onChange={(e) => {
+            if (/^\d{0,3}$/.test(e.target.value)) set(e.target.value);
+          }}
+        />
+        <button disabled={busy || years < 1 || years > 120}>
+          Enviar palpite
+        </button>
+      </form>
+    );
+  }
+  const cents = Math.round(
+    Number(value.replaceAll(".", "").replace(",", ".")) * 100,
+  );
+  return (
+    <form
+      onSubmit={async (e) => {
+        e.preventDefault();
+        wait(true);
+        await send("bid", { cents, roundId: g.roundId });
+        wait(false);
+      }}
+    >
+      <small>{clock(g)}</small>
+      <input
+        inputMode="decimal"
+        placeholder="R$ 0,00"
+        aria-label="Seu lance"
+        value={value}
+        onChange={(e) => {
+          const n = e.target.value;
+          if (/^[\d.]{0,16}(,\d{0,2})?$/.test(n)) set(n);
+        }}
+      />
+      <button disabled={busy || !cents || cents > 99999999999999}>
+        Dar lance {cents > 0 && cash(cents / 100)}
+      </button>
+    </form>
+  );
+}

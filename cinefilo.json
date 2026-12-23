@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "tema": "Internacional",
+    "nome": "Shrek",
+    "valor": 2001,
+    "descricao": "Uma missão de resgate começa quando o sossego de um pântano é interrompido.",
+    "imagem": "titulo-01.jpg"
+  },
+  {
+    "id": 2,
+    "tema": "Internacional",
+    "nome": "Gladiador",
+    "valor": 2000,
+    "descricao": "Um general romano traído é forçado a lutar nas arenas do Império.",
+    "imagem": "cartaz-02.png"
+  },
+  {
+    "id": 3,
+    "tema": "Internacional",
+    "nome": "Titanic",
+    "valor": 1997,
+    "descricao": "Dois passageiros de classes sociais diferentes se apaixonam durante a viagem inaugural de um transatlântico.",
+    "imagem": "cartaz-03.png"
+  },
+  {
+    "id": 4,
+    "tema": "Internacional",
+    "nome": "De Volta para o Futuro",
+    "valor": 1985,
+    "descricao": "Um adolescente precisa consertar o passado depois de viajar no tempo em um DeLorean.",
+    "imagem": "cartaz-04.jpg"
+  },
+  {
+    "id": 5,
+    "tema": "Internacional",
+    "nome": "Jurassic Park",
+    "valor": 1993,
+    "descricao": "Cientistas são convidados a conhecer uma ilha onde dinossauros voltaram à vida.",
+    "imagem": "cartaz-05.jpg"
+  },
+  {
+    "id": 6,
+    "tema": "Internacional",
+    "nome": "A Era do Gelo",
+    "valor": 2002,
+    "descricao": "Um grupo improvável atravessa uma paisagem congelada para devolver um bebê à família.",
+    "imagem": "titulo-06.png"
+  },
+  {
+    "id": 7,
+    "tema": "Internacional",
+    "nome": "Tubarão",
+    "valor": 1975,
+    "descricao": "Uma cidade litorânea precisa decidir se fecha as praias durante a alta temporada.",
+    "imagem": "cartaz-07.jpg"
+  },
+  {
+    "id": 8,
+    "tema": "Internacional",
+    "nome": "Perdido em Marte",
+    "valor": 2015,
+    "descricao": "Dado como morto pela tripulação, um astronauta improvisa uma plantação para sobreviver.",
+    "imagem": "cartaz-08.jpg"
+  },
+  {
+    "id": 9,
+    "tema": "Internacional",
+    "nome": "Interestelar",
+    "valor": 2014,
+    "descricao": "Com a Terra em crise, exploradores atravessam um buraco de minhoca à procura de um novo lar.",
+    "imagem": "cartaz-09.jpg"
+  },
+  {
+    "id": 10,
+    "tema": "Internacional",
+    "nome": "As Aventuras de Pi",
+    "valor": 2012,
+    "descricao": "Depois de um naufrágio, um jovem divide um bote salva-vidas com um tigre.",
+    "imagem": "cartaz-10.jpg"
+  },
+  {
+    "id": 11,
+    "tema": "Internacional",
+    "nome": "Cisne Negro",
+    "valor": 2010,
+    "descricao": "Uma bailarina de Nova York enfrenta uma pressão crescente ao assumir o papel principal em um espetáculo.",
+    "imagem": "cartaz-11.jpg"
+  },
+  {
+    "id": 12,
+    "tema": "Internacional",
+    "nome": "O Último Samurai",
+    "valor": 2003,
+    "descricao": "Um veterano americano chega ao Japão para treinar o exército imperial e conhece uma comunidade de guerreiros.",
+    "imagem": "cartaz-12.jpg"
+  },
+  {
+    "id": 13,
+    "tema": "Internacional",
+    "nome": "Planeta dos Macacos: A Origem",
+    "valor": 2011,
+    "descricao": "Uma pesquisa médica em São Francisco provoca uma transformação inesperada em primatas.",
+    "imagem": "cartaz-13.jpg"
+  },
+  {
+    "id": 14,
+    "tema": "Internacional",
+    "nome": "Ratatouille",
+    "valor": 2007,
+    "descricao": "Uma cozinha de Paris vira palco de uma parceria secreta e de um talento culinário improvável.",
+    "imagem": "titulo-14.webp"
+  },
+  {
+    "id": 15,
+    "tema": "Internacional",
+    "nome": "Harry Potter e a Pedra Filosofal",
+    "valor": 2001,
+    "descricao": "Uma carta inesperada e uma plataforma escondida em Londres abrem caminho para uma escola de magia.",
+    "imagem": "titulo-15.png"
+  },
+  {
+    "id": 16,
+    "tema": "Internacional",
+    "nome": "Diários de Motocicleta",
+    "valor": 2004,
+    "descricao": "Dois amigos atravessam a América do Sul numa jornada que muda a forma como enxergam o continente.",
+    "imagem": "cartaz-16.jpg"
+  },
+  {
+    "id": 17,
+    "tema": "Internacional",
+    "nome": "Esqueceram de Mim 2",
+    "valor": 1992,
+    "descricao": "Um engano no aeroporto leva um menino a passar o Natal por conta própria em Nova York.",
+    "imagem": "cartaz-17.jpg"
+  },
+  {
+    "id": 18,
+    "tema": "Internacional",
+    "nome": "Rocky: Um Lutador",
+    "valor": 1976,
+    "descricao": "Um boxeador da Filadélfia recebe uma chance inesperada de disputar o título mundial.",
+    "imagem": "cartaz-18.jpg"
+  },
+  {
+    "id": 19,
+    "tema": "Internacional",
+    "nome": "Top Gun: Ases Indomáveis",
+    "valor": 1986,
+    "descricao": "Pilotos da Marinha disputam o primeiro lugar em uma escola de elite da aviação.",
+    "imagem": "cartaz-19.jpg"
+  },
+  {
+    "id": 20,
+    "tema": "Internacional",
+    "nome": "Viva: A Vida é uma Festa",
+    "valor": 2017,
+    "descricao": "No Dia dos Mortos, a paixão pela música leva um garoto a descobrir segredos de sua família.",
+    "imagem": "titulo-20.png"
+  },
+  {
+    "id": 21,
+    "tema": "Brasil",
+    "nome": "O Auto da Compadecida",
+    "valor": 2000,
+    "descricao": "Dois amigos usam a esperteza para sobreviver no sertão. Vale o ano do longa nos cinemas.",
+    "imagem": "cartaz-21.jpg"
+  },
+  {
+    "id": 22,
+    "tema": "Brasil",
+    "nome": "Tropa de Elite",
+    "valor": 2007,
+    "descricao": "No Rio de Janeiro, um capitão do BOPE procura um substituto enquanto se prepara para ser pai.",
+    "imagem": "cartaz-22.jpg"
+  },
+  {
+    "id": 23,
+    "tema": "Brasil",
+    "nome": "Tropa de Elite 2",
+    "valor": 2010,
+    "descricao": "A continuação leva o combate às milícias do sistema prisional aos bastidores da política carioca.",
+    "imagem": "cartaz-23.jpg"
+  },
+  {
+    "id": 24,
+    "tema": "Brasil",
+    "nome": "Minha Mãe É uma Peça",
+    "valor": 2013,
+    "descricao": "Uma mãe de Niterói decide sair de casa depois de ouvir os filhos reclamarem dela.",
+    "imagem": "cartaz-24.jpg"
+  },
+  {
+    "id": 25,
+    "tema": "Brasil",
+    "nome": "Faroeste Caboclo",
+    "valor": 2013,
+    "descricao": "Uma canção da Legião Urbana inspira uma história de amor e rivalidade em Brasília.",
+    "imagem": "cartaz-25.jpg"
+  },
+  {
+    "id": 26,
+    "tema": "Brasil",
+    "nome": "2 Filhos de Francisco",
+    "valor": 2005,
+    "descricao": "Um pai do interior de Goiás aposta no talento dos filhos para formar uma dupla sertaneja.",
+    "imagem": "cartaz-26.jpg"
+  },
+  {
+    "id": 27,
+    "tema": "Brasil",
+    "nome": "Que Horas Ela Volta?",
+    "valor": 2015,
+    "descricao": "A filha de uma empregada doméstica chega a São Paulo e questiona as regras da casa onde a mãe trabalha.",
+    "imagem": "cartaz-27.jpg"
+  },
+  {
+    "id": 28,
+    "tema": "Brasil",
+    "nome": "Ainda Estou Aqui",
+    "valor": 2024,
+    "descricao": "Uma mãe carioca tenta manter a família unida após o desaparecimento do marido durante a ditadura.",
+    "imagem": "cartaz-28.jpg"
+  },
+  {
+    "id": 29,
+    "tema": "Brasil",
+    "nome": "O Menino Maluquinho: O Filme",
+    "valor": 1995,
+    "descricao": "Adaptação do livro de Ziraldo sobre uma infância cheia de brincadeiras e aventuras em Minas Gerais.",
+    "imagem": "cartaz-29.jpg"
+  },
+  {
+    "id": 30,
+    "tema": "Brasil",
+    "nome": "Central do Brasil",
+    "valor": 1998,
+    "descricao": "Uma mulher que escreve cartas em uma estação parte com um menino à procura do pai dele.",
+    "imagem": "cartaz-30.jpg"
+  },
+  {
+    "id": 31,
+    "tema": "Brasil",
+    "nome": "Dona Flor e Seus Dois Maridos",
+    "valor": 1976,
+    "descricao": "Na Salvador de Jorge Amado, uma professora de culinária recebe uma visita inesperada. Vale a versão com Sônia Braga.",
+    "imagem": "cartaz-31.jpg"
+  },
+  {
+    "id": 32,
+    "tema": "Brasil",
+    "nome": "Aquarius",
+    "valor": 2016,
+    "descricao": "Uma crítica musical aposentada se recusa a vender seu apartamento na praia de Boa Viagem.",
+    "imagem": "cartaz-32.jpg"
+  },
+  {
+    "id": 33,
+    "tema": "Brasil",
+    "nome": "Até que a Sorte nos Separe",
+    "valor": 2012,
+    "descricao": "Um casal ganha na loteria e descobre que gastou toda a fortuna.",
+    "imagem": "cartaz-33.jpg"
+  },
+  {
+    "id": 34,
+    "tema": "Brasil",
+    "nome": "O Filme da Minha Vida",
+    "valor": 2017,
+    "descricao": "Na Serra Gaúcha, um jovem apaixonado por cinema tenta entender a partida do pai.",
+    "imagem": "cartaz-34.jpg"
+  },
+  {
+    "id": 35,
+    "tema": "Brasil",
+    "nome": "Minha Vida em Marte",
+    "valor": 2018,
+    "descricao": "Uma mulher em crise no casamento conta com o melhor amigo para repensar sua vida.",
+    "imagem": "cartaz-35.jpg"
+  },
+  {
+    "id": 36,
+    "tema": "Brasil",
+    "nome": "Gabriela",
+    "valor": 1983,
+    "descricao": "Sônia Braga e Marcello Mastroianni protagonizam uma adaptação do romance de Jorge Amado ambientada em Ilhéus.",
+    "imagem": "cartaz-36.jpg"
+  },
+  {
+    "id": 37,
+    "tema": "Brasil",
+    "nome": "Xingu",
+    "valor": 2012,
+    "descricao": "A trajetória dos irmãos Villas-Bôas se cruza com a criação de um parque indígena.",
+    "imagem": "cartaz-37.jpg"
+  },
+  {
+    "id": 38,
+    "tema": "Brasil",
+    "nome": "Cidade de Deus",
+    "valor": 2002,
+    "descricao": "Um jovem apaixonado por fotografia acompanha as mudanças na comunidade carioca onde cresceu.",
+    "imagem": "cartaz-38.jpg"
+  },
+  {
+    "id": 39,
+    "tema": "Brasil",
+    "nome": "Se Eu Fosse Você",
+    "valor": 2006,
+    "descricao": "Após uma discussão, um publicitário e uma professora de música acordam com os corpos trocados.",
+    "imagem": "cartaz-39.jpg"
+  },
+  {
+    "id": 40,
+    "tema": "Brasil",
+    "nome": "O Homem que Copiava",
+    "valor": 2003,
+    "descricao": "Um operador de fotocopiadora em Porto Alegre busca dinheiro para se aproximar de uma vizinha.",
+    "imagem": "cartaz-40.jpg"
+  }
+]

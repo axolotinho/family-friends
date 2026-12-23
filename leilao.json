@@ -1,0 +1,1442 @@
+[
+  {
+    "id": 0,
+    "tema": "Arte e história",
+    "nome": "Mona Lisa",
+    "descricao": "Leonardo da Vinci • Retrato em óleo sobre madeira, no Louvre. Estime o original.",
+    "valor": 4900000000.0,
+    "imagem": "lote-01.jpg"
+  },
+  {
+    "id": 1,
+    "tema": "Arte e história",
+    "nome": "A Noite Estrelada",
+    "descricao": "Vincent van Gogh • A tela de 1889 com o cipreste e o céu em espiral.",
+    "valor": 1650000000.0,
+    "imagem": "lote-02.jpg"
+  },
+  {
+    "id": 2,
+    "tema": "Arte e história",
+    "nome": "Moça com Brinco de Pérola",
+    "descricao": "Johannes Vermeer • A pintura original da jovem de turbante azul.",
+    "valor": 1150000000.0,
+    "imagem": "lote-03.jpg"
+  },
+  {
+    "id": 3,
+    "tema": "Arte e história",
+    "nome": "O Grito",
+    "descricao": "Edvard Munch • Versão de 1893 com a figura sobre a ponte.",
+    "valor": 920000000.0,
+    "imagem": "lote-04.jpg"
+  },
+  {
+    "id": 4,
+    "tema": "Arte e história",
+    "nome": "O Beijo",
+    "descricao": "Gustav Klimt • A tela com folhas de ouro da fase dourada do pintor.",
+    "valor": 1420000000.0,
+    "imagem": "lote-05.jpg"
+  },
+  {
+    "id": 5,
+    "tema": "Arte e história",
+    "nome": "O Nascimento de Vênus",
+    "descricao": "Sandro Botticelli • A obra em têmpera sobre tela, em Florença.",
+    "valor": 2350000000.0,
+    "imagem": "lote-06.jpg"
+  },
+  {
+    "id": 6,
+    "tema": "Arte e história",
+    "nome": "A Grande Onda de Kanagawa",
+    "descricao": "Katsushika Hokusai • Uma impressão original da série sobre o monte Fuji.",
+    "valor": 12900000.0,
+    "imagem": "lote-07.jpg"
+  },
+  {
+    "id": 7,
+    "tema": "Arte e história",
+    "nome": "A Ronda Noturna",
+    "descricao": "Rembrandt • O enorme retrato coletivo de uma companhia de guardas de Amsterdã.",
+    "valor": 1760000000.0,
+    "imagem": "lote-08.jpg"
+  },
+  {
+    "id": 8,
+    "tema": "Arte e história",
+    "nome": "American Gothic",
+    "descricao": "Grant Wood • Pintura de 1930 com duas figuras diante de uma casa em Iowa.",
+    "valor": 485000000.0,
+    "imagem": "lote-09.jpg"
+  },
+  {
+    "id": 9,
+    "tema": "Arte e história",
+    "nome": "Salvator Mundi",
+    "descricao": "Obra atribuída a Leonardo da Vinci • Retrato com a esfera de cristal.",
+    "valor": 2250000000.0,
+    "imagem": "lote-10.jpg"
+  },
+  {
+    "id": 10,
+    "tema": "Mercado",
+    "nome": "Milka Alpine Milk",
+    "descricao": "Uma barra de 100 g do chocolate ao leite dos Alpes na embalagem lilás.",
+    "valor": 18.99,
+    "imagem": "lote-11.jpg"
+  },
+  {
+    "id": 11,
+    "tema": "Mercado",
+    "nome": "Nutella Ferrero",
+    "descricao": "Um pote de 350 g do creme de avelãs com cacau.",
+    "valor": 26.49,
+    "imagem": "lote-12.jpg"
+  },
+  {
+    "id": 12,
+    "tema": "Mercado",
+    "nome": "Toblerone ao leite",
+    "descricao": "Barra triangular de 100 g com mel e nougat de amêndoas.",
+    "valor": 24.9,
+    "imagem": "lote-13.jpg"
+  },
+  {
+    "id": 13,
+    "tema": "Mercado",
+    "nome": "Ferrero Rocher T16",
+    "descricao": "Caixa com 16 bombons de avelã, wafer e chocolate. Peso total de 200 g.",
+    "valor": 52.99,
+    "imagem": "lote-14.jpg"
+  },
+  {
+    "id": 14,
+    "tema": "Mercado",
+    "nome": "Pringles Original",
+    "descricao": "Uma lata de 104 g da versão clássica salgada.",
+    "valor": 13.49,
+    "imagem": "lote-15.jpg"
+  },
+  {
+    "id": 15,
+    "tema": "Mercado",
+    "nome": "Oreo Original",
+    "descricao": "Um pacote de 90 g de biscoitos de chocolate com recheio de baunilha.",
+    "valor": 4.79,
+    "imagem": "lote-16.png"
+  },
+  {
+    "id": 16,
+    "tema": "Mercado",
+    "nome": "Coca-Cola Original",
+    "descricao": "Uma garrafa individual de vidro de 250 ml, gelada.",
+    "valor": 4.5,
+    "imagem": "lote-17.jpg"
+  },
+  {
+    "id": 17,
+    "tema": "Mercado",
+    "nome": "Red Bull Red Edition",
+    "descricao": "Uma lata de 250 ml da edição sabor melancia.",
+    "valor": 10.99,
+    "imagem": "lote-18.jpg"
+  },
+  {
+    "id": 18,
+    "tema": "Mercado",
+    "nome": "Heinz Tomato Ketchup",
+    "descricao": "Um frasco de 397 g da versão tradicional.",
+    "valor": 16.49,
+    "imagem": "lote-19.jpg"
+  },
+  {
+    "id": 19,
+    "tema": "Mercado",
+    "nome": "Kinder Ovo Surpresa",
+    "descricao": "Um ovo de chocolate de 20 g com brinquedo na cápsula.",
+    "valor": 12.9,
+    "imagem": "lote-20.jpg"
+  },
+  {
+    "id": 20,
+    "tema": "Luxo",
+    "nome": "Rolex Submariner Date",
+    "descricao": "Relógio de mergulho em aço com mostrador e aro pretos. Exemplar usado.",
+    "valor": 82500.0,
+    "imagem": "lote-21.jpg"
+  },
+  {
+    "id": 21,
+    "tema": "Luxo",
+    "nome": "Hermès Birkin 30",
+    "descricao": "Bolsa rosa de couro, tamanho 30, com cadeado. Peça de revenda.",
+    "valor": 157000.0,
+    "imagem": "lote-22.jpg"
+  },
+  {
+    "id": 22,
+    "tema": "Luxo",
+    "nome": "Bugatti Veyron 16.4",
+    "descricao": "Cupê com motor W16 e quatro turbos. Exemplar de coleção.",
+    "valor": 10450000.0,
+    "imagem": "lote-23.jpg"
+  },
+  {
+    "id": 23,
+    "tema": "Luxo",
+    "nome": "Chanel Nº 5 Parfum",
+    "descricao": "Frasco de 15 ml do extrato de perfume clássico da maison francesa.",
+    "valor": 1890.0,
+    "imagem": "lote-24.jpg"
+  },
+  {
+    "id": 24,
+    "tema": "Luxo",
+    "nome": "Lamborghini Aventador S",
+    "descricao": "Cupê italiano com motor V12 de 6,5 litros. Modelo 2018.",
+    "valor": 5480000.0,
+    "imagem": "lote-25.jpg"
+  },
+  {
+    "id": 25,
+    "tema": "Luxo",
+    "nome": "Patek Philippe Nautilus",
+    "descricao": "Referência 5711/1A-010 em aço com mostrador azul. Peça de coleção.",
+    "valor": 735000.0,
+    "imagem": "lote-26.jpg"
+  },
+  {
+    "id": 26,
+    "tema": "Luxo",
+    "nome": "Ferrari F40",
+    "descricao": "Superesportivo italiano com motor V8 biturbo e câmbio manual. Ano 1990.",
+    "valor": 16850000.0,
+    "imagem": "lote-27.jpg"
+  },
+  {
+    "id": 27,
+    "tema": "Luxo",
+    "nome": "Rolls-Royce Phantom VIII",
+    "descricao": "Sedã britânico de 2019, motor V12 e entre-eixos padrão.",
+    "valor": 3950000.0,
+    "imagem": "lote-28.jpg"
+  },
+  {
+    "id": 28,
+    "tema": "Luxo",
+    "nome": "Porsche 911 GT3",
+    "descricao": "Geração 992 com motor aspirado de 4 litros e aerofólio fixo.",
+    "valor": 1980000.0,
+    "imagem": "lote-29.jpg"
+  },
+  {
+    "id": 29,
+    "tema": "Luxo",
+    "nome": "McLaren P1",
+    "descricao": "Hipercarro híbrido britânico de série limitada. Ano 2014.",
+    "valor": 11200000.0,
+    "imagem": "lote-30.jpg"
+  },
+  {
+    "id": 30,
+    "tema": "Eletrônicos",
+    "nome": "Apple iPhone 15 Pro",
+    "descricao": "Versão de 256 GB em titânio, desbloqueada e em ótimo estado.",
+    "valor": 4890.0,
+    "imagem": "lote-31.jpg"
+  },
+  {
+    "id": 31,
+    "tema": "Eletrônicos",
+    "nome": "Sony PlayStation 5",
+    "descricao": "Primeira versão com leitor de discos, SSD de 825 GB e um DualSense.",
+    "valor": 3290.0,
+    "imagem": "lote-32.png"
+  },
+  {
+    "id": 32,
+    "tema": "Eletrônicos",
+    "nome": "Nintendo Switch V2",
+    "descricao": "Console de 32 GB com base e Joy-Con azul e vermelho.",
+    "valor": 1899.0,
+    "imagem": "lote-33.jpg"
+  },
+  {
+    "id": 33,
+    "tema": "Eletrônicos",
+    "nome": "Apple AirPods Max",
+    "descricao": "Fones com cancelamento ativo de ruído e conector Lightning.",
+    "valor": 3799.0,
+    "imagem": "lote-34.jpg"
+  },
+  {
+    "id": 34,
+    "tema": "Eletrônicos",
+    "nome": "Canon EOS 5D Mark IV",
+    "descricao": "Câmera DSLR full frame. Avalie apenas o corpo usado, sem a lente da foto.",
+    "valor": 8290.0,
+    "imagem": "lote-35.jpg"
+  },
+  {
+    "id": 35,
+    "tema": "Eletrônicos",
+    "nome": "Nintendo Game Boy Color",
+    "descricao": "Console portátil original de 1998 funcionando, sem caixa nem cartucho.",
+    "valor": 675.0,
+    "imagem": "lote-36.png"
+  },
+  {
+    "id": 36,
+    "tema": "Eletrônicos",
+    "nome": "Sony Alpha 7 III",
+    "descricao": "Câmera sem espelho de 24 MP. Corpo usado, sem objetiva.",
+    "valor": 7590.0,
+    "imagem": "lote-37.jpg"
+  },
+  {
+    "id": 37,
+    "tema": "Eletrônicos",
+    "nome": "Xbox Series X",
+    "descricao": "Console preto de 1 TB com leitor de discos e um controle sem fio.",
+    "valor": 4399.0,
+    "imagem": "lote-38.png"
+  },
+  {
+    "id": 38,
+    "tema": "Eletrônicos",
+    "nome": "Valve Steam Deck",
+    "descricao": "Versão LCD de 256 GB com estojo de transporte.",
+    "valor": 3149.0,
+    "imagem": "lote-39.png"
+  },
+  {
+    "id": 39,
+    "tema": "Eletrônicos",
+    "nome": "Meta Quest 3",
+    "descricao": "Headset de realidade mista de 512 GB com dois controles Touch Plus.",
+    "valor": 4499.0,
+    "imagem": "lote-40.jpg"
+  },
+  {
+    "id": 40,
+    "tema": "Animais",
+    "nome": "Gato Bengal",
+    "descricao": "Filhote de pelagem marrom com rosetas e pedigree.",
+    "valor": 7200.0,
+    "imagem": "lote-41.jpg"
+  },
+  {
+    "id": 41,
+    "tema": "Animais",
+    "nome": "Maine Coon black silver",
+    "descricao": "Filhote de pelo longo com padrão tabby prateado e pedigree.",
+    "valor": 5400.0,
+    "imagem": "lote-42.jpg"
+  },
+  {
+    "id": 42,
+    "tema": "Animais",
+    "nome": "Gato Sphynx",
+    "descricao": "Filhote da raça canadense sem pelagem aparente, com registro.",
+    "valor": 6800.0,
+    "imagem": "lote-43.jpg"
+  },
+  {
+    "id": 43,
+    "tema": "Animais",
+    "nome": "Shiba Inu vermelho",
+    "descricao": "Filhote da raça japonesa, com pedigree e vacinação inicial.",
+    "valor": 8900.0,
+    "imagem": "lote-44.jpg"
+  },
+  {
+    "id": 44,
+    "tema": "Animais",
+    "nome": "Samoieda branco",
+    "descricao": "Filhote de pelagem dupla branca, com pedigree.",
+    "valor": 7600.0,
+    "imagem": "lote-45.jpg"
+  },
+  {
+    "id": 45,
+    "tema": "Animais",
+    "nome": "Buldogue francês tigrado",
+    "descricao": "Filhote de pelagem escura tigrada com registro de origem.",
+    "valor": 4900.0,
+    "imagem": "lote-46.jpg"
+  },
+  {
+    "id": 46,
+    "tema": "Animais",
+    "nome": "Border Collie preto e branco",
+    "descricao": "Filhote de linhagem de pastoreio com pedigree.",
+    "valor": 2750.0,
+    "imagem": "lote-47.jpg"
+  },
+  {
+    "id": 47,
+    "tema": "Animais",
+    "nome": "Cavalo Frísio",
+    "descricao": "Animal adulto de pelagem preta, registrado e treinado para montaria.",
+    "valor": 128000.0,
+    "imagem": "lote-48.jpg"
+  },
+  {
+    "id": 48,
+    "tema": "Animais",
+    "nome": "Cabra Anglo-Nubiana",
+    "descricao": "Fêmea adulta registrada, em fase de produção leiteira.",
+    "valor": 3200.0,
+    "imagem": "lote-49.jpg"
+  },
+  {
+    "id": 49,
+    "tema": "Animais",
+    "nome": "Vaca Holandesa",
+    "descricao": "Fêmea Holstein-Frísia preta e branca na segunda lactação.",
+    "valor": 14500.0,
+    "imagem": "lote-50.jpg"
+  },
+  {
+    "id": 50,
+    "tema": "Música",
+    "nome": "Fender Stratocaster",
+    "descricao": "Guitarra American Professional II com três captadores single-coil e estojo.",
+    "valor": 15490.0,
+    "imagem": "lote-51.jpg"
+  },
+  {
+    "id": 51,
+    "tema": "Música",
+    "nome": "Gibson Les Paul R9",
+    "descricao": "Reedição Custom Shop do modelo Standard de 1959 com acabamento sunburst.",
+    "valor": 46900.0,
+    "imagem": "lote-52.jpg"
+  },
+  {
+    "id": 52,
+    "tema": "Música",
+    "nome": "Roland TR-808",
+    "descricao": "Bateria eletrônica analógica original dos anos 1980, revisada e funcional.",
+    "valor": 36500.0,
+    "imagem": "lote-53.jpg"
+  },
+  {
+    "id": 53,
+    "tema": "Música",
+    "nome": "Yamaha DX7",
+    "descricao": "Sintetizador FM de primeira geração com 61 teclas. Unidade usada.",
+    "valor": 5850.0,
+    "imagem": "lote-54.jpg"
+  },
+  {
+    "id": 54,
+    "tema": "Música",
+    "nome": "Shure SM58-LC",
+    "descricao": "Microfone vocal dinâmico cardioide original, sem cabo e sem chave.",
+    "valor": 1099.0,
+    "imagem": "lote-55.jpg"
+  },
+  {
+    "id": 55,
+    "tema": "Música",
+    "nome": "Technics SL-1200MK2",
+    "descricao": "Um toca-discos de tração direta usado, com tampa e sem cápsula.",
+    "valor": 6450.0,
+    "imagem": "lote-56.jpg"
+  },
+  {
+    "id": 56,
+    "tema": "Música",
+    "nome": "Moog Minimoog Model D",
+    "descricao": "Sintetizador analógico monofônico com três osciladores. Reedição de 2022.",
+    "valor": 37900.0,
+    "imagem": "lote-57.jpg"
+  },
+  {
+    "id": 57,
+    "tema": "Música",
+    "nome": "Fender Telecaster",
+    "descricao": "Guitarra American Vintage II 1951 com escudo preto e ponte de três carrinhos.",
+    "valor": 21500.0,
+    "imagem": "lote-58.png"
+  },
+  {
+    "id": 58,
+    "tema": "Música",
+    "nome": "Gibson SG Standard",
+    "descricao": "Guitarra de 1984 em acabamento vermelho, com dois humbuckers.",
+    "valor": 18400.0,
+    "imagem": "lote-59.jpg"
+  },
+  {
+    "id": 59,
+    "tema": "Música",
+    "nome": "Korg M1",
+    "descricao": "Workstation digital de 61 teclas do fim dos anos 1980, em funcionamento.",
+    "valor": 4390.0,
+    "imagem": "lote-60.png"
+  },
+  {
+    "id": 60,
+    "tema": "Arte e história",
+    "nome": "A Última Ceia",
+    "descricao": "Leonardo da Vinci • Estime a pintura mural original do convento de Santa Maria delle Grazie, em Milão.",
+    "valor": 3150000000.0,
+    "imagem": "lote-61.jpg"
+  },
+  {
+    "id": 61,
+    "tema": "Arte e história",
+    "nome": "A Criação de Adão",
+    "descricao": "Michelangelo • Afresco do teto da Capela Sistina, célebre pelo encontro das mãos.",
+    "valor": 2790000000.0,
+    "imagem": "lote-62.jpg"
+  },
+  {
+    "id": 62,
+    "tema": "Arte e história",
+    "nome": "O Jardim das Delícias",
+    "descricao": "Hieronymus Bosch • Tríptico completo em óleo sobre madeira, no Museu do Prado.",
+    "valor": 970000000.0,
+    "imagem": "lote-63.jpg"
+  },
+  {
+    "id": 63,
+    "tema": "Arte e história",
+    "nome": "A Escola de Atenas",
+    "descricao": "Rafael • Afresco dos aposentos do Vaticano, com Platão e Aristóteles ao centro.",
+    "valor": 1425000000.0,
+    "imagem": "lote-64.jpg"
+  },
+  {
+    "id": 64,
+    "tema": "Arte e história",
+    "nome": "O Casal Arnolfini",
+    "descricao": "Jan van Eyck • Retrato de 1434 com um pequeno espelho convexo na parede.",
+    "valor": 745000000.0,
+    "imagem": "lote-65.jpg"
+  },
+  {
+    "id": 65,
+    "tema": "Arte e história",
+    "nome": "A Carroça de Feno",
+    "descricao": "John Constable • Paisagem inglesa de 1821 com uma carroça cruzando o rio.",
+    "valor": 370000000.0,
+    "imagem": "lote-66.jpg"
+  },
+  {
+    "id": 66,
+    "tema": "Arte e história",
+    "nome": "O Menino Azul",
+    "descricao": "Thomas Gainsborough • Retrato em tamanho natural do jovem com traje de cetim azul.",
+    "valor": 325000000.0,
+    "imagem": "lote-67.jpg"
+  },
+  {
+    "id": 67,
+    "tema": "Arte e história",
+    "nome": "O Três de Maio de 1808",
+    "descricao": "Francisco de Goya • Tela de 1814 sobre os fuzilamentos em Madri.",
+    "valor": 880000000.0,
+    "imagem": "lote-68.jpg"
+  },
+  {
+    "id": 68,
+    "tema": "Arte e história",
+    "nome": "As Meninas",
+    "descricao": "Diego Velázquez • A tela de 1656 com a infanta Margarida e o próprio pintor.",
+    "valor": 2240000000.0,
+    "imagem": "lote-69.jpg"
+  },
+  {
+    "id": 69,
+    "tema": "Arte e história",
+    "nome": "A Cigana Adormecida",
+    "descricao": "Henri Rousseau • Pintura de 1897 com um leão sob a lua no deserto.",
+    "valor": 285000000.0,
+    "imagem": "lote-70.jpg"
+  },
+  {
+    "id": 70,
+    "tema": "Mercado",
+    "nome": "Twix Original",
+    "descricao": "Pacote de 40 g com duas barrinhas de biscoito, caramelo e chocolate.",
+    "valor": 4.79,
+    "imagem": "lote-71.jpg"
+  },
+  {
+    "id": 71,
+    "tema": "Mercado",
+    "nome": "Snickers Original",
+    "descricao": "Barra de 45 g com amendoim, caramelo e chocolate ao leite.",
+    "valor": 4.29,
+    "imagem": "lote-72.png"
+  },
+  {
+    "id": 72,
+    "tema": "Mercado",
+    "nome": "M&M’s ao leite",
+    "descricao": "Um pacote de 148 g de confeitos coloridos de chocolate ao leite.",
+    "valor": 14.99,
+    "imagem": "lote-73.jpg"
+  },
+  {
+    "id": 73,
+    "tema": "Mercado",
+    "nome": "KitKat ao leite",
+    "descricao": "Uma unidade de 41,5 g com quatro tiras de wafer cobertas de chocolate.",
+    "valor": 4.69,
+    "imagem": "lote-74.jpg"
+  },
+  {
+    "id": 74,
+    "tema": "Mercado",
+    "nome": "Doritos Queijo Nacho",
+    "descricao": "Um pacote de 120 g de salgadinho triangular de milho.",
+    "valor": 11.9,
+    "imagem": "lote-75.jpg"
+  },
+  {
+    "id": 75,
+    "tema": "Mercado",
+    "nome": "Pepsi Original",
+    "descricao": "Fardo com 12 latas de 350 ml do refrigerante de cola.",
+    "valor": 42.9,
+    "imagem": "lote-76.jpg"
+  },
+  {
+    "id": 76,
+    "tema": "Mercado",
+    "nome": "Fanta Laranja",
+    "descricao": "Garrafa de 2 litros do refrigerante tradicional.",
+    "valor": 8.99,
+    "imagem": "lote-77.jpg"
+  },
+  {
+    "id": 77,
+    "tema": "Mercado",
+    "nome": "Skittles Original",
+    "descricao": "Pacote de 38 g de balas mastigáveis de frutas.",
+    "valor": 5.49,
+    "imagem": "lote-78.jpg"
+  },
+  {
+    "id": 78,
+    "tema": "Mercado",
+    "nome": "Tic Tac Menta",
+    "descricao": "Uma caixinha de 16 g de pastilhas brancas.",
+    "valor": 3.99,
+    "imagem": "lote-79.jpg"
+  },
+  {
+    "id": 79,
+    "tema": "Mercado",
+    "nome": "Kinder Bueno ao leite",
+    "descricao": "Embalagem de 43 g com duas barras de wafer e recheio de avelã.",
+    "valor": 9.79,
+    "imagem": "lote-80.jpg"
+  },
+  {
+    "id": 80,
+    "tema": "Luxo",
+    "nome": "Cartier Tank Must",
+    "descricao": "Relógio retangular de quartzo, tamanho grande, em aço com pulseira de couro.",
+    "valor": 23900.0,
+    "imagem": "lote-81.jpg"
+  },
+  {
+    "id": 81,
+    "tema": "Luxo",
+    "nome": "Rolex Daytona 116509",
+    "descricao": "Cronógrafo de 40 mm em ouro branco, usado e com documentação.",
+    "valor": 268000.0,
+    "imagem": "lote-82.jpg"
+  },
+  {
+    "id": 82,
+    "tema": "Luxo",
+    "nome": "Omega Speedmaster pré-Lua",
+    "descricao": "Cronógrafo suíço de corda manual da década de 1960, para coleção.",
+    "valor": 78500.0,
+    "imagem": "lote-83.jpg"
+  },
+  {
+    "id": 83,
+    "tema": "Luxo",
+    "nome": "Bolsa Louis Vuitton Van Gogh",
+    "descricao": "Peça da coleção Masters em colaboração com Jeff Koons. Edição de colecionador.",
+    "valor": 24490.0,
+    "imagem": "lote-84.jpg"
+  },
+  {
+    "id": 84,
+    "tema": "Luxo",
+    "nome": "Chanel 2.55",
+    "descricao": "Bolsa clássica de couro matelassê com alça de corrente, tamanho médio.",
+    "valor": 61900.0,
+    "imagem": "lote-85.jpg"
+  },
+  {
+    "id": 85,
+    "tema": "Luxo",
+    "nome": "Queen Mary 2",
+    "descricao": "Estime o custo fictício de construção do transatlântico completo da Cunard.",
+    "valor": 4580000000.0,
+    "imagem": "lote-86.jpg"
+  },
+  {
+    "id": 86,
+    "tema": "Luxo",
+    "nome": "Airbus A380-800",
+    "descricao": "Avião comercial de dois andares, com a configuração de cabine da Emirates.",
+    "valor": 2145000000.0,
+    "imagem": "lote-87.jpg"
+  },
+  {
+    "id": 87,
+    "tema": "Luxo",
+    "nome": "Gulfstream G650",
+    "descricao": "Jato executivo de longo alcance, ano 2017, com interior de luxo.",
+    "valor": 225000000.0,
+    "imagem": "lote-88.jpg"
+  },
+  {
+    "id": 88,
+    "tema": "Luxo",
+    "nome": "Concorde da British Airways",
+    "descricao": "Exemplar supersônico completo, sem operação comercial, para exposição.",
+    "valor": 540000000.0,
+    "imagem": "lote-89.jpg"
+  },
+  {
+    "id": 89,
+    "tema": "Luxo",
+    "nome": "Boeing 747-8 Intercontinental",
+    "descricao": "Avião de passageiros de quatro motores, com a cabine completa.",
+    "valor": 1860000000.0,
+    "imagem": "lote-90.jpg"
+  },
+  {
+    "id": 90,
+    "tema": "Eletrônicos",
+    "nome": "Sony Walkman WM-28",
+    "descricao": "Toca-fitas portátil vintage funcionando, com fones e sem caixa.",
+    "valor": 890.0,
+    "imagem": "lote-91.jpg"
+  },
+  {
+    "id": 91,
+    "tema": "Eletrônicos",
+    "nome": "Nintendo 64",
+    "descricao": "Console original com um controle cinza e cabos, sem cartucho.",
+    "valor": 899.0,
+    "imagem": "lote-92.jpg"
+  },
+  {
+    "id": 92,
+    "tema": "Eletrônicos",
+    "nome": "Sega Dreamcast",
+    "descricao": "Console branco com controle e cartão de memória VMU, usado.",
+    "valor": 1180.0,
+    "imagem": "lote-93.png"
+  },
+  {
+    "id": 93,
+    "tema": "Eletrônicos",
+    "nome": "Sony PSP-1000",
+    "descricao": "Primeira geração do portátil, com bateria e carregador.",
+    "valor": 650.0,
+    "imagem": "lote-94.png"
+  },
+  {
+    "id": 94,
+    "tema": "Eletrônicos",
+    "nome": "Nintendo Wii",
+    "descricao": "Console branco com Wii Remote, Nunchuk e barra sensora.",
+    "valor": 525.0,
+    "imagem": "lote-95.png"
+  },
+  {
+    "id": 95,
+    "tema": "Eletrônicos",
+    "nome": "Atari 2600",
+    "descricao": "Console clássico com dois joysticks e cinco cartuchos, funcionando.",
+    "valor": 995.0,
+    "imagem": "lote-96.png"
+  },
+  {
+    "id": 96,
+    "tema": "Eletrônicos",
+    "nome": "Macintosh 128K",
+    "descricao": "Computador original de 1984 com teclado, mouse e tela funcional.",
+    "valor": 14500.0,
+    "imagem": "lote-97.jpg"
+  },
+  {
+    "id": 97,
+    "tema": "Eletrônicos",
+    "nome": "Apple Vision Pro",
+    "descricao": "Primeira geração do computador espacial com 256 GB e bateria externa.",
+    "valor": 26800.0,
+    "imagem": "lote-98.jpg"
+  },
+  {
+    "id": 98,
+    "tema": "Eletrônicos",
+    "nome": "Google Glass Explorer Edition",
+    "descricao": "Óculos inteligentes da edição para desenvolvedores, com estojo.",
+    "valor": 3890.0,
+    "imagem": "lote-99.jpg"
+  },
+  {
+    "id": 99,
+    "tema": "Eletrônicos",
+    "nome": "iPod Classic",
+    "descricao": "Sexta geração com 160 GB, bateria revisada e cabo USB.",
+    "valor": 1280.0,
+    "imagem": "lote-100.jpg"
+  },
+  {
+    "id": 100,
+    "tema": "Animais",
+    "nome": "Gato Persa",
+    "descricao": "Filhote de pelo longo com pedigree e vacinação inicial.",
+    "valor": 3600.0,
+    "imagem": "lote-101.jpg"
+  },
+  {
+    "id": 101,
+    "tema": "Animais",
+    "nome": "Gato Ragdoll",
+    "descricao": "Filhote de olhos azuis com registro de origem.",
+    "valor": 5600.0,
+    "imagem": "lote-102.jpg"
+  },
+  {
+    "id": 102,
+    "tema": "Animais",
+    "nome": "Gato Siamês",
+    "descricao": "Filhote de linhagem registrada, padrão seal point.",
+    "valor": 2850.0,
+    "imagem": "lote-103.jpg"
+  },
+  {
+    "id": 103,
+    "tema": "Animais",
+    "nome": "Dachshund",
+    "descricao": "Filhote de porte miniatura com pedigree, conhecido como salsichinha.",
+    "valor": 3450.0,
+    "imagem": "lote-104.jpg"
+  },
+  {
+    "id": 104,
+    "tema": "Animais",
+    "nome": "Pug",
+    "descricao": "Filhote de pelagem abricó com máscara preta e registro de origem.",
+    "valor": 3200.0,
+    "imagem": "lote-105.jpg"
+  },
+  {
+    "id": 105,
+    "tema": "Animais",
+    "nome": "Golden Retriever",
+    "descricao": "Filhote com pedigree, microchip e vacinação inicial.",
+    "valor": 4850.0,
+    "imagem": "lote-106.jpg"
+  },
+  {
+    "id": 106,
+    "tema": "Animais",
+    "nome": "Husky Siberiano",
+    "descricao": "Filhote com pelagem dupla, registro e primeira vacinação.",
+    "valor": 3750.0,
+    "imagem": "lote-107.jpg"
+  },
+  {
+    "id": 107,
+    "tema": "Animais",
+    "nome": "Dálmata",
+    "descricao": "Filhote branco de manchas pretas com pedigree.",
+    "valor": 2800.0,
+    "imagem": "lote-108.jpg"
+  },
+  {
+    "id": 108,
+    "tema": "Animais",
+    "nome": "Cavalo Puro-Sangue Árabe",
+    "descricao": "Animal adulto registrado, com treinamento para provas de enduro.",
+    "valor": 78500.0,
+    "imagem": "lote-109.jpg"
+  },
+  {
+    "id": 109,
+    "tema": "Animais",
+    "nome": "Alpaca Huacaya",
+    "descricao": "Fêmea adulta com lã densa, destinada à produção de fibra.",
+    "valor": 18500.0,
+    "imagem": "lote-110.jpg"
+  },
+  {
+    "id": 110,
+    "tema": "Música",
+    "nome": "Gibson Flying V",
+    "descricao": "Guitarra americana de corpo em V, dois humbuckers e estojo rígido.",
+    "valor": 17990.0,
+    "imagem": "lote-111.jpg"
+  },
+  {
+    "id": 111,
+    "tema": "Música",
+    "nome": "Gibson ES-335",
+    "descricao": "Guitarra semiacústica de dois captadores e bloco central de madeira.",
+    "valor": 28900.0,
+    "imagem": "lote-112.jpg"
+  },
+  {
+    "id": 112,
+    "tema": "Música",
+    "nome": "Fender Jazz Bass",
+    "descricao": "Baixo American Professional II de quatro cordas com estojo.",
+    "valor": 16290.0,
+    "imagem": "lote-113.jpg"
+  },
+  {
+    "id": 113,
+    "tema": "Música",
+    "nome": "Fender Precision Bass",
+    "descricao": "Baixo americano de quatro cordas com captador dividido, usado.",
+    "valor": 12400.0,
+    "imagem": "lote-114.jpg"
+  },
+  {
+    "id": 114,
+    "tema": "Música",
+    "nome": "Rickenbacker 4001",
+    "descricao": "Baixo elétrico de 1978 em bom estado, com ferragens originais.",
+    "valor": 27600.0,
+    "imagem": "lote-115.jpg"
+  },
+  {
+    "id": 115,
+    "tema": "Música",
+    "nome": "Roland TB-303",
+    "descricao": "Sintetizador de baixo original dos anos 1980, revisado.",
+    "valor": 19800.0,
+    "imagem": "lote-116.jpg"
+  },
+  {
+    "id": 116,
+    "tema": "Música",
+    "nome": "Roland Jupiter-8",
+    "descricao": "Sintetizador analógico polifônico de oito vozes, em estado de coleção.",
+    "valor": 142000.0,
+    "imagem": "lote-117.jpg"
+  },
+  {
+    "id": 117,
+    "tema": "Música",
+    "nome": "Korg MS-20",
+    "descricao": "Sintetizador semimodular original de tamanho integral, usado.",
+    "valor": 12800.0,
+    "imagem": "lote-118.jpg"
+  },
+  {
+    "id": 118,
+    "tema": "Música",
+    "nome": "Hammond B-3",
+    "descricao": "Órgão eletromecânico vintage com dois manuais, pedaleira e caixa Leslie.",
+    "valor": 64500.0,
+    "imagem": "lote-119.jpg"
+  },
+  {
+    "id": 119,
+    "tema": "Música",
+    "nome": "Fender Rhodes Mark I",
+    "descricao": "Piano elétrico Stage de 73 teclas da década de 1970, restaurado.",
+    "valor": 31500.0,
+    "imagem": "lote-120.jpg"
+  },
+  {
+    "id": 120,
+    "tema": "Carros",
+    "nome": "Volkswagen Fusca 1300",
+    "descricao": "Modelo 1973 restaurado, com motor refrigerado a ar e câmbio manual.",
+    "valor": 39900.0,
+    "imagem": "lote-121.jpg"
+  },
+  {
+    "id": 121,
+    "tema": "Carros",
+    "nome": "Ford Modelo T",
+    "descricao": "Exemplar de 1925 restaurado e em condições de rodagem.",
+    "valor": 125000.0,
+    "imagem": "lote-122.jpg"
+  },
+  {
+    "id": 122,
+    "tema": "Carros",
+    "nome": "DeLorean DMC-12",
+    "descricao": "Cupê de 1981 com portas asa de gaivota e carroceria de aço inox.",
+    "valor": 485000.0,
+    "imagem": "lote-123.jpg"
+  },
+  {
+    "id": 123,
+    "tema": "Carros",
+    "nome": "BMW i8",
+    "descricao": "Cupê híbrido plug-in de 2016 com portas de abertura vertical.",
+    "valor": 589000.0,
+    "imagem": "lote-124.jpg"
+  },
+  {
+    "id": 124,
+    "tema": "Carros",
+    "nome": "Tesla Cybertruck",
+    "descricao": "Versão AWD com dois motores elétricos, importada para o Brasil.",
+    "valor": 1290000.0,
+    "imagem": "lote-125.jpg"
+  },
+  {
+    "id": 125,
+    "tema": "Carros",
+    "nome": "Audi R8 V10",
+    "descricao": "Cupê de 2017 com motor central aspirado de 5,2 litros.",
+    "valor": 1190000.0,
+    "imagem": "lote-126.jpg"
+  },
+  {
+    "id": 126,
+    "tema": "Carros",
+    "nome": "Fiat Nuova 500",
+    "descricao": "Modelo italiano de 1970 com dois cilindros e teto de lona, restaurado.",
+    "valor": 89000.0,
+    "imagem": "lote-127.jpg"
+  },
+  {
+    "id": 127,
+    "tema": "Carros",
+    "nome": "Ford Mustang 1965",
+    "descricao": "Cupê hardtop da primeira geração com motor V8 289.",
+    "valor": 329000.0,
+    "imagem": "lote-128.jpg"
+  },
+  {
+    "id": 128,
+    "tema": "Carros",
+    "nome": "Jaguar E-Type",
+    "descricao": "Série 1 de 1965 com motor 4,2 litros e câmbio manual.",
+    "valor": 1150000.0,
+    "imagem": "lote-129.jpg"
+  },
+  {
+    "id": 129,
+    "tema": "Carros",
+    "nome": "Toyota GR Supra",
+    "descricao": "Cupê de 2020 da geração A90, motor de seis cilindros, 3 litros turbo.",
+    "valor": 569000.0,
+    "imagem": "lote-130.png"
+  },
+  {
+    "id": 130,
+    "tema": "Carros",
+    "nome": "Honda NSX",
+    "descricao": "Primeira geração de 1992, com motor V6 central e câmbio manual.",
+    "valor": 735000.0,
+    "imagem": "lote-131.jpg"
+  },
+  {
+    "id": 131,
+    "tema": "Carros",
+    "nome": "Lamborghini Countach",
+    "descricao": "Versão LP5000 Quattrovalvole de 1986 com motor V12.",
+    "valor": 3950000.0,
+    "imagem": "lote-132.jpg"
+  },
+  {
+    "id": 132,
+    "tema": "Carros",
+    "nome": "Ferrari Enzo",
+    "descricao": "Superesportivo de 2003 com chassi de fibra de carbono e motor V12.",
+    "valor": 24200000.0,
+    "imagem": "lote-133.jpg"
+  },
+  {
+    "id": 133,
+    "tema": "Carros",
+    "nome": "Citroën 2CV",
+    "descricao": "Modelo 2CV6 de 1985 com teto de lona, restaurado.",
+    "valor": 76000.0,
+    "imagem": "lote-134.jpg"
+  },
+  {
+    "id": 134,
+    "tema": "Carros",
+    "nome": "Chevrolet Corvette C8",
+    "descricao": "Stingray de 2022 com motor V8 central e pacote Z51.",
+    "valor": 1120000.0,
+    "imagem": "lote-135.jpg"
+  },
+  {
+    "id": 135,
+    "tema": "Carros",
+    "nome": "Mercedes-Benz 300 SL",
+    "descricao": "Cupê Gullwing de 1955 com portas que se abrem para cima.",
+    "valor": 9850000.0,
+    "imagem": "lote-136.jpg"
+  },
+  {
+    "id": 136,
+    "tema": "Carros",
+    "nome": "Aston Martin DB5",
+    "descricao": "Cupê britânico de 1964 com motor de seis cilindros e câmbio manual.",
+    "valor": 5480000.0,
+    "imagem": "lote-137.jpg"
+  },
+  {
+    "id": 137,
+    "tema": "Carros",
+    "nome": "Porsche 959 Komfort",
+    "descricao": "Modelo de 1988 com tração integral e motor biturbo.",
+    "valor": 11700000.0,
+    "imagem": "lote-138.jpg"
+  },
+  {
+    "id": 138,
+    "tema": "Carros",
+    "nome": "Volkswagen Kombi",
+    "descricao": "Corujinha brasileira de 1970 com pintura em dois tons, restaurada.",
+    "valor": 139000.0,
+    "imagem": "lote-139.jpg"
+  },
+  {
+    "id": 139,
+    "tema": "Carros",
+    "nome": "Mazda MX-5 NA",
+    "descricao": "Roadster de 1991 com faróis escamoteáveis, câmbio manual e capota de lona.",
+    "valor": 115000.0,
+    "imagem": "lote-140.jpg"
+  },
+  {
+    "id": 140,
+    "tema": "Beleza",
+    "nome": "NIVEA Creme",
+    "descricao": "Lata azul clássica de 56 g do hidratante facial e corporal.",
+    "valor": 17.9,
+    "imagem": "lote-141.png"
+  },
+  {
+    "id": 141,
+    "tema": "Beleza",
+    "nome": "La Roche-Posay Cicaplast Baume B5+",
+    "descricao": "Bisnaga de 40 ml do bálsamo multirreparador.",
+    "valor": 79.9,
+    "imagem": "lote-142.jpg"
+  },
+  {
+    "id": 142,
+    "tema": "Beleza",
+    "nome": "Dove Original",
+    "descricao": "Uma barra de 90 g do sabonete branco clássico.",
+    "valor": 4.99,
+    "imagem": "lote-143.jpg"
+  },
+  {
+    "id": 143,
+    "tema": "Beleza",
+    "nome": "Maybelline Sky High",
+    "descricao": "Máscara para cílios Lash Sensational na cor preta, 7,2 ml.",
+    "valor": 89.9,
+    "imagem": "lote-144.png"
+  },
+  {
+    "id": 144,
+    "tema": "Beleza",
+    "nome": "Natura Ekos Castanha",
+    "descricao": "Polpa hidratante para as mãos em bisnaga de 75 g.",
+    "valor": 46.9,
+    "imagem": "lote-145.jpg"
+  },
+  {
+    "id": 145,
+    "tema": "Beleza",
+    "nome": "Bioderma Sensibio H2O",
+    "descricao": "Água micelar de tampa rosa em frasco de 250 ml.",
+    "valor": 87.9,
+    "imagem": "lote-146.jpg"
+  },
+  {
+    "id": 146,
+    "tema": "Beleza",
+    "nome": "Wella Oil Reflections",
+    "descricao": "Óleo capilar finalizador da linha profissional, frasco de 100 ml.",
+    "valor": 164.9,
+    "imagem": "lote-147.webp"
+  },
+  {
+    "id": 147,
+    "tema": "Beleza",
+    "nome": "Kérastase Elixir Ultime",
+    "descricao": "Óleo capilar L’Huile Originale na embalagem de 75 ml.",
+    "valor": 349.9,
+    "imagem": "lote-148.jpg"
+  },
+  {
+    "id": 148,
+    "tema": "Beleza",
+    "nome": "Bepantol Derma Labial",
+    "descricao": "Regenerador labial em bisnaga de 7,5 ml.",
+    "valor": 39.9,
+    "imagem": "lote-149.jpg"
+  },
+  {
+    "id": 149,
+    "tema": "Beleza",
+    "nome": "Carolina Herrera Good Girl",
+    "descricao": "Eau de parfum no frasco de salto alto azul, 80 ml.",
+    "valor": 759.9,
+    "imagem": "lote-150.jpg"
+  },
+  {
+    "id": 150,
+    "tema": "Beleza",
+    "nome": "M·A·C Ruby Woo",
+    "descricao": "Batom vermelho Retro Matte em bala de 3 g.",
+    "valor": 139.0,
+    "imagem": "lote-151.png"
+  },
+  {
+    "id": 151,
+    "tema": "Beleza",
+    "nome": "O Boticário Lily",
+    "descricao": "Eau de parfum feminino no frasco dourado de 75 ml.",
+    "valor": 309.9,
+    "imagem": "lote-152.jpg"
+  },
+  {
+    "id": 152,
+    "tema": "Beleza",
+    "nome": "Neutrogena Hydro Boost",
+    "descricao": "Hidratante facial Water Gel de 50 g com ácido hialurônico.",
+    "valor": 72.9,
+    "imagem": "lote-153.jpg"
+  },
+  {
+    "id": 153,
+    "tema": "Beleza",
+    "nome": "Anthelios Airlicium FPS 70",
+    "descricao": "Protetor solar facial sem cor da La Roche-Posay, 40 g.",
+    "valor": 94.9,
+    "imagem": "lote-154.jpg"
+  },
+  {
+    "id": 154,
+    "tema": "Beleza",
+    "nome": "Pantene Hidratação",
+    "descricao": "Um frasco de 400 ml de shampoo da linha Pro-V.",
+    "valor": 22.99,
+    "imagem": "lote-155.png"
+  },
+  {
+    "id": 155,
+    "tema": "Beleza",
+    "nome": "Granado Pink",
+    "descricao": "Cera nutritiva para unhas e cutículas no potinho rosa de 7 g.",
+    "valor": 33.9,
+    "imagem": "lote-156.webp"
+  },
+  {
+    "id": 156,
+    "tema": "Beleza",
+    "nome": "Natura Kaiak Masculino",
+    "descricao": "Colônia clássica no frasco azul de 100 ml.",
+    "valor": 179.9,
+    "imagem": "lote-157.webp"
+  },
+  {
+    "id": 157,
+    "tema": "Beleza",
+    "nome": "Lancôme La Vie Est Belle",
+    "descricao": "Eau de parfum feminino na versão clássica de 75 ml.",
+    "valor": 699.9,
+    "imagem": "lote-158.jpg"
+  },
+  {
+    "id": 158,
+    "tema": "Beleza",
+    "nome": "Burt’s Bees Hand Salve",
+    "descricao": "Bálsamo para as mãos em lata metálica de 85 g, importado.",
+    "valor": 109.9,
+    "imagem": "lote-159.jpg"
+  },
+  {
+    "id": 159,
+    "tema": "Beleza",
+    "nome": "Labello Original",
+    "descricao": "Protetor labial clássico em bastão de 4,8 g, embalagem azul.",
+    "valor": 18.9,
+    "imagem": "lote-160.jpg"
+  },
+  {
+    "id": 160,
+    "tema": "Mercado",
+    "nome": "Ovo centenário de pato",
+    "descricao": "Caixa com 6 unidades. A cura alcalina transforma a clara em um gel âmbar.",
+    "valor": 69.9,
+    "imagem": "lote-161.jpg"
+  },
+  {
+    "id": 161,
+    "tema": "Mercado",
+    "nome": "Picanha Wagyu A5 de Kagoshima",
+    "descricao": "Peça de 1 kg. O marmoreio forma uma rede fina de gordura entre as fibras.",
+    "valor": 1690.0,
+    "imagem": "lote-162.jpg"
+  },
+  {
+    "id": 162,
+    "tema": "Mercado",
+    "nome": "Farinha Caputo Pizzeria Tipo 00",
+    "descricao": "Pacote de 1 kg. Farinha italiana para massas de pizza de longa fermentação.",
+    "valor": 36.9,
+    "imagem": "lote-163.png"
+  },
+  {
+    "id": 163,
+    "tema": "Mercado",
+    "nome": "Feijão carioca Camil Tipo 1",
+    "descricao": "Pacote de 1 kg. Grãos claros com listras marrons para o feijão de todo dia.",
+    "valor": 8.79,
+    "imagem": "lote-164.jpg"
+  },
+  {
+    "id": 164,
+    "tema": "Mercado",
+    "nome": "Spaghetti Barilla nº 5",
+    "descricao": "Caixa de 500 g. Massa longa italiana de trigo duro.",
+    "valor": 15.49,
+    "imagem": "lote-165.png"
+  },
+  {
+    "id": 165,
+    "tema": "Mercado",
+    "nome": "Farinha de trigo Dona Benta Tradicional",
+    "descricao": "Pacote de 1 kg. Versão sem fermento para pães, bolos e tortas.",
+    "valor": 6.39,
+    "imagem": "lote-166.jpg"
+  },
+  {
+    "id": 166,
+    "tema": "Mercado",
+    "nome": "Penne Rigate De Cecco nº 41",
+    "descricao": "Pacote de 500 g. As ranhuras ajudam a segurar o molho.",
+    "valor": 26.9,
+    "imagem": "lote-167.jpg"
+  },
+  {
+    "id": 167,
+    "tema": "Mercado",
+    "nome": "Feijão azuki vermelho",
+    "descricao": "Pacote de 500 g. Grão pequeno usado no recheio de doces japoneses.",
+    "valor": 17.9,
+    "imagem": "lote-168.jpg"
+  },
+  {
+    "id": 168,
+    "tema": "Mercado",
+    "nome": "Alho negro maturado",
+    "descricao": "Uma cabeça de 50 g. A maturação deixa os dentes escuros e adocicados.",
+    "valor": 23.5,
+    "imagem": "lote-169.jpg"
+  },
+  {
+    "id": 169,
+    "tema": "Mercado",
+    "nome": "Açafrão em pistilos",
+    "descricao": "Estojo de 1 g. Os fios vermelhos são colhidos da flor de Crocus sativus.",
+    "valor": 59.9,
+    "imagem": "lote-170.jpg"
+  },
+  {
+    "id": 170,
+    "tema": "Mercado",
+    "nome": "Xarope de bordo canadense puro",
+    "descricao": "Garrafa de 250 ml. A seiva concentrada de bordo acompanha panquecas.",
+    "valor": 84.9,
+    "imagem": "lote-171.jpg"
+  },
+  {
+    "id": 171,
+    "tema": "Mercado",
+    "nome": "Shiitake fresco",
+    "descricao": "Bandeja de 200 g. Cogumelo de chapéu marrom e sabor intenso.",
+    "valor": 19.99,
+    "imagem": "lote-172.jpg"
+  },
+  {
+    "id": 172,
+    "tema": "Mercado",
+    "nome": "Arroz basmati indiano",
+    "descricao": "Pacote de 1 kg. Os grãos aromáticos ficam compridos e soltos depois de cozidos.",
+    "valor": 42.9,
+    "imagem": "lote-173.jpg"
+  },
+  {
+    "id": 173,
+    "tema": "Mercado",
+    "nome": "Alga nori torrada para sushi",
+    "descricao": "Pacote com 10 folhas inteiras. A alga crocante envolve os rolinhos de arroz.",
+    "valor": 24.9,
+    "imagem": "lote-174.jpg"
+  },
+  {
+    "id": 174,
+    "tema": "Mercado",
+    "nome": "Burrata de búfala",
+    "descricao": "Bola de 200 g. Uma camada de mussarela envolve o recheio cremoso de stracciatella.",
+    "valor": 39.9,
+    "imagem": "lote-175.jpg"
+  },
+  {
+    "id": 175,
+    "tema": "Mercado",
+    "nome": "Gorgonzola dolce italiano",
+    "descricao": "Cunha de 150 g. Queijo macio de veios azulados e sabor suave.",
+    "valor": 46.5,
+    "imagem": "lote-176.jpg"
+  },
+  {
+    "id": 176,
+    "tema": "Mercado",
+    "nome": "Parmigiano Reggiano 24 meses",
+    "descricao": "Fatia de 200 g. Queijo italiano de textura granulada e maturação prolongada.",
+    "valor": 79.9,
+    "imagem": "lote-177.jpg"
+  },
+  {
+    "id": 177,
+    "tema": "Mercado",
+    "nome": "Pistache torrado com casca",
+    "descricao": "Pacote de 250 g. Sementes verdes salgadas na casca entreaberta.",
+    "valor": 44.9,
+    "imagem": "lote-178.jpg"
+  },
+  {
+    "id": 178,
+    "tema": "Mercado",
+    "nome": "Pitaya vermelha de polpa branca",
+    "descricao": "Uma fruta de 400 g. Casca rosa com escamas verdes e polpa pontilhada de sementes.",
+    "valor": 12.99,
+    "imagem": "lote-179.jpg"
+  },
+  {
+    "id": 179,
+    "tema": "Mercado",
+    "nome": "Feijão branco graúdo",
+    "descricao": "Pacote de 500 g. Grão de textura cremosa usado em dobradinhas e ensopados.",
+    "valor": 13.49,
+    "imagem": "lote-180.jpg"
+  }
+]
