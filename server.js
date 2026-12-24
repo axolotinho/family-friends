@@ -157,7 +157,7 @@ function run({ room, secret, action: a, value: v }) {
     }
   } else if ((tv || owner) && a === "report") {
     if (
-      (tv ? "tv" : "phone") === s.output &&
+      (tv ? "tv" : "phone") === (current()?.local ? "tv" : s.output) &&
       v.track === s.track &&
       current()
     ) {
@@ -246,6 +246,7 @@ function run({ room, secret, action: a, value: v }) {
         }
         case "remove":
           check(i >= 0);
+          r.files?.delete(v);
           s.queue.splice(i, 1);
           if (s.queue.length === 0) {
             s.index = -1;
@@ -268,7 +269,7 @@ function run({ room, secret, action: a, value: v }) {
         case "output":
           check(["tv", "phone"].includes(v));
           s.output = v;
-          if (old) select(s.index);
+          if (old && !old.local) select(s.index);
           label = v === "tv" ? "Som na TV" : "Som no celular";
           break;
         case "tempo":
@@ -311,9 +312,100 @@ setInterval(() => {
   for (const [id, r] of rooms)
     if (Date.now() - r.last > 3600000) rooms.delete(id);
 }, 60000);
+// Apenas a TV autenticada recebe os bytes. A fila serializada só leva metadados.
+const MB = 1024 * 1024;
+let pendingBytes = 0;
+function bytes(r) {
+  return [...(r.files?.values() || [])].reduce((n, f) => n + f.data.length, 0);
+}
+async function audioFile(req, res) {
+  const h = req.headers,
+    room = h["x-room"],
+    key = h["x-key"],
+    r = rooms.get(room);
+  res.setHeader("Cache-Control", "no-store");
+  res.setHeader("X-Content-Type-Options", "nosniff");
+  try {
+    check(r && req.method === "POST");
+    if (key) {
+      check(r.tv === h["x-secret"]);
+      const file = r.files?.get(key);
+      check(file, "Arquivo indisponível");
+      res.writeHead(200, {
+        "Content-Type": file.type,
+        "Content-Length": file.data.length,
+      });
+      return res.end(file.data);
+    }
+    check(r.owner && r.owner === h["x-secret"] && r.s.name);
+    const title = decodeURIComponent(h["x-name"] || "")
+      .trim()
+      .slice(0, 120);
+    const type = {
+      "audio/mpeg": "audio/mpeg",
+      "audio/mp3": "audio/mpeg",
+      "audio/wav": "audio/wav",
+      "audio/x-wav": "audio/wav",
+      "audio/ogg": "audio/ogg",
+      "audio/mp4": "audio/mp4",
+      "audio/x-m4a": "audio/mp4",
+      "audio/flac": "audio/flac",
+    }[h["content-type"]];
+    check(
+      typeof type === "string" && title,
+      "Escolha um arquivo de áudio compatível.",
+    );
+    const size = Number(h["content-length"]);
+    check(size > 0 && size <= 25 * MB, "Limite de 25 MB por arquivo.");
+    const capacity = () =>
+      check(
+        bytes(r) + size <= 100 * MB && r.s.queue.length < 100,
+        "Fila cheia. Remova arquivos antes de enviar.",
+      );
+    capacity();
+    check(
+      [...rooms.values()].reduce((n, x) => n + bytes(x), pendingBytes) + size <=
+        180 * MB,
+      "Memória ocupada. Remova arquivos da fila.",
+    );
+    pendingBytes += size;
+    try {
+      const data = Buffer.alloc(size);
+      let pos = 0;
+      for await (const chunk of req) {
+        check(pos + chunk.length <= size);
+        chunk.copy(data, pos);
+        pos += chunk.length;
+      }
+      check(pos === size && rooms.get(room) === r && r.owner === h["x-secret"]);
+      capacity();
+      const track = token(),
+        s = r.s;
+      r.files ??= new Map();
+      r.files.set(track, { data, type });
+      s.queue.push({ key: track, local: true, title, by: s.name });
+      if (s.index < 0) {
+        s.index = 0;
+        s.track = token();
+        s.playing = true;
+        s.finished = false;
+        s.error = "";
+        s.info = null;
+      }
+      res.writeHead(201).end();
+    } finally {
+      pendingBytes -= size;
+    }
+  } catch (e) {
+    res
+      .writeHead(400, { "Content-Type": "text/plain; charset=utf-8" })
+      .end(e.message);
+  }
+}
 http
   .createServer(async (req, res) => {
     res.setHeader("Permissions-Policy", "picture-in-picture=()");
+    if (req.url === "/audio") return audioFile(req, res);
     if (req.url === "/api") {
       res.setHeader("Content-Type", "application/json");
       res.setHeader("Cache-Control", "no-store");
@@ -325,7 +417,7 @@ http
         let data = "";
         for await (const part of req) {
           data += part;
-          check(data.length < 16000);
+          check(data.length < 32000);
         }
         res.end(JSON.stringify(run(JSON.parse(data))));
       } catch (e) {

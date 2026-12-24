@@ -2083,3 +2083,308 @@ Harald Krichel (1969–) · CC BY-SA 4.0 https://creativecommons.org/licenses/by
 The White House · Public domain  
 [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_%2854341713089%29_%28cropped%29.jpg)
 
+
+# CLT · profissões
+
+Pisos de referência do Portal Salário em dezembro de 2026. A tabela de cada setor e a classificação da ocupação constam em clt.json. As fotos ilustram atividades, locais de trabalho e equipamentos.
+
+### clt-01.jpg · Cuidador de idosos
+
+Hauoratrust · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:St_John_of_God_Hauora_Trust.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/cargos-e-salarios-area-da-saude/)
+
+### clt-02.jpg · Farmacêutico
+
+Rhoda Baer (Photographer) · Public domain, PDM https://creativecommons.org/publicdomain/mark/1.0/  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Man_consults_with_pharmacist_%282%29.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/cargos-e-salarios-area-da-saude/)
+
+### clt-03.jpg · Fisioterapeuta
+
+Andreas Bohnenstengel · CC BY-SA 3.0 de https://creativecommons.org/licenses/by-sa/3.0/de/deed.en  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Physiotherapiebehandlung.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/cargos-e-salarios-area-da-saude/)
+
+### clt-04.jpg · Biomédico
+
+National Institutes of Health. · Public domain, PDM https://creativecommons.org/publicdomain/mark/1.0/  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Medical_Laboratory_Scientist_US_NIH.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/cargos-e-salarios-area-da-saude/)
+
+### clt-05.jpg · Condutor de ambulância
+
+AleWi · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stockholm%2C_ambulans%2C_2014%2C_21.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/cargos-e-salarios-area-da-saude/)
+
+### clt-06.jpg · Assistente social
+
+FranHogan · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elementary_School_in_Boquete_Panama_05.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/cargos-e-salarios-area-da-saude/)
+
+### clt-07.jpg · Médico clínico
+
+Stethoscopes · CC BY-SA 3.0, GFDL https://creativecommons.org/licenses/by-sa/3.0 http://www.gnu.org/copyleft/fdl.html  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Doctors_stethoscope_1.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/cargos-e-salarios-area-da-saude/)
+
+### clt-08.jpg · Técnico em radiologia
+
+Autoria na ficha original · Public domain  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:USMC-120301-M-CH233-012.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/cargos-e-salarios-area-da-saude/)
+
+### clt-09.jpg · Nutricionista
+
+USDAgov · CC BY 2.0, Public domain https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Agriculture_Research_Service_%28ARS%29_%288423828231%29.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/cargos-e-salarios-area-da-saude/)
+
+### clt-10.jpg · Psicólogo clínico
+
+U.S. Department of Agriculture Lance Cheung/Multimedia PhotoJournalist · Public domain  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20180927-RD-LSC-0048_%2844259432605%29.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/cargos-e-salarios-area-da-saude/)
+
+### clt-11.jpg · Garçom
+
+Lars Jacob · Public domain  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Annie_O%27Black_1973.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/turismo-e-alimentacao/)
+
+### clt-12.jpg · Camareiro de hotel
+
+Amic Hoteles Hotel Horizonte · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hotel_Horizonte_02.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/turismo-e-alimentacao/)
+
+### clt-13.jpg · Recepcionista de hotel
+
+Evan Bench from paris, france · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Receptionists.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/turismo-e-alimentacao/)
+
+### clt-14.jpg · Pizzaiolo
+
+igorovsyannykov · CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/turismo-e-alimentacao/)
+
+### clt-15.jpg · Sushiman
+
+U.S. Navy photo by Mass Communication Specialist 2nd Class Shannon Renfroe · Public domain, PDM https://creativecommons.org/publicdomain/mark/1.0/  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Navy_090813-N-0413R-250_Sailors_and_their_families_enjoy_sushi_while_visiting_the_historic_city_of_Kamakura%2C_Japan_during_orientation.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/turismo-e-alimentacao/)
+
+### clt-16.jpg · Chefe de cozinha
+
+Jongleur100 · Public domain  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chefs.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/turismo-e-alimentacao/)
+
+### clt-17.jpg · Churrasqueiro
+
+Leonardo Sakaki · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Churrasco00003.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/turismo-e-alimentacao/)
+
+### clt-18.jpg · Barista
+
+Liz Clayton · CC BY 3.0 https://creativecommons.org/licenses/by/3.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gwilym_Davies.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/turismo-e-alimentacao/)
+
+### clt-19.jpg · Confeiteiro
+
+BMK Wikimedia · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Konditor_bei_der_Arbeit_BMK.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/turismo-e-alimentacao/)
+
+### clt-20.jpg · Maître
+
+Son of Groucho from Scotland · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quadri%27s_Head_Waiter_%283492736867%29.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/turismo-e-alimentacao/)
+
+### clt-21.jpg · Servente de obras
+
+Oregon Department of Transportation · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Viaduct_construction_%288683442563%29.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/construcao-civil/)
+
+### clt-22.jpg · Pedreiro
+
+QUB1 · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kuben_murer.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/construcao-civil/)
+
+### clt-23.jpg · Carpinteiro
+
+No machine-readable author provided. Deeptrivia assumed (based on copyright claims). · GFDL, CC BY-SA 3.0, CC BY-SA 2.5 http://www.gnu.org/copyleft/fdl.html http://creativecommons.org/licenses/by-sa/3.0/ https://creativecommons.org/licenses/by-sa/2.5  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Indiacarpenter.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/construcao-civil/)
+
+### clt-24.jpg · Pintor de obras
+
+Jorge Royan · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:House_painters_in_Capri_%28cropped%29.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/construcao-civil/)
+
+### clt-25.jpg · Eletricista de instalações
+
+Team Massachusetts 4D Home · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Electrician_Mike_Hughes_Installing_Meter_Base.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/construcao-civil/)
+
+### clt-26.jpg · Mestre de obras
+
+Whiteghost.ink · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Construction_site_in_Cologne%2C_Germany_%282017%29.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/construcao-civil/)
+
+### clt-27.jpg · Encanador
+
+photo taken by flickr user rick · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plumber_at_work.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/construcao-civil/)
+
+### clt-28.jpg · Soldador
+
+Alfred T. Palmer (1906–1993) · Public domain  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AlfredPalmerwelder1.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/construcao-civil/)
+
+### clt-29.jpg · Gesseiro
+
+Arpingstone . This applies worldwide. In some countries this may not be legally possible; if so: Arpingstone grants anyone the right to use this work for any pu · Public domain  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plasterer_at_work_on_a_wall_arp.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/construcao-civil/)
+
+### clt-30.jpg · Operador de escavadeira
+
+kallerna · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Excavator_Postiguet_Beach_2.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/construcao-civil/)
+
+### clt-31.jpg · Motorista de caminhão
+
+Veronica538 · CC BY-SA 3.0, GFDL https://creativecommons.org/licenses/by-sa/3.0 http://www.gnu.org/copyleft/fdl.html  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Truckdriver.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/logistica-e-transporte/)
+
+### clt-32.jpg · Auxiliar de logística
+
+Tomwsulcer · CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Warehouse_in_New_Jersey_where_trucks_deliver_granite_slabs.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/logistica-e-transporte/)
+
+### clt-33.jpg · Motorista de ônibus
+
+Mrdavo85 · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Driver_Dave_Marshall_The_Friendly_Bus_Driver.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/logistica-e-transporte/)
+
+### clt-34.jpg · Conferente de carga
+
+KMJ · GFDL, CC BY-SA 3.0 http://www.gnu.org/copyleft/fdl.html http://creativecommons.org/licenses/by-sa/3.0/  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Container_01_KMJ.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/logistica-e-transporte/)
+
+### clt-35.jpg · Motorista de furgão
+
+Vauxford · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2018_Ford_Transit_Custom_300_Base_2.0_facelift.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/logistica-e-transporte/)
+
+### clt-36.jpg · Operador de empilhadeira
+
+Tennen-Gas · GFDL, CC BY-SA 3.0 http://www.gnu.org/copyleft/fdl.html http://creativecommons.org/licenses/by-sa/3.0/  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Toyota_L%26F_Geneo_005.JPG) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/logistica-e-transporte/)
+
+### clt-37.jpg · Motofretista
+
+Cheesy Mike · Public domain  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:St1300-emergency.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/logistica-e-transporte/)
+
+### clt-38.jpg · Almoxarife
+
+Pete Brown from Gambrills, MD, USA · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Teenage_Engineering_Pocket_Operators_-_PO-14_sub_%26_stock_cartons_-_2015_NAMM_Show.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/logistica-e-transporte/)
+
+### clt-39.jpg · Lavador de veículos
+
+Jacek Halicki · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2015_K%C5%82odzko%2C_ul._Dusznicka%2C_myjnia_samochodowa_02.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/logistica-e-transporte/)
+
+### clt-40.jpg · Cobrador de transporte coletivo
+
+KF at English Wikipedia · Public domain  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Seated_conductor.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/logistica-e-transporte/)
+
+### clt-41.jpg · Analista de desenvolvimento
+
+Matthew (WMF) · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coding_Shots_Annual_Plan_high_res-5.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/tecnologia-da-informacao/)
+
+### clt-42.jpg · Analista de suporte
+
+Petiatil ( talk ) on Wikipedia-en . · Public domain  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Callcentre.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/tecnologia-da-informacao/)
+
+### clt-43.jpg · Programador de sistemas
+
+Joonspoon · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Programmer_writing_code_with_Unit_Tests.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/tecnologia-da-informacao/)
+
+### clt-44.jpg · Técnico de informática
+
+Original uploader was ( BusterD ) at en.wikipedia · Public domain  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CPR_technicians_working.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/tecnologia-da-informacao/)
+
+### clt-45.jpg · Gerente de projetos de TI
+
+Wikiolo · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sitzung_von_Wiki_Loves_Broadcast_im_Kontor_Hamburg.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/tecnologia-da-informacao/)
+
+### clt-46.jpg · Analista de redes
+
+BigRiz · GFDL, CC BY-SA 3.0 http://www.gnu.org/copyleft/fdl.html http://creativecommons.org/licenses/by-sa/3.0/  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fibreoptic.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/tecnologia-da-informacao/)
+
+### clt-47.jpg · Analista de testes
+
+Radosław Smilgin · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TestingCup-Polish-Championship-in-Software-Testing-Katowice-2016.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/tecnologia-da-informacao/)
+
+### clt-48.jpg · Administrador de segurança
+
+Eclipse55 · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Datove_centrum_TCP.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/tecnologia-da-informacao/)
+
+### clt-49.jpg · Administrador de banco de dados
+
+Victor Grigas · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/tecnologia-da-informacao/)
+
+### clt-50.jpg · Arquiteto de soluções
+
+Contributed and licensed under the GFDL by the photographer, Gregory Maxwell . · GFDL 1.2 http://www.gnu.org/licenses/old-licenses/fdl-1.2.html  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Datacenter-telecom.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/tecnologia-da-informacao/)
+
+### clt-51.jpg · Faxineiro
+
+Scott Ehardt · Public domain  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Atlanta_parking_garage_settled_particulates.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/)
+
+### clt-52.jpg · Vendedor
+
+Chris Murray · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Salesman_-beach_-_bikini-_sun-27Dec2008.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/)
+
+### clt-53.jpg · Operador de caixa
+
+photo taken by flickr user Young in Panama · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cashier_at_her_register.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/)
+
+### clt-54.jpg · Repositor
+
+NYC Guru · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stop%26Shop.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/)
+
+### clt-55.jpg · Porteiro
+
+Garry Knight · CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hotel_Doormen_in_London.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/)
+
+### clt-56.jpg · Frentista
+
+Bertrand SOUBEYRAND · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Un_pompiste_Petrom_nettoie_un_pare-brise-photo_Bertrand_SOUBEYRAND.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/)
+
+### clt-57.jpg · Operador de telemarketing
+
+Petiatil ( talk ) on Wikipedia-en . · Public domain  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Callcentre.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/)
+
+### clt-58.jpg · Vigilante
+
+Chidgk1 · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:UN_security_COP26.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/)
+
+### clt-59.jpg · Açougueiro
+
+Fridolin Freudenfett · CC BY 3.0 de https://creativecommons.org/licenses/by/3.0/de/deed.en  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wiki_Loves_Mett_P1020898.JPG) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/)
+
+### clt-60.jpg · Mecânico de automóveis
+
+Ildar Sagdejev ( Specious ) · GFDL, CC BY-SA 4.0 http://www.gnu.org/copyleft/fdl.html https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2008-04-17_1989_Saab_900_Turbo_getting_new_tyres.jpg) · [Tabela salarial](https://www.salario.com.br/tabela-salarial/)
+

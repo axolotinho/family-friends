@@ -2,6 +2,7 @@ import BeatFrame from "./BeatFrame";
 import { useState, useEffect } from "react";
 import { QRCodeSVG } from "qrcode.react";
 import {
+  BriefcaseBusiness,
   Gavel,
   Weight,
   Coins,
@@ -31,19 +32,25 @@ const topics = [
   "Carros",
   "Beleza",
 ];
+const duel = (g) => ["wealth", "clt"].includes(g.kind);
+const question = (g) =>
+  g.kind === "clt"
+    ? "Qual profissão tem o maior piso salarial?"
+    : "Quem tem a maior fortuna?";
 const isAge = (g) => g.kind === "age";
 const title = (g) =>
   ({
     movies: "Cinéfilo",
     weight: "Quilomania",
     wealth: "Fortuna",
+    clt: "CLT",
     records: "Recordes",
     age: "Etarismo",
     auction: "Leilão",
   })[g.kind];
 const quiz = (g) => g.kind !== "auction";
 const answer = (g, value) => {
-  if (g.kind === "wealth") return g.names[value - 1];
+  if (duel(g)) return g.names[value - 1];
   if (g.kind === "records" || g.kind === "weight")
     return (
       value.toLocaleString("pt-BR", {
@@ -93,8 +100,12 @@ function Art({ item }) {
 function Duel({ g }) {
   const result = g.phase === "result";
   return (
-    <section className={result ? "duel revealed" : "duel"}>
-      <h2>Quem tem a maior fortuna?</h2>
+    <section
+      className={
+        "duel" + (result ? " revealed" : "") + (g.kind === "clt" ? " jobs" : "")
+      }
+    >
+      <h2>{question(g)}</h2>
       <div>
         {g.item.choices.map((c, i) => (
           <article
@@ -109,23 +120,31 @@ function Duel({ g }) {
             {result && (
               <>
                 <strong>
-                  {c.faixa ||
-                    "R$ " +
-                      (c.valor >= 1000
-                        ? c.valor / 1000
-                        : c.valor
-                      ).toLocaleString("pt-BR", { maximumFractionDigits: 3 }) +
-                      (c.valor >= 1000 ? " bi" : " mi")}
+                  {g.kind === "clt"
+                    ? cash(c.valor)
+                    : c.faixa ||
+                      "R$ " +
+                        (c.valor >= 1000
+                          ? c.valor / 1000
+                          : c.valor
+                        ).toLocaleString("pt-BR", {
+                          maximumFractionDigits: 3,
+                        }) +
+                        (c.valor >= 1000 ? " bi" : " mi")}
                 </strong>
                 <small>
-                  {c.fonte} · {c.ano}
+                  {g.kind === "clt" ? "CBO " + c.cbo : c.fonte + " · " + c.ano}
                 </small>
               </>
             )}
           </article>
         ))}
       </div>
-      <small>Patrimônio estimado · US$ 1 = R$ 5 no jogo</small>
+      <small>
+        {g.kind === "clt"
+          ? "Piso mensal de referência · Portal Salário · dez/2026"
+          : "Patrimônio estimado · US$ 1 = R$ 5 no jogo"}
+      </small>
       {result && (
         <b>
           {g.winners.length ? "★ " + g.winners.join(" e ") : "Ninguém acertou"}
@@ -180,7 +199,7 @@ export function Board({ g, owner, url, tempo }) {
   const theme =
     g.kind === "weight"
       ? 12
-      : g.kind === "wealth"
+      : duel(g)
         ? 13
         : item?.tema === "Eletrodomésticos"
           ? 14
@@ -205,7 +224,7 @@ export function Board({ g, owner, url, tempo }) {
     Film,
     Trophy,
     Weight,
-    Coins,
+    g.kind === "clt" ? BriefcaseBusiness : Coins,
     Refrigerator,
   ][Math.max(0, theme)];
   const bids = people.filter((p) => p.bid != null).sort((a, b) => b.at - a.at);
@@ -224,8 +243,8 @@ export function Board({ g, owner, url, tempo }) {
           <div className="eyebrow">
             {g.kind === "weight"
               ? "Quanto pesa?"
-              : g.kind === "wealth"
-                ? "Quem tem a maior fortuna?"
+              : duel(g)
+                ? question(g)
                 : g.kind === "movies"
                   ? "Adivinhe o ano de lançamento"
                   : g.kind === "records"
@@ -273,7 +292,7 @@ export function Board({ g, owner, url, tempo }) {
                   ? "Vendido!"
                   : "Encerrado"}
           </div>
-          {g.kind === "wealth" ? (
+          {duel(g) ? (
             <Duel g={g} />
           ) : (
             <div className="showcase">
@@ -384,6 +403,12 @@ export function Games({ g, send, url }) {
               Quilomania<small>Adivinhe o peso · 60 itens</small>
             </span>
           </button>
+          <button className="library" onClick={() => act("clt")}>
+            <BriefcaseBusiness size={35} />
+            <span>
+              CLT<small>Quem tem o maior piso? · 60 profissões</small>
+            </span>
+          </button>
           <button className="library" onClick={() => act("wealth")}>
             <Coins size={35} />
             <span>
@@ -491,6 +516,13 @@ export function Games({ g, send, url }) {
                   onChange={(e) => act("setup", { rank: e.target.checked })}
                 />
               </label>
+              {g.kind === "clt" && (
+                <small>
+                  Compare os pisos mensais da pesquisa de dezembro de 2026. Os
+                  valores variam por região, jornada e acordo coletivo. Cada
+                  acerto vale um ponto.
+                </small>
+              )}
               {g.kind === "wealth" && (
                 <small>
                   Estimativas de épocas diferentes. Para comparar, US$ 1 vale R$
@@ -707,10 +739,12 @@ export function Bidder({ g, join, send }) {
 function Bid({ g, send }) {
   const [value, set] = useState(""),
     [busy, wait] = useState(false);
-  if (g.kind === "wealth")
+  if (duel(g))
     return (
       <div className="pick">
-        <small>{clock(g)} · Quem tem a maior fortuna?</small>
+        <small>
+          {clock(g)} · {question(g)}
+        </small>
         {g.names.map((name, i) => (
           <button
             key={name}

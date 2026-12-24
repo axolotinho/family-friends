@@ -25,7 +25,6 @@ import {
   Music2,
   Music,
   Maximize,
-  Minimize,
   LockKeyhole,
   ChevronRight,
   ChevronLeft,
@@ -127,6 +126,130 @@ const icons = {
   reject: X,
   remove: X,
 };
+function AudioTrack({ s, item, send }) {
+  const el = ref(null),
+    [blocked, setBlocked] = state(false),
+    [loaded, ready] = state(false);
+  const report = (data) => send("report", { track: s.track, ...data });
+  function start() {
+    const a = el.current;
+    if (!a) return;
+    a.play()
+      .then(() => setBlocked(false))
+      .catch((e) => {
+        if (e.name === "NotAllowedError") setBlocked(true);
+        else if (e.name !== "AbortError" && el.current)
+          report({ error: "Formato indisponível nesta TV." });
+      });
+  }
+  effect(() => {
+    const controller = new AbortController();
+    let src;
+    const a = el.current;
+    fetch("/audio", {
+      method: "POST",
+      headers: {
+        "X-Room": auth.room,
+        "X-Secret": auth.secret,
+        "X-Key": item.key,
+      },
+      signal: controller.signal,
+    })
+      .then(async (r) => {
+        if (!r.ok) throw Error();
+        const blob = await r.blob();
+        if (controller.signal.aborted) return;
+        src = URL.createObjectURL(blob);
+        a.src = src;
+        ready(true);
+      })
+      .catch(() => {
+        if (!controller.signal.aborted)
+          report({ error: "Falha ao carregar o áudio. Tente novamente." });
+      });
+    return () => {
+      controller.abort();
+      a.pause();
+      a.removeAttribute("src");
+      if (src) URL.revokeObjectURL(src);
+    };
+  }, []);
+  effect(() => {
+    el.current.volume = s.volume / 100;
+  }, [s.volume]);
+  effect(() => {
+    if (!loaded) return;
+    if (s.playing) start();
+    else {
+      el.current.pause();
+      setBlocked(false);
+    }
+  }, [loaded, s.playing]);
+  return (
+    <>
+      <audio
+        ref={el}
+        onEnded={() => report({ end: true })}
+        onError={() => {
+          if (el.current?.hasAttribute("src"))
+            report({ error: "A TV não conseguiu ler este áudio." });
+        }}
+      />
+      {blocked && (
+        <button className="releaseLocal" onClick={start}>
+          Ativar som na TV
+        </button>
+      )}
+    </>
+  );
+}
+function AudioUpload({ toast, send }) {
+  const [progress, show] = state("");
+  async function upload(e) {
+    const files = Array.from(e.target.files);
+    e.target.value = "";
+    try {
+      for (const [idx, file] of files.entries()) {
+        if (file.size > 25 * 1024 * 1024)
+          throw Error("Limite de 25 MB por arquivo.");
+        show("Enviando " + (idx + 1) + " de " + files.length + "…");
+        const response = await fetch("/audio", {
+          method: "POST",
+          headers: {
+            "X-Room": auth.room,
+            "X-Secret": auth.secret,
+            "X-Name": encodeURIComponent(file.name.replace(/\.[^.]+$/, "")),
+            "Content-Type": file.type,
+          },
+          body: file,
+        });
+        if (!response.ok) throw Error(await response.text());
+      }
+      if (files.length) toast("Áudio adicionado à fila");
+    } catch (err) {
+      toast(err.message);
+    } finally {
+      show("");
+      await send("state");
+    }
+  }
+  return (
+    <label className="localFile">
+      <Music2 />
+      <span>
+        {progress || "Enviar áudio para a TV"}
+        <small>Sem vídeo · MP3, M4A, WAV, FLAC ou OGG · até 25 MB</small>
+      </span>
+      <input
+        type="file"
+        multiple
+        accept="audio/mpeg,audio/mp4,audio/wav,audio/x-wav,audio/ogg,audio/flac,.m4a,.mp3"
+        disabled={!!progress}
+        onChange={upload}
+      />
+    </label>
+  );
+}
 function Screen({ s, send }) {
   const item = s.queue[s.index],
     [flash, show] = state(null),
@@ -135,6 +258,7 @@ function Screen({ s, send }) {
     [skip, setSkip] = state(null);
   effect(() => {
     const f = () => set(!!document.fullscreenElement);
+    f();
     document.addEventListener("fullscreenchange", f);
     return () => document.removeEventListener("fullscreenchange", f);
   }, []);
@@ -143,7 +267,8 @@ function Screen({ s, send }) {
       if (e.n > last.current) {
         last.current = e.n;
         show(e);
-        if (e.type === "fx" && s.output === "tv") sound(e.data, s.volume);
+        if (e.type === "fx" && (s.output === "tv" || item?.local))
+          sound(e.data, s.volume);
         if (
           ["next", "prev"].includes(e.type) &&
           item?.list &&
@@ -163,26 +288,24 @@ function Screen({ s, send }) {
       className={
         "screen " +
         (item ? "live " : "") +
+        (item && s.playing ? "spinning " : "") +
         (s.game ? "gaming " : "") +
-        (s.output === "tv" && item ? "video" : "")
+        (s.output === "tv" && item && !item.local ? "video" : "")
       }
       onPointerDown={unlock}
     >
       <Decor active={!!item && !s.game} />
       {s.game && <Board tempo={s.tempo} g={s.game} owner={s.name} url={url} />}
       {s.showQR && <RequestQR link={url("guest", s.invite)} />}
-      <button
-        style={s.locked && !s.name ? { display: "none" } : undefined}
-        className="full"
-        title="Tela cheia"
-        onClick={() =>
-          full
-            ? document.exitFullscreen()
-            : document.documentElement.requestFullscreen?.()
-        }
-      >
-        {full ? <Minimize /> : <Maximize />}
-      </button>
+      {!full && !(s.locked && !s.name) && (
+        <button
+          className="full"
+          title="Tela cheia"
+          onClick={() => document.documentElement.requestFullscreen?.()}
+        >
+          <Maximize />
+        </button>
+      )}
       {s.locked && !s.name ? (
         <h1>Aguarde o proprietário</h1>
       ) : !item ? (
@@ -280,10 +403,11 @@ function Screen({ s, send }) {
           >
             <div
               style={{
-                backgroundImage:
-                  "url(https://i.ytimg.com/vi/" +
-                  (s.info?.id || item.id) +
-                  "/hqdefault.jpg), url(/assets/rotulo.svg)",
+                backgroundImage: item.local
+                  ? "url(/assets/rotulo.svg)"
+                  : "url(https://i.ytimg.com/vi/" +
+                    (s.info?.id || item.id) +
+                    "/hqdefault.jpg), url(/assets/rotulo.svg)",
               }}
             />
           </div>
@@ -298,8 +422,12 @@ function Screen({ s, send }) {
                     : "Em pausa")}
             </span>
           </div>
-          {s.output === "tv" && (
-            <Player s={s} item={item} send={send} skip={skip} />
+          {item.local ? (
+            <AudioTrack key={s.track} s={s} item={item} send={send} />
+          ) : (
+            s.output === "tv" && (
+              <Player s={s} item={item} send={send} skip={skip} />
+            )
           )}
         </>
       )}
@@ -357,16 +485,20 @@ function Remote({ s, send, toast }) {
         className={!pending && i === s.index ? "selected" : ""}
       >
         <div>
-          <a
-            target="_blank"
-            rel="noreferrer"
-            href={
-              "https://www.youtube.com/" +
-              (x.list ? "playlist?list=" + x.list : "watch?v=" + x.id)
-            }
-          >
-            {x === item ? s.info?.title || x.title : x.title}
-          </a>
+          {x.local ? (
+            <b>{x.title}</b>
+          ) : (
+            <a
+              target="_blank"
+              rel="noreferrer"
+              href={
+                "https://www.youtube.com/" +
+                (x.list ? "playlist?list=" + x.list : "watch?v=" + x.id)
+              }
+            >
+              {x === item ? s.info?.title || x.title : x.title}
+            </a>
+          )}
           <small>
             {x.by}
             {x.list ? " · Playlist" : ""}
@@ -440,7 +572,27 @@ function Remote({ s, send, toast }) {
                 <h2>
                   {s.info?.title || item?.title || "Escolha a primeira música"}
                 </h2>
-                {s.output === "phone" && (
+                {item?.local ? (
+                  <small>Arquivo de áudio · Som na TV</small>
+                ) : (
+                  <button
+                    className="outputToggle"
+                    aria-pressed={s.output === "phone"}
+                    onClick={() =>
+                      send("output", s.output === "phone" ? "tv" : "phone")
+                    }
+                  >
+                    {s.output === "phone"
+                      ? "TV sem vídeo · Som no celular"
+                      : "TV com vídeo e som"}
+                    <span>
+                      {s.output === "phone"
+                        ? "Tocar na TV"
+                        : "Mover para o celular"}
+                    </span>
+                  </button>
+                )}
+                {!item?.local && s.output === "phone" && (
                   <PhonePlayer s={s} item={item} send={send} />
                 )}
                 {s.error && <p>{s.error}</p>}
@@ -518,6 +670,7 @@ function Remote({ s, send, toast }) {
             )}
             {tab === "Fila" && (
               <>
+                {!guest && <AudioUpload toast={toast} send={send} />}
                 <form
                   onSubmit={async (e) => {
                     e.preventDefault();
@@ -612,7 +765,7 @@ function Remote({ s, send, toast }) {
             )}
             {tab === "Efeitos" && (
               <>
-                <h3>Onde tocar</h3>
+                <h3>Onde tocar o YouTube</h3>
                 <nav>
                   {["tv", "phone"].map((x) => (
                     <button
@@ -620,7 +773,7 @@ function Remote({ s, send, toast }) {
                       className={s.output === x ? "chosen" : ""}
                       onClick={() => s.output !== x && send("output", x)}
                     >
-                      {x === "tv" ? "TV com vídeo" : "Celular"}
+                      {x === "tv" ? "TV com vídeo" : "Celular · TV sem vídeo"}
                     </button>
                   ))}
                 </nav>

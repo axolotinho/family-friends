@@ -197,6 +197,7 @@ for (const [kind, count] of Object.entries({
   records: 60,
   weight: 60,
   wealth: 409,
+  clt: 1766,
 })) {
   test(kind + " • esgotamento, histórico em outra sala e reinício", () => {
     const r = { s: { name: "Bia" } };
@@ -207,7 +208,7 @@ for (const [kind, count] of Object.entries({
     for (let i = 0; i < count; i++) {
       const { item, roundId } = gameView(r, true);
       assert.equal(item.valor, undefined);
-      if (kind === "wealth") {
+      if (kind === "wealth" || kind === "clt") {
         assert.equal(item.choices[0].valor, undefined);
         const correct = r.game.item.valor;
         manage(r, "bid", { roundId, cents: (3 - correct) * 100 });
@@ -267,4 +268,43 @@ test("Fortuna mantém 30 perfis, descrições e duplas sem sobreposição", () =
   assert.ok(
     tv.item.choices.every((c) => !c.faixa && !c.fonte && c.valor === undefined),
   );
+});
+
+test("CLT • 60 profissões, 6 áreas, valores sigilosos e ponto para a escolha certa", () => {
+  const rows = JSON.parse(readFileSync("clt.json", "utf8"));
+  assert.equal(new Set(rows.map((x) => x.cbo)).size, 60);
+  assert.equal(new Set(rows.map((x) => x.pais)).size, 6);
+  assert.ok(
+    rows.every(
+      (x) =>
+        x.nome &&
+        x.descricao &&
+        x.valor > 0 &&
+        existsSync("imagens/" + x.imagem),
+    ),
+  );
+  const r = { s: { name: "Gabi" } };
+  manage(r, "games");
+  manage(r, "clt");
+  const secret = participant(r, r.game.code, "join", "Leo").secret;
+  manage(r, "setup", { theme: "Tecnologia", seconds: 0 });
+  manage(r, "start");
+  assert.ok(
+    r.game.deck.every(
+      (x) =>
+        x.tema === "Tecnologia" && x.choices[0].valor !== x.choices[1].valor,
+    ),
+  );
+  const tv = gameView(r, true);
+  assert.ok(tv.item.choices.every((x) => x.descricao && x.valor === undefined));
+  assert.equal(participant(r, secret, "state").item, undefined);
+  const [a, b] = r.game.item.choices,
+    correct = a.valor > b.valor ? 100 : 200;
+  assert.throws(() =>
+    participant(r, secret, "bid", { roundId: tv.roundId, cents: 300 }),
+  );
+  participant(r, secret, "bid", { roundId: tv.roundId, cents: correct });
+  manage(r, "bid", { roundId: tv.roundId, cents: 300 - correct });
+  assert.deepEqual(gameView(r, true).winners, ["Leo"]);
+  assert.ok(gameView(r, true).item.choices.every((x) => x.valor && x.cbo));
 });

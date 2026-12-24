@@ -9,7 +9,7 @@ Projeto React + Vite com servidor Node. O pacote inclui a versão compilada e o 
 3. No computador ou no navegador da TV, abra o endereço da rede local mostrado no terminal, por exemplo http://192.168.1.15:3000. Escolha o endereço do Wi-Fi se aparecer mais de um. Mantenha o servidor ligado. Se necessário, permita acesso na rede privada pelo firewall.
 4. No celular, abra o link do QR no mesmo Wi-Fi. O primeiro celular reserva o controle por dois minutos para preencher o nome. Depois, mantenha a aba aberta.
 5. Cole um link do YouTube em Fila. Em Pedidos, abra os pedidos e compartilhe o link separado. Fechar os pedidos invalida o link. O proprietário aprova ou recusa cada envio. Para começar outra sala, use Encerrar sala.
-6. A TV reproduz música e efeitos por padrão. Se o navegador bloquear o áudio, aperte Ativar som na TV com o controle remoto ou dê Play no vídeo. Em Efeitos → Onde tocar, você pode transferir a reprodução para o celular. O aparelho escolhido precisa de conexão à internet e o vídeo precisa permitir reprodução incorporada. Ao mudar a saída, o item reinicia. O vídeo fica no canto direito. O servidor desativa o Picture-in-Picture nos navegadores compatíveis.
+6. O som sai na TV por padrão. Para ouvir sem vídeo, use Fila → Enviar áudio para a TV no celular do proprietário. O YouTube exibe o vídeo no aparelho escolhido. Se o navegador bloquear o áudio, use Ativar som na TV. O botão Tela cheia desaparece ao entrar. Use Esc ou o controle da TV para sair.
 
 ## Fila e efeitos
 
@@ -44,9 +44,9 @@ O arquivo etarismo.json contém os nomes, os grupos, as datas de nascimento no f
 3. Salve e inicie uma partida nova. Sem recompilar. Em servidor remoto, envie também a pasta imagens e o JSON atualizado. Se o arquivo falhar ou o campo estiver vazio, aparece o nome do item.
 4. Também é possível editar nome, descricao e valor. Use ponto decimal no JSON e preserve id e tema para manter as associações. O servidor lê a lista ao iniciar a partida. As respostas não são enviadas ao jogador.
 
-Para produção, mantenha auction.js, leilao.json, etarismo.json, cinefilo.json, recordes.json, quilomania.json, fortuna.json e imagens junto de server.js e dist. Use npm start. O modo de desenvolvimento é para edição local.
+Para produção, mantenha auction.js, leilao.json, etarismo.json, cinefilo.json, recordes.json, quilomania.json, fortuna.json, clt.json e imagens junto de server.js e dist. Use npm start. O modo de desenvolvimento é para edição local.
 
-As imagens dos seis catálogos estão em imagens. Veja CREDITOS.md para fontes e licenças. Os valores em leilao.json são gabaritos editáveis. Para testar a lógica do jogo, rode node --test auction.test.js.
+As imagens dos sete catálogos estão em imagens. Veja CREDITOS.md para fontes e licenças. Os valores em leilao.json são gabaritos editáveis. Para testar a lógica do jogo, rode node --test auction.test.js.
 
 ## Cinéfilo
 
@@ -81,3 +81,17 @@ Em Jogos, abra o jogo e toque em Limpar histórico para liberar novamente todos 
 Web Service com uma instância. Execute npm ci && npm run build na compilação e npm start na inicialização. Os arquivos JSON e a pasta imagens devem estar no repositório.
 
 Os cartões trazem nome e contexto da carreira. Lula e Flávio Bolsonaro usam bens declarados ao TSE em 2026, sem descontar dívidas. Para Danilo Gentili vale o intervalo publicado de R$ 50 a 100 milhões. Para Pedro Cardoso, a fonte diz apenas “alguns milhões”. O jogo usa R$ 10 milhões como teto operacional para evitar comparações próximas, sem atribuir esse valor ao ator. Para Ratinho a referência é um piso. Pares com intervalos sobrepostos ou valores iguais ficam fora. Os valores de celebridades são referências de entretenimento, sem verificação contábil.
+
+## CLT
+
+Na biblioteca, abra CLT. Selecione uma área, Áreas diferentes ou Misturado. Cada rodada compara duas profissões. Quem escolher o maior piso de referência ganha um ponto. O resultado exibe os valores em reais e os códigos da Classificação Brasileira de Ocupações (CBO). O histórico da TV identifica cada dupla, independentemente da ordem.
+
+O arquivo clt.json traz 60 profissões e os links das tabelas do Portal Salário de 03/12/2026. O jogo usa a coluna Piso em reais mensais, arredondados como na tabela. Há 1.766 duplas com valores diferentes. As cifras servem como referência de jogo. Jornada, local e convenção coletiva podem mudar o piso aplicável a um contrato.
+
+O campo pais de clt.json guarda a área da profissão para compartilhar a lógica do Fortuna. Preserve os identificadores para manter o histórico.
+
+## Áudio na TV sem vídeo
+
+Em Fila, selecione um ou mais arquivos de áudio que você pode compartilhar. Os arquivos passam pelo servidor da sala e ficam temporariamente em memória. Use HTTPS fora da rede doméstica. O envio é exclusivo do proprietário. Apenas a TV da sala pode baixar os arquivos. Cada faixa aceita até 25 MB, a sala aceita até 100 MB e o servidor limita o total a 180 MB. Remover a faixa, encerrar a sala, expirar a sessão ou reiniciar o servidor descarta esses dados.
+
+MP3, M4A, OGG, WAV e FLAC dependem do suporte do navegador da TV. O nome do arquivo aparece como título. Para ouvir uma faixa adicionada a uma fila em andamento, selecione-a na lista. Os controles de pausa, avanço, volume e repetição continuam disponíveis no celular. As faixas de áudio sempre tocam na TV. A opção de trocar de aparelho se aplica aos links do YouTube e reinicia o vídeo atual.

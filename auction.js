@@ -25,6 +25,7 @@ export const kinds = [
   "records",
   "weight",
   "wealth",
+  "clt",
 ];
 export function savedHistory(input) {
   return Object.fromEntries(
@@ -60,18 +61,26 @@ function refreshLobby(r) {
 // Faixas sobrepostas ou empatadas não têm resposta inequívoca.
 const beats = (a, b) =>
   (a.minimo ?? a.valor) > (b.semTeto ? Infinity : (b.maximo ?? b.valor));
+const duel = (kind) => kind === "wealth" || kind === "clt";
 function catalog(kind) {
   if (kind === "weight")
     return JSON.parse(readFileSync("quilomania.json", "utf8"));
-  if (kind === "wealth") {
-    const people = JSON.parse(readFileSync("fortuna.json", "utf8")),
+  if (duel(kind)) {
+    const people = JSON.parse(
+        readFileSync(kind === "clt" ? "clt.json" : "fortuna.json", "utf8"),
+      ),
       pairs = [];
     for (const a of people)
       for (const b of people)
         if (a.id < b.id && (beats(a, b) || beats(b, a)))
           pairs.push({
             id: a.id * 1000 + b.id,
-            tema: a.pais === b.pais ? a.pais : "Brasil × Mundo",
+            tema:
+              a.pais === b.pais
+                ? a.pais
+                : kind === "clt"
+                  ? "Áreas diferentes"
+                  : "Brasil × Mundo",
             choices: [a, b],
           });
     return pairs;
@@ -104,7 +113,7 @@ function reveal(g) {
   const gap = (p) => Math.abs(p.bid - Math.round(g.item.valor * 100));
   const best = Math.min(...bids.map(gap));
   g.winners = bids
-    .filter((p) => (g.kind === "wealth" ? gap(p) === 0 : gap(p) === best))
+    .filter((p) => (duel(g.kind) ? gap(p) === 0 : gap(p) === best))
     .map((p) => {
       p.score++;
       return p.name;
@@ -118,7 +127,7 @@ function open(r) {
   r.history ??= savedHistory();
   r.history[g.kind].push(g.item.id);
   r.rev = (r.rev || 0) + 1;
-  if (g.kind === "wealth") {
+  if (duel(g.kind)) {
     if (randomInt(2)) g.item.choices.reverse();
     const [a, b] = g.item.choices;
     g.item.valor = beats(a, b) ? 1 : 2;
@@ -148,7 +157,7 @@ function view(g, role, me) {
     g;
   const data = {
     kind: g.kind,
-    ...(g.kind === "wealth" && g.item
+    ...(duel(g.kind) && g.item
       ? {
           names: g.item.choices.map((x) => x.nome),
           bios: g.item.choices.map((x) => x.descricao),
@@ -200,13 +209,13 @@ function view(g, role, me) {
   if (role === "tv" && g.item) {
     const { id, nome, descricao, imagem, tema, foco, zoom } = g.item;
     data.item = { id, nome, descricao, imagem, tema, foco, zoom };
-    if (g.kind === "wealth")
+    if (duel(g.kind))
       data.item.choices = g.item.choices.map(
-        ({ nome, imagem, valor, ano, fonte, faixa, descricao }) => ({
+        ({ nome, imagem, valor, ano, fonte, faixa, cbo, descricao }) => ({
           descricao,
           nome,
           imagem,
-          ...(phase === "result" ? { valor, ano, fonte, faixa } : {}),
+          ...(phase === "result" ? { valor, ano, fonte, faixa, cbo } : {}),
         }),
       );
   }
@@ -252,8 +261,7 @@ function placeBid(g, p, v) {
     g.phase === "bid" && g.roundId === v.roundId && p.bid == null,
     g.kind !== "auction" ? "Palpites encerrados" : "Lance encerrado",
   );
-  if (g.kind === "wealth")
-    must([100, 200].includes(v.cents), "Escolha uma pessoa.");
+  if (duel(g.kind)) must([100, 200].includes(v.cents), "Escolha A ou B.");
   else if (g.kind === "movies")
     must(
       Number.isInteger(v.cents) &&
