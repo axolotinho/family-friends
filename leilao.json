@@ -1438,5 +1438,165 @@
     "descricao": "Pacote de 500 g. Grão de textura cremosa usado em dobradinhas e ensopados.",
     "valor": 13.49,
     "imagem": "lote-180.jpg"
+  },
+  {
+    "id": 180,
+    "tema": "Eletrodomésticos",
+    "nome": "Fogão a gás de piso 4 bocas",
+    "descricao": "Mesa de aço, grades individuais e forno com porta de vidro.",
+    "valor": 949.0,
+    "imagem": "lote-181.jpg"
+  },
+  {
+    "id": 181,
+    "tema": "Eletrodomésticos",
+    "nome": "Cooktop de indução 4 zonas",
+    "descricao": "Mesa de vidro preto com controles sensíveis ao toque.",
+    "valor": 2199.0,
+    "imagem": "lote-182.jpg"
+  },
+  {
+    "id": 182,
+    "tema": "Eletrodomésticos",
+    "nome": "Micro-ondas Panasonic de bancada",
+    "descricao": "Forno de 32 litros com porta espelhada e painel digital.",
+    "valor": 899.0,
+    "imagem": "lote-183.jpg"
+  },
+  {
+    "id": 183,
+    "tema": "Eletrodomésticos",
+    "nome": "Forno de convecção halógeno",
+    "descricao": "Modelo de bancada com cuba de vidro de 12 litros e tampa aquecedora.",
+    "valor": 449.0,
+    "imagem": "lote-184.jpg"
+  },
+  {
+    "id": 184,
+    "tema": "Eletrodomésticos",
+    "nome": "Geladeira Samsung duplex",
+    "descricao": "Modelo de duas portas com congelador superior e capacidade de 400 litros.",
+    "valor": 3499.0,
+    "imagem": "lote-185.jpg"
+  },
+  {
+    "id": 185,
+    "tema": "Eletrodomésticos",
+    "nome": "Lava-louças de embutir 14 serviços",
+    "descricao": "Com dois cestos deslizantes e ciclo para panelas.",
+    "valor": 4099.0,
+    "imagem": "lote-186.jpg"
+  },
+  {
+    "id": 186,
+    "tema": "Eletrodomésticos",
+    "nome": "Lavadora frontal inverter 11 kg",
+    "descricao": "Abertura frontal, cesto de inox e centrifugação de alta velocidade.",
+    "valor": 2899.0,
+    "imagem": "lote-187.jpg"
+  },
+  {
+    "id": 187,
+    "tema": "Eletrodomésticos",
+    "nome": "Secadora Whirlpool Cabrio",
+    "descricao": "Modelo elétrico de piso com abertura frontal e sensor de umidade.",
+    "valor": 4299.0,
+    "imagem": "lote-188.jpg"
+  },
+  {
+    "id": 188,
+    "tema": "Eletrodomésticos",
+    "nome": "Batedeira portátil de 5 velocidades",
+    "descricao": "Par de batedores removíveis e botão para ejetar as hastes.",
+    "valor": 119.0,
+    "imagem": "lote-189.jpg"
+  },
+  {
+    "id": 189,
+    "tema": "Eletrodomésticos",
+    "nome": "Panela elétrica de arroz 6 xícaras",
+    "descricao": "Cuba antiaderente e função automática de aquecimento.",
+    "valor": 189.0,
+    "imagem": "lote-190.png"
+  },
+  {
+    "id": 190,
+    "tema": "Eletrodomésticos",
+    "nome": "Torradeira digital Hamilton Beach",
+    "descricao": "Duas fendas com ajuste eletrônico do nível de tostagem.",
+    "valor": 349.0,
+    "imagem": "lote-191.png"
+  },
+  {
+    "id": 191,
+    "tema": "Eletrodomésticos",
+    "nome": "Máquina de waffle dupla",
+    "descricao": "Chapas quadriculadas com revestimento antiaderente e trava.",
+    "valor": 219.0,
+    "imagem": "lote-192.jpg"
+  },
+  {
+    "id": 192,
+    "tema": "Eletrodomésticos",
+    "nome": "Máquina de espresso Rocket",
+    "descricao": "Cafeteira italiana semiautomática com corpo em inox e vaporizador.",
+    "valor": 15990.0,
+    "imagem": "lote-193.jpg"
+  },
+  {
+    "id": 193,
+    "tema": "Eletrodomésticos",
+    "nome": "Robô aspirador compacto",
+    "descricao": "Modelo de entrada com sensores de obstáculos e escovas laterais.",
+    "valor": 549.0,
+    "imagem": "lote-194.jpg"
+  },
+  {
+    "id": 194,
+    "tema": "Eletrodomésticos",
+    "nome": "Ferro a vapor com spray",
+    "descricao": "Reservatório integrado e seletor de temperatura para diferentes tecidos.",
+    "valor": 139.0,
+    "imagem": "lote-195.jpg"
+  },
+  {
+    "id": 195,
+    "tema": "Eletrodomésticos",
+    "nome": "Processador de alimentos 700 W",
+    "descricao": "Tigela transparente, lâmina em S e disco fatiador.",
+    "valor": 389.0,
+    "imagem": "lote-196.jpg"
+  },
+  {
+    "id": 196,
+    "tema": "Eletrodomésticos",
+    "nome": "Crock-Pot de cozimento lento",
+    "descricao": "Panela elétrica de cerâmica com seletor de potência e tampa de vidro.",
+    "valor": 469.0,
+    "imagem": "lote-197.jpg"
+  },
+  {
+    "id": 197,
+    "tema": "Eletrodomésticos",
+    "nome": "Panificadora automática de 900 g",
+    "descricao": "Mistura a massa, deixa crescer e assa o pão no mesmo recipiente.",
+    "valor": 669.0,
+    "imagem": "lote-198.jpg"
+  },
+  {
+    "id": 198,
+    "tema": "Eletrodomésticos",
+    "nome": "Sanduicheira de placas triangulares",
+    "descricao": "Prepara dois sanduíches e sela as bordas do pão.",
+    "valor": 99.0,
+    "imagem": "lote-199.jpg"
+  },
+  {
+    "id": 199,
+    "tema": "Eletrodomésticos",
+    "nome": "Forno elétrico duplo de embutir",
+    "descricao": "Dois compartimentos independentes com acabamento em inox.",
+    "valor": 8990.0,
+    "imagem": "lote-200.jpg"
   }
 ]

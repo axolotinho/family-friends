@@ -1776,3 +1776,310 @@ Al Vazquez · CC BY 3.0 https://creativecommons.org/licenses/by/3.0
 Jason7825 at en.wikipedia · Public domain  
 [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Baby_pram.jpg)
 
+
+# Eletrodomésticos
+
+Fotos ilustrativas. Os preços são fictícios.
+
+### lote-181.jpg · Fogão a gás de piso 4 bocas
+
+The original uploader was Quadell at English Wikipedia . · CC BY-SA 3.0, GFDL http://creativecommons.org/licenses/by-sa/3.0/ http://www.gnu.org/copyleft/fdl.html  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gas_stove.jpg)
+
+### lote-182.jpg · Cooktop de indução 4 zonas
+
+Erik1980 · GFDL, CC BY-SA 3.0 http://www.gnu.org/copyleft/fdl.html http://creativecommons.org/licenses/by-sa/3.0/  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kookplaat_inductie.JPG)
+
+### lote-183.jpg · Micro-ondas Panasonic de bancada
+
+Mrbeastmodeallday · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Panasonic_NN-SD69LS_20220410.jpg)
+
+### lote-184.jpg · Forno de convecção halógeno
+
+Bagoto · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tabletop_convection_oven.jpg)
+
+### lote-185.jpg · Geladeira Samsung duplex
+
+Kskhh · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_Samsung_Refrigerator.jpg)
+
+### lote-186.jpg · Lava-louças de embutir 14 serviços
+
+No machine-readable author provided. Piotrus assumed (based on copyright claims). · GFDL, CC BY-SA 3.0 http://www.gnu.org/copyleft/fdl.html https://creativecommons.org/licenses/by-sa/3.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dishwasher_with_dishes.JPG)
+
+### lote-187.jpg · Lavadora frontal inverter 11 kg
+
+LG전자 · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LG_%EB%93%9C%EB%9F%BC%EC%84%B8%ED%83%81%EA%B8%B0%EC%99%80_%EC%8B%9D%EA%B8%B0%EC%84%B8%EC%B2%99%EA%B8%B0%2C_%EC%98%81%EA%B5%AD%EC%84%9C_%EB%AC%BC%EC%82%AC%EC%9A%A9_%ED%9A%A8%EC%9C%A8_%EC%B5%9C%EC%9A%B0%EC%88%98_%EC%A0%9C%ED%92%88_%EC%88%98%EC%83%81.jpg)
+
+### lote-188.jpg · Secadora Whirlpool Cabrio
+
+Baron Maddock · CC BY 4.0 https://creativecommons.org/licenses/by/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Whirlpool_Cabrio_Dryer.jpg)
+
+### lote-189.jpg · Batedeira portátil de 5 velocidades
+
+Donovan Govan. · GFDL, CC BY-SA 3.0 http://www.gnu.org/copyleft/fdl.html http://creativecommons.org/licenses/by-sa/3.0/  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Handheld_Electric_Beater.jpg)
+
+### lote-190.png · Panela elétrica de arroz 6 xícaras
+
+Quiet Hut · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rice_Cooker_1.png)
+
+### lote-191.png · Torradeira digital Hamilton Beach
+
+Consumer Reports · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Consumer_Reports_-_Hamilton_Beach_Digital_toaster.tiff)
+
+### lote-192.jpg · Máquina de waffle dupla
+
+Benoît Prieur (1975–) · CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Un_appareil_%C3%A9lectrique_%C3%A0_gaufres_en_France_en_d%C3%A9cembre_2021.jpg)
+
+### lote-193.jpg · Máquina de espresso Rocket
+
+HungryHuy · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rocket_silver_metal_espresso_machine_on_table.jpg)
+
+### lote-194.jpg · Robô aspirador compacto
+
+Stephan M. Höhne. Original uploader was Stephanhoehne at German Wikipedia · CC BY-SA 2.0 de https://creativecommons.org/licenses/by-sa/2.0/de/deed.en  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reinigungsroboter_tcm_100.JPG)
+
+### lote-195.jpg · Ferro a vapor com spray
+
+Sokolikmawwer0 · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Teal_and_white_electric_steam_iron_-_side_view.jpg)
+
+### lote-196.jpg · Processador de alimentos 700 W
+
+Donovan Govan · GFDL, CC BY-SA 3.0 http://www.gnu.org/copyleft/fdl.html http://creativecommons.org/licenses/by-sa/3.0/  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Food_Processor_2.jpg)
+
+### lote-197.jpg · Crock-Pot de cozimento lento
+
+Janine from Mililani, Hawaii, United States · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Crock_pot.jpg)
+
+### lote-198.jpg · Panificadora automática de 900 g
+
+Ashley Pomeroy · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Breadmaker_7988.jpg)
+
+### lote-199.jpg · Sanduicheira de placas triangulares
+
+Beto29 · edição de Ubcule · CC BY-SA 3.0, GFDL http://creativecommons.org/licenses/by-sa/3.0/ http://www.gnu.org/copyleft/fdl.html  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sandwich_toaster_open.jpg)
+
+### lote-200.jpg · Forno elétrico duplo de embutir
+
+Brandon Carson from San Carlos, USA · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Double_oven.jpg)
+
+
+# Quilomania
+
+Fotos compartilhadas com o Leilão. Créditos acima por nome do arquivo. Pesos aproximados para o jogo, arredondados a até duas casas.
+
+# Fortuna
+
+Valores em milhões de reais com conversão fixa de R$ 5 por dólar. As estimativas variam entre fontes e datas. Para Michael Jackson vale o espólio em 2024.
+
+- [Rico · 2026](https://riconnect.rico.com.vc/blog/artistas-mais-ricos-do-brasil-e-do-mundo/)
+- [O Futbolero · 2026](https://www.ofutebolero.com.br/jogadores/depois-de-gastar-com-festas-veja-quanto-dinheiro-tem-agora-adriano-o-imperador-20260428.html)
+- [Exame · 2025](https://exame.com/negocios/qual-a-fortuna-de-virginia-veja-qual-o-patrimonio-de-influencer-envolvida-em-cpi-das-bets/)
+- [Celebrity Net Worth · 2026](https://www.celebritynetworth.com/richest-athletes/richest-soccer/neymar-net-worth/)
+- [People • espólio · 2024](https://people.com/michael-jackson-was-over-usd500-million-in-debt-at-time-of-death-new-court-documents-reveal-8670327)
+- [Forbes · 2025](https://forbes.com.br/web-stories/bilionarios-forbes-2025-as-celebridades-mais-ricas-do-mundo/)
+- [InfoMoney · 2025](https://www.infomoney.com.br/web-stories/celebridades-bilionarias-mundo-valores/)
+
+### fortuna-30.jpg · Silvio Santos
+
+Unknown Unknown · Public domain  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:S%C3%ADlvio_Santos_circa_1970%28cropped%29.tiff)
+
+### fortuna-60.jpg · Adriano Imperador
+
+José Cruz/A Br · CC BY 3.0 br https://creativecommons.org/licenses/by/3.0/br/deed.en  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Adriano_2009_%28cropped%29.jpg)
+
+### fortuna-34.jpg · Xuxa
+
+Multishow · CC BY 3.0 https://creativecommons.org/licenses/by/3.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xuxa_Meneghel_2020.jpg)
+
+### fortuna-35.jpg · Virginia Fonseca
+
+Edilson Rodrigues/Agência Senado · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Virginia_Fonseca_na_CPI_das_BETS.jpg)
+
+### fortuna-32.jpg · Neymar
+
+Bryan Berlin · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg)
+
+### fortuna-62.jpg · Faustão
+
+Sérgio (Savaman) Savarese · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Faustosilva.jpg)
+
+### fortuna-31.jpg · Michael Jackson
+
+Matthew Rolston; Distributed by Epic Records · Public domain  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg)
+
+### fortuna-39.png · Taylor Swift
+
+iHeartRadioCA · CC BY 3.0 https://creativecommons.org/licenses/by/3.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png)
+
+### fortuna-40.png · Rihanna
+
+SIGMA · CC BY 3.0 https://creativecommons.org/licenses/by/3.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rihanna_Fenty_2018.png)
+
+### fortuna-44.jpg · Oprah Winfrey
+
+US Embassy South Africa · Public domain  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Oprah_Winfrey_2016.jpg)
+
+### fortuna-45.jpg · Steven Spielberg
+
+Martin Kraft · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MKr25402_Steven_Spielberg_%28Berlinale_2023%29_%283x4_cropped%29.jpg)
+
+### fortuna-46.jpg · Michael Jordan
+
+DOD photo by D. Myles Cullen · Public domain  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Michael_Jordan_in_2014.jpg)
+
+### fortuna-49.jpg · George Lucas
+
+Gage Skidmore · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:George_Lucas_by_Gage_Skidmore.jpg)
+
+### fortuna-50.jpg · LeBron James
+
+Erik Drost · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LeBron_James_%2851959977144%29_%28cropped2%29.jpg)
+
+
+## Fortuna · novas referências
+
+[UOL • bens declarados · 2026](https://noticias.uol.com.br/eleicoes/2026/08/17/patrimonio-dos-candidatos-a-presidente-em-2026-veja-o-que-cada-um-declarou.amp.htm)
+
+### fortuna-100.jpg · Lula
+
+Ricardo Stuckert/PR · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28ombros%29_denoise.jpg)
+
+[UOL • bens declarados · 2026](https://noticias.uol.com.br/eleicoes/2026/08/17/patrimonio-dos-candidatos-a-presidente-em-2026-veja-o-que-cada-um-declarou.amp.htm)
+
+### fortuna-101.jpg · Flávio Bolsonaro
+
+Agência Senado · Attribution  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Foto_oficial_do_senador_Fl%C3%A1vio_Bolsonaro_%28v._AgSen%29_%283x4%29.jpg)
+
+[Sabe Tudo • estimativa ampla · 2025](https://www.youtube.com/watch?v=cIbo71xdrbM)
+
+### fortuna-102.jpg · Pedro Cardoso
+
+TV Brasil · CC BY 3.0 br https://creativecommons.org/licenses/by/3.0/br/deed.en  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pedro_Cardoso_TV_Brasil.jpg)
+
+[Tribuna de Minas · 2025](https://tribunademinas.com.br/colunas/maistendencias/roberto-carlos-e-milionario-e-boa-parte-nao-vem-da-musica/)
+
+### fortuna-103.jpg · Roberto Carlos
+
+Teca Lamboglia from São Paulo, Brasil · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Roberto_Carlos_Credicard_Hall_%2842626066250%29.jpg)
+
+[Celebrity Net Worth · 2026](https://www.celebritynetworth.com/richest-celebrities/actors/terry-crews-net-worth/)
+
+### fortuna-104.jpg · Terry Crews
+
+Gage Skidmore · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Terry_Crews_by_Gage_Skidmore_5.jpg)
+
+[Jornal do Bolsão · 2025](https://jornaldobolsao.com.br/patrimonio-fortuna-de-danilo-gentili/)
+
+### fortuna-105.jpg · Danilo Gentili
+
+Palácio do Planalto · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2019_Presidente_Jair_Bolsonaro_no_Programa_The_Noite_do_SBT_-_47968955187_%28cropped%29.jpg)
+
+[Metrópoles • espólio · 2024](https://www.metropoles.com/celebridades/briga-por-heranca-de-gugu-liberato-chega-ao-fim-veja-valor-da-fortuna)
+
+### fortuna-106.jpg · Gugu Liberato
+
+Renato Cipriano · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Renato_Cipriano_e_Gugu_Liberato.jpg)
+
+[Cruzeiro do Sul · 2026](https://www.jornalcruzeiro.com.br/tendencias/enquanto-luciano-huck-tem-r-1-bilhao-fortuna-de-faustao-e-ainda-maior/)
+
+### fortuna-107.jpg · Luciano Huck
+
+Romério Cunha · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Luciano_Huck_in_April_2019.jpg)
+
+[IstoÉ · 2023](https://istoe.com.br/apos-faturar-r-18-milhoes-para-a-globo-saiba-valor-do-patrimonio-de-ana-maria-braga)
+
+### fortuna-108.jpg · Ana Maria Braga
+
+Multishow · CC BY 3.0 https://creativecommons.org/licenses/by/3.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ana_Maria_Braga_in_2019_01.jpg)
+
+[UOL • valor mínimo · 2026](https://www.uol.com.br/splash/noticias/2026/03/13/ratinho-processado-por-erika-hilton-tem-fortuna-de-r-530-milhoes.amp.htm)
+
+### fortuna-109.jpg · Ratinho
+
+Governo do Estado de São Paulo · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Entrevista_ao_Programa_do_Ratinho_no_SBT_%28cropped%29.jpg)
+
+[Celebrity Net Worth · 2026](https://www.celebritynetworth.com/richest-celebrities/actors/jim-carrey-net-worth/)
+
+### fortuna-112.jpg · Jim Carrey
+
+SHOWTIME · CC BY 3.0 https://creativecommons.org/licenses/by/3.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jim_Carrey_2020_cropped.jpg)
+
+[Celebrity Net Worth · 2026](https://www.celebritynetworth.com/richest-celebrities/richest-comedians/rowan-atkinson-net-worth/)
+
+### fortuna-113.jpg · Rowan Atkinson
+
+Eva Rinaldi (1971–) · CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rowan_Atkinson%2C_2011.jpg)
+
+[Celebrity Net Worth · 2026](https://www.celebritynetworth.com/richest-celebrities/actors/jackie-chan-net-worth/)
+
+### fortuna-114.jpg · Jackie Chan
+
+Segolene Liger · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jackie_Chan_%283x4_cropped%29.jpg)
+
+[Celebrity Net Worth · 2026](https://www.celebritynetworth.com/richest-celebrities/models/gisele-bundchen-net-worth/)
+
+### fortuna-115.jpg · Gisele Bündchen
+
+Tiago Chediak · CC BY 2.0 https://creativecommons.org/licenses/by/2.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gisele_Bundchen2.jpg)
+
+[Celebrity Net Worth · 2026](https://www.celebritynetworth.com/richest-athletes/wrestlers/the-rock-net-worth/)
+
+### fortuna-116.jpg · Dwayne Johnson
+
+Harald Krichel (1969–) · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dwayne_Johnson-1764_%284x5_cropped_with_moderate_headroom%29.jpg)
+
+[Forbes · 2025](https://forbes.com.br/forbes-money/2025/04/bilionarios-forbes-2025-as-celebridades-mais-ricas-do-mundo/)
+
+### fortuna-147.jpg · Tiger Woods
+
+The White House · Public domain  
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_%2854341713089%29_%28cropped%29.jpg)
+

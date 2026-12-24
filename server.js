@@ -1,4 +1,4 @@
-import { manage, participant, gameView } from "./auction.js";
+import { savedHistory, manage, participant, gameView } from "./auction.js";
 import http from "node:http";
 import { readFile } from "node:fs/promises";
 import { randomBytes } from "node:crypto";
@@ -65,6 +65,8 @@ function run({ room, secret, action: a, value: v }) {
     room = token();
     rooms.set(room, {
       seq: 0,
+      history: savedHistory(v),
+      rev: 0,
       tv: token(),
       pair: token(),
       last: Date.now(),
@@ -297,6 +299,9 @@ function run({ room, secret, action: a, value: v }) {
     : {
         ...s,
         game: gameView(r, tv),
+        ...(tv && a === "state" && v !== r.rev
+          ? { history: r.history, rev: r.rev }
+          : {}),
         locked: !!r.owner,
         pair: tv && !r.owner ? r.pair : undefined,
         invite: owner || (tv && s.showQR) ? r.invite : undefined,
@@ -320,7 +325,7 @@ http
         let data = "";
         for await (const part of req) {
           data += part;
-          check(data.length < 5000);
+          check(data.length < 16000);
         }
         res.end(JSON.stringify(run(JSON.parse(data))));
       } catch (e) {

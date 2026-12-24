@@ -25,7 +25,7 @@ Em Pedidos, abra os pedidos e toque em Mostrar QR na TV. O QR aparece no canto i
 
 Em Jogos, selecione Iniciar jogos na TV e depois Leilão. O proprietário entra automaticamente com o nome do controle. Pode tocar em Começar mesmo sozinho e dar lances pelo painel Jogos. Cada convidado abre o QR da partida em seu próprio celular e escolhe o nome. Use o X para retirar participantes. A entrada fecha ao iniciar. O anfitrião controla a partida.
 
-Marque um ou mais temas no Leilão. Todos os temas inclui 180 itens, com 40 de Mercado e 20 em cada outro tema. Desmarcar a última opção restaura o catálogo completo. O máximo de rodadas acompanha a seleção, sem repetição. Cada pessoa dá um lance por rodada. Digite 1250,50 para R$ 1.250,50. A rodada encerra com todos os lances, pelo cronômetro ou pelo botão do anfitrião. A menor diferença absoluta vence, inclusive quando o lance ultrapassa o valor. Empatados recebem um ponto cada. Sem ranking há apenas o resultado de cada rodada. Até 40 jogadores por sala, incluindo o proprietário.
+Marque um ou mais temas no Leilão. A opção Todos os temas inclui 200 itens, com 40 de Mercado e 20 em cada outro tema. Desmarcar a última opção restaura o catálogo completo. O máximo de rodadas acompanha a seleção, sem repetição. Cada pessoa dá um lance por rodada. Digite 1250,50 para R$ 1.250,50. A rodada encerra com todos os lances, pelo cronômetro ou pelo botão do anfitrião. A menor diferença absoluta vence, inclusive quando o lance ultrapassa o valor. Empatados recebem um ponto cada. Sem ranking há apenas o resultado de cada rodada. Até 40 jogadores por sala, incluindo o proprietário.
 
 Os valores são referências fictícias em reais para diversão. Para obras de arte, o desafio usa uma avaliação fictícia do original. Não são cotações, laudos ou despesas históricas. Os lances não envolvem dinheiro real.
 
@@ -44,9 +44,9 @@ O arquivo etarismo.json contém os nomes, os grupos, as datas de nascimento no f
 3. Salve e inicie uma partida nova. Sem recompilar. Em servidor remoto, envie também a pasta imagens e o JSON atualizado. Se o arquivo falhar ou o campo estiver vazio, aparece o nome do item.
 4. Também é possível editar nome, descricao e valor. Use ponto decimal no JSON e preserve id e tema para manter as associações. O servidor lê a lista ao iniciar a partida. As respostas não são enviadas ao jogador.
 
-Para produção, mantenha auction.js, leilao.json, etarismo.json, cinefilo.json, recordes.json e imagens junto de server.js e dist. Use npm start. O modo de desenvolvimento é para edição local.
+Para produção, mantenha auction.js, leilao.json, etarismo.json, cinefilo.json, recordes.json, quilomania.json, fortuna.json e imagens junto de server.js e dist. Use npm start. O modo de desenvolvimento é para edição local.
 
-As 340 imagens dos quatro catálogos estão em imagens. Veja CREDITOS.md para fontes e licenças. Os valores em leilao.json são gabaritos editáveis. Para testar a lógica do jogo, rode node --test auction.test.js.
+As imagens dos seis catálogos estão em imagens. Veja CREDITOS.md para fontes e licenças. Os valores em leilao.json são gabaritos editáveis. Para testar a lógica do jogo, rode node --test auction.test.js.
 
 ## Cinéfilo
 
@@ -61,3 +61,23 @@ A menor diferença vence. Ative Modo estouro para eliminar os palpites acima da 
 Os novos catálogos cinefilo.json e recordes.json ficam ao lado de server.js. Mantenha os dois na hospedagem junto com a pasta imagens. As fotografias ilustram as perguntas, inclusive por associação com lugares, objetos ou modalidades. Veja CREDITOS.md para as fontes.
 
 A moldura dos jogos acompanha o BPM selecionado em Efeitos. Se a pulsação musical estiver parada, os jogos usam 110 BPM. A preferência por movimento reduzido suaviza o efeito. A animação não analisa o áudio.
+
+## Histórico da TV
+
+A TV guarda os identificadores das rodadas abertas em localStorage, na chave family-friends:seen:v1. Cada jogo tem uma lista própria. Uma nova sala no mesmo endereço e navegador reaproveita o histórico. Use uma aba de TV por vez. Uma TV diferente, outro domínio, dados apagados ou uma janela privada nova começam do zero. O servidor mantém a cópia da sala em memória. Se faltar acesso ao armazenamento, o histórico fica limitado à sala atual.
+
+Em Jogos, abra o jogo e toque em Limpar histórico para liberar novamente todos os temas dele. A ação pede confirmação. Se houver poucos itens novos, o limite de rodadas diminui. Sem itens disponíveis, a partida fica bloqueada até mudar a seleção ou limpar o histórico.
+
+## Quilomania
+
+60 desafios com fotos reaproveitadas do Leilão. O peso é uma referência aproximada do jogo e varia conforme a versão, o porte e os acessórios. Use a unidade indicada na TV e no celular. São aceitas duas casas decimais. Vence a menor distância. O gabarito está em quilomania.json.
+
+## Fortuna
+
+30 pessoas formam 409 duplas. Escolha A ou B. Cada acerto vale um ponto. Os valores de fortuna.json estão em milhões de reais com câmbio fixo de jogo de R$ 5 por dólar. São estimativas publicadas em anos diferentes, sem atualização monetária, e podem divergir entre fontes. A comparação usa o patrimônio estimado ou espólio, e não a renda anual. Fontes e anos aparecem na revelação. As referências estão em CREDITOS.md. Uma mesma pessoa pode enfrentar adversários diferentes.
+
+## Render
+
+Web Service com uma instância. Execute npm ci && npm run build na compilação e npm start na inicialização. Os arquivos JSON e a pasta imagens devem estar no repositório.
+
+Os cartões trazem nome e contexto da carreira. Lula e Flávio Bolsonaro usam bens declarados ao TSE em 2026, sem descontar dívidas. Para Danilo Gentili vale o intervalo publicado de R$ 50 a 100 milhões. Para Pedro Cardoso, a fonte diz apenas “alguns milhões”. O jogo usa R$ 10 milhões como teto operacional para evitar comparações próximas, sem atribuir esse valor ao ator. Para Ratinho a referência é um piso. Pares com intervalos sobrepostos ou valores iguais ficam fora. Os valores de celebridades são referências de entretenimento, sem verificação contábil.

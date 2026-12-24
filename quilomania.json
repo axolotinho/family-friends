@@ -1,0 +1,542 @@
+[
+  {
+    "id": 30,
+    "nome": "Apple iPhone 15 Pro",
+    "descricao": "Modelo de 6,1 polegadas com estrutura de titânio, sem capa.",
+    "tema": "Tecnologia",
+    "unidade": "kg",
+    "valor": 0.19,
+    "imagem": "lote-31.jpg"
+  },
+  {
+    "id": 31,
+    "nome": "Sony PlayStation 5",
+    "descricao": "Primeira versão com leitor de discos, sem controle.",
+    "tema": "Tecnologia",
+    "unidade": "kg",
+    "valor": 4.5,
+    "imagem": "lote-32.png"
+  },
+  {
+    "id": 32,
+    "nome": "Nintendo Switch V2",
+    "descricao": "Console portátil com os dois Joy-Con encaixados.",
+    "tema": "Tecnologia",
+    "unidade": "kg",
+    "valor": 0.4,
+    "imagem": "lote-33.jpg"
+  },
+  {
+    "id": 33,
+    "nome": "Apple AirPods Max",
+    "descricao": "Fones de ouvido com arco de aço inox, sem o estojo.",
+    "tema": "Tecnologia",
+    "unidade": "kg",
+    "valor": 0.38,
+    "imagem": "lote-34.jpg"
+  },
+  {
+    "id": 34,
+    "nome": "Canon EOS 5D Mark IV",
+    "descricao": "Corpo da câmera com bateria e cartão, sem lente.",
+    "tema": "Tecnologia",
+    "unidade": "kg",
+    "valor": 0.89,
+    "imagem": "lote-35.jpg"
+  },
+  {
+    "id": 35,
+    "nome": "Nintendo Game Boy Color",
+    "descricao": "Portátil de tela colorida, sem as duas pilhas AA.",
+    "tema": "Tecnologia",
+    "unidade": "kg",
+    "valor": 0.14,
+    "imagem": "lote-36.png"
+  },
+  {
+    "id": 36,
+    "nome": "Sony Alpha 7 III",
+    "descricao": "Corpo da câmera com bateria e cartão, sem objetiva.",
+    "tema": "Tecnologia",
+    "unidade": "kg",
+    "valor": 0.65,
+    "imagem": "lote-37.jpg"
+  },
+  {
+    "id": 37,
+    "nome": "Xbox Series X",
+    "descricao": "Console preto original com leitor de discos, sem acessórios.",
+    "tema": "Tecnologia",
+    "unidade": "kg",
+    "valor": 4.45,
+    "imagem": "lote-38.png"
+  },
+  {
+    "id": 38,
+    "nome": "Valve Steam Deck",
+    "descricao": "Versão original de tela LCD, sem estojo.",
+    "tema": "Tecnologia",
+    "unidade": "kg",
+    "valor": 0.67,
+    "imagem": "lote-39.png"
+  },
+  {
+    "id": 39,
+    "nome": "Meta Quest 3",
+    "descricao": "Visor de realidade mista com a tira padrão, sem controles.",
+    "tema": "Tecnologia",
+    "unidade": "kg",
+    "valor": 0.52,
+    "imagem": "lote-40.jpg"
+  },
+  {
+    "id": 91,
+    "nome": "Nintendo 64",
+    "descricao": "Console de cartuchos, sem fontes e controles.",
+    "tema": "Tecnologia",
+    "unidade": "kg",
+    "valor": 1.1,
+    "imagem": "lote-92.jpg"
+  },
+  {
+    "id": 92,
+    "nome": "Sega Dreamcast",
+    "descricao": "Console branco da Sega com leitor de discos, sem acessórios.",
+    "tema": "Tecnologia",
+    "unidade": "kg",
+    "valor": 1.5,
+    "imagem": "lote-93.png"
+  },
+  {
+    "id": 93,
+    "nome": "Sony PSP-1000",
+    "descricao": "Primeiro modelo do portátil Sony, com bateria.",
+    "tema": "Tecnologia",
+    "unidade": "kg",
+    "valor": 0.28,
+    "imagem": "lote-94.png"
+  },
+  {
+    "id": 94,
+    "nome": "Nintendo Wii",
+    "descricao": "Console original da Nintendo sem base ou controles.",
+    "tema": "Tecnologia",
+    "unidade": "kg",
+    "valor": 1.2,
+    "imagem": "lote-95.png"
+  },
+  {
+    "id": 96,
+    "nome": "Macintosh 128K",
+    "descricao": "Computador de 1984 com monitor integrado, sem teclado.",
+    "tema": "Tecnologia",
+    "unidade": "kg",
+    "valor": 7.5,
+    "imagem": "lote-97.jpg"
+  },
+  {
+    "id": 50,
+    "nome": "Fender Stratocaster",
+    "descricao": "Guitarra de corpo sólido com três captadores, sem estojo.",
+    "tema": "Instrumentos",
+    "unidade": "kg",
+    "valor": 3.5,
+    "imagem": "lote-51.jpg"
+  },
+  {
+    "id": 51,
+    "nome": "Gibson Les Paul R9",
+    "descricao": "Guitarra com tampo de maple e corpo de mogno, sem correia.",
+    "tema": "Instrumentos",
+    "unidade": "kg",
+    "valor": 4.0,
+    "imagem": "lote-52.jpg"
+  },
+  {
+    "id": 52,
+    "nome": "Roland TR-808",
+    "descricao": "Caixa de ritmos analógica com sequenciador de passos.",
+    "tema": "Instrumentos",
+    "unidade": "kg",
+    "valor": 5.0,
+    "imagem": "lote-53.jpg"
+  },
+  {
+    "id": 53,
+    "nome": "Yamaha DX7",
+    "descricao": "Sintetizador de 61 teclas da primeira geração.",
+    "tema": "Instrumentos",
+    "unidade": "kg",
+    "valor": 14.2,
+    "imagem": "lote-54.jpg"
+  },
+  {
+    "id": 54,
+    "nome": "Shure SM58-LC",
+    "descricao": "Microfone vocal com grade de aço, sem cabo.",
+    "tema": "Instrumentos",
+    "unidade": "kg",
+    "valor": 0.3,
+    "imagem": "lote-55.jpg"
+  },
+  {
+    "id": 55,
+    "nome": "Technics SL-1200MK2",
+    "descricao": "Toca-discos de tração direta com prato de alumínio.",
+    "tema": "Instrumentos",
+    "unidade": "kg",
+    "valor": 12.0,
+    "imagem": "lote-56.jpg"
+  },
+  {
+    "id": 56,
+    "nome": "Moog Minimoog Model D",
+    "descricao": "Sintetizador monofônico com painel inclinável de madeira.",
+    "tema": "Instrumentos",
+    "unidade": "kg",
+    "valor": 12.7,
+    "imagem": "lote-57.jpg"
+  },
+  {
+    "id": 59,
+    "nome": "Korg M1",
+    "descricao": "Estação de trabalho musical original de 61 teclas.",
+    "tema": "Instrumentos",
+    "unidade": "kg",
+    "valor": 13.5,
+    "imagem": "lote-60.png"
+  },
+  {
+    "id": 116,
+    "nome": "Roland Jupiter-8",
+    "descricao": "Sintetizador analógico de oito vozes, sem suporte.",
+    "tema": "Instrumentos",
+    "unidade": "kg",
+    "valor": 22.0,
+    "imagem": "lote-117.jpg"
+  },
+  {
+    "id": 118,
+    "nome": "Hammond B-3",
+    "descricao": "Órgão eletromecânico com banco e pedaleira, sem caixa Leslie.",
+    "tema": "Instrumentos",
+    "unidade": "kg",
+    "valor": 193.0,
+    "imagem": "lote-119.jpg"
+  },
+  {
+    "id": 40,
+    "nome": "Gato Bengal",
+    "descricao": "Felino adulto de pelagem manchada e porte atlético.",
+    "tema": "Animais",
+    "unidade": "kg",
+    "valor": 5.0,
+    "imagem": "lote-41.jpg"
+  },
+  {
+    "id": 41,
+    "nome": "Maine Coon black silver",
+    "descricao": "Macho adulto dessa raça de gatos de grande porte.",
+    "tema": "Animais",
+    "unidade": "kg",
+    "valor": 8.0,
+    "imagem": "lote-42.jpg"
+  },
+  {
+    "id": 42,
+    "nome": "Gato Sphynx",
+    "descricao": "Gato adulto conhecido pela pele quase sem pelos.",
+    "tema": "Animais",
+    "unidade": "kg",
+    "valor": 4.0,
+    "imagem": "lote-43.jpg"
+  },
+  {
+    "id": 43,
+    "nome": "Shiba Inu vermelho",
+    "descricao": "Cão japonês adulto de cauda enrolada.",
+    "tema": "Animais",
+    "unidade": "kg",
+    "valor": 10.0,
+    "imagem": "lote-44.jpg"
+  },
+  {
+    "id": 44,
+    "nome": "Samoieda branco",
+    "descricao": "Macho adulto com pelagem dupla, originário da Sibéria.",
+    "tema": "Animais",
+    "unidade": "kg",
+    "valor": 25.0,
+    "imagem": "lote-45.jpg"
+  },
+  {
+    "id": 45,
+    "nome": "Buldogue francês tigrado",
+    "descricao": "Cão adulto de orelhas eretas e corpo compacto.",
+    "tema": "Animais",
+    "unidade": "kg",
+    "valor": 12.0,
+    "imagem": "lote-46.jpg"
+  },
+  {
+    "id": 46,
+    "nome": "Border Collie preto e branco",
+    "descricao": "Cão de pastoreio adulto de porte médio.",
+    "tema": "Animais",
+    "unidade": "kg",
+    "valor": 19.0,
+    "imagem": "lote-47.jpg"
+  },
+  {
+    "id": 47,
+    "nome": "Cavalo Frísio",
+    "descricao": "Cavalo adulto de pelagem escura e crina longa.",
+    "tema": "Animais",
+    "unidade": "kg",
+    "valor": 650.0,
+    "imagem": "lote-48.jpg"
+  },
+  {
+    "id": 48,
+    "nome": "Cabra Anglo-Nubiana",
+    "descricao": "Fêmea adulta dessa raça caprina de orelhas longas.",
+    "tema": "Animais",
+    "unidade": "kg",
+    "valor": 60.0,
+    "imagem": "lote-49.jpg"
+  },
+  {
+    "id": 49,
+    "nome": "Vaca Holandesa",
+    "descricao": "Vaca leiteira adulta de pelagem malhada.",
+    "tema": "Animais",
+    "unidade": "kg",
+    "valor": 680.0,
+    "imagem": "lote-50.jpg"
+  },
+  {
+    "id": 104,
+    "nome": "Pug",
+    "descricao": "Cão adulto de focinho curto e cauda enrolada.",
+    "tema": "Animais",
+    "unidade": "kg",
+    "valor": 7.0,
+    "imagem": "lote-105.jpg"
+  },
+  {
+    "id": 105,
+    "nome": "Golden Retriever",
+    "descricao": "Macho adulto de pelagem dourada e porte grande.",
+    "tema": "Animais",
+    "unidade": "kg",
+    "valor": 32.0,
+    "imagem": "lote-106.jpg"
+  },
+  {
+    "id": 106,
+    "nome": "Husky Siberiano",
+    "descricao": "Macho adulto dessa raça de cães de trenó.",
+    "tema": "Animais",
+    "unidade": "kg",
+    "valor": 23.0,
+    "imagem": "lote-107.jpg"
+  },
+  {
+    "id": 107,
+    "nome": "Dálmata",
+    "descricao": "Cão adulto de pelagem branca com manchas escuras.",
+    "tema": "Animais",
+    "unidade": "kg",
+    "valor": 27.0,
+    "imagem": "lote-108.jpg"
+  },
+  {
+    "id": 109,
+    "nome": "Alpaca Huacaya",
+    "descricao": "Camelídeo andino adulto de lã densa e encaracolada.",
+    "tema": "Animais",
+    "unidade": "kg",
+    "valor": 65.0,
+    "imagem": "lote-110.jpg"
+  },
+  {
+    "id": 22,
+    "nome": "Bugatti Veyron 16.4",
+    "descricao": "Superesportivo francês com motor W16, em ordem de marcha.",
+    "tema": "Transportes",
+    "unidade": "toneladas",
+    "valor": 1.89,
+    "imagem": "lote-23.jpg"
+  },
+  {
+    "id": 24,
+    "nome": "Lamborghini Aventador S",
+    "descricao": "Versão cupê V12, com peso a seco.",
+    "tema": "Transportes",
+    "unidade": "toneladas",
+    "valor": 1.58,
+    "imagem": "lote-25.jpg"
+  },
+  {
+    "id": 26,
+    "nome": "Ferrari F40",
+    "descricao": "Superesportivo italiano com carroceria de compósitos, a seco.",
+    "tema": "Transportes",
+    "unidade": "toneladas",
+    "valor": 1.1,
+    "imagem": "lote-27.jpg"
+  },
+  {
+    "id": 27,
+    "nome": "Rolls-Royce Phantom VIII",
+    "descricao": "Sedã de luxo com entre-eixos padrão, em ordem de marcha.",
+    "tema": "Transportes",
+    "unidade": "toneladas",
+    "valor": 2.56,
+    "imagem": "lote-28.jpg"
+  },
+  {
+    "id": 29,
+    "nome": "McLaren P1",
+    "descricao": "Híbrido britânico de produção limitada, peso a seco.",
+    "tema": "Transportes",
+    "unidade": "toneladas",
+    "valor": 1.4,
+    "imagem": "lote-30.jpg"
+  },
+  {
+    "id": 120,
+    "nome": "Volkswagen Fusca 1300",
+    "descricao": "Clássico brasileiro com motor traseiro, sem ocupantes.",
+    "tema": "Transportes",
+    "unidade": "kg",
+    "valor": 780.0,
+    "imagem": "lote-121.jpg"
+  },
+  {
+    "id": 122,
+    "nome": "DeLorean DMC-12",
+    "descricao": "Cupê de aço inox com portas asa de gaivota, em ordem de marcha.",
+    "tema": "Transportes",
+    "unidade": "toneladas",
+    "valor": 1.23,
+    "imagem": "lote-123.jpg"
+  },
+  {
+    "id": 123,
+    "nome": "BMW i8",
+    "descricao": "Híbrido plug-in na versão cupê, sem motorista.",
+    "tema": "Transportes",
+    "unidade": "toneladas",
+    "valor": 1.49,
+    "imagem": "lote-124.jpg"
+  },
+  {
+    "id": 124,
+    "nome": "Tesla Cybertruck",
+    "descricao": "Picape elétrica de dois motores, sem carga.",
+    "tema": "Transportes",
+    "unidade": "toneladas",
+    "valor": 3.0,
+    "imagem": "lote-125.jpg"
+  },
+  {
+    "id": 126,
+    "nome": "Fiat Nuova 500",
+    "descricao": "Modelo italiano original de 1957, sem passageiros.",
+    "tema": "Transportes",
+    "unidade": "kg",
+    "valor": 499.0,
+    "imagem": "lote-127.jpg"
+  },
+  {
+    "id": 129,
+    "nome": "Toyota GR Supra",
+    "descricao": "Cupê com motor de seis cilindros 3.0, sem ocupantes.",
+    "tema": "Transportes",
+    "unidade": "toneladas",
+    "valor": 1.52,
+    "imagem": "lote-130.png"
+  },
+  {
+    "id": 132,
+    "nome": "Ferrari Enzo",
+    "descricao": "Modelo italiano V12, peso a seco.",
+    "tema": "Transportes",
+    "unidade": "toneladas",
+    "valor": 1.26,
+    "imagem": "lote-133.jpg"
+  },
+  {
+    "id": 133,
+    "nome": "Citroën 2CV",
+    "descricao": "Versão 2CV 6 com motor de dois cilindros, sem passageiros.",
+    "tema": "Transportes",
+    "unidade": "kg",
+    "valor": 560.0,
+    "imagem": "lote-134.jpg"
+  },
+  {
+    "id": 136,
+    "nome": "Aston Martin DB5",
+    "descricao": "Cupê britânico de seis cilindros em ordem de marcha.",
+    "tema": "Transportes",
+    "unidade": "toneladas",
+    "valor": 1.47,
+    "imagem": "lote-137.jpg"
+  },
+  {
+    "id": 139,
+    "nome": "Mazda MX-5 NA",
+    "descricao": "Primeira geração do roadster japonês, com motor 1.6.",
+    "tema": "Transportes",
+    "unidade": "kg",
+    "valor": 960.0,
+    "imagem": "lote-140.jpg"
+  },
+  {
+    "id": 86,
+    "nome": "Airbus A380-800",
+    "descricao": "Avião de dois andares. Considere o peso máximo de decolagem.",
+    "tema": "Transportes",
+    "unidade": "toneladas",
+    "valor": 575.0,
+    "imagem": "lote-87.jpg"
+  },
+  {
+    "id": 87,
+    "nome": "Gulfstream G650",
+    "descricao": "Jato executivo de longo alcance. Considere o peso máximo de decolagem.",
+    "tema": "Transportes",
+    "unidade": "toneladas",
+    "valor": 45.18,
+    "imagem": "lote-88.jpg"
+  },
+  {
+    "id": 88,
+    "nome": "Concorde da British Airways",
+    "descricao": "Avião supersônico de passageiros. Considere o peso máximo de decolagem.",
+    "tema": "Transportes",
+    "unidade": "toneladas",
+    "valor": 185.07,
+    "imagem": "lote-89.jpg"
+  },
+  {
+    "id": 89,
+    "nome": "Boeing 747-8 Intercontinental",
+    "descricao": "Jumbo com quatro motores. Considere o peso máximo de decolagem.",
+    "tema": "Transportes",
+    "unidade": "toneladas",
+    "valor": 447.7,
+    "imagem": "lote-90.jpg"
+  },
+  {
+    "id": 138,
+    "nome": "Volkswagen Kombi",
+    "descricao": "Furgão clássico com motor traseiro, vazio e sem passageiros.",
+    "tema": "Transportes",
+    "unidade": "toneladas",
+    "valor": 1.25,
+    "imagem": "lote-139.jpg"
+  }
+]

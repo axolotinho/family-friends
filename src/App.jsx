@@ -38,6 +38,15 @@ const [role = "tv", room, key] = location.hash.slice(1).split("/");
 const bidder = role === "play";
 const tv = !role || role === "tv",
   guest = role === "guest";
+const seenKey = "family-friends:seen:v1";
+let revision = -1;
+function readHistory() {
+  try {
+    return JSON.parse(localStorage.getItem(seenKey) || "{}");
+  } catch {
+    return {};
+  }
+}
 let auth = { room, secret: key },
   serial = 0,
   applied = 0;
@@ -671,7 +680,15 @@ export default function App() {
   async function send(a, v) {
     const n = ++serial;
     try {
-      const data = await api(a, v);
+      const data = await api(a, tv && a === "state" ? revision : v);
+      if (tv && data.history && data.rev > revision) {
+        try {
+          localStorage.setItem(seenKey, JSON.stringify(data.history));
+        } catch {
+          toast("Sem acesso ao armazenamento. O histórico só vale nesta sala.");
+        }
+        revision = data.rev;
+      }
       if (a === "close") {
         fail("Sala encerrada");
         return;
@@ -698,7 +715,7 @@ export default function App() {
       try {
         if (tv) {
           const saved = sessionStorage.tv;
-          auth = saved ? JSON.parse(saved) : await api("create");
+          auth = saved ? JSON.parse(saved) : await api("create", readHistory());
           sessionStorage.tv = JSON.stringify(auth);
         } else if (bidder) {
           auth.secret = localStorage["player" + key] || key;

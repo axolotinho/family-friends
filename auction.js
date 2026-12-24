@@ -18,7 +18,65 @@ const brasilia = new Intl.DateTimeFormat("sv-SE", {
   month: "2-digit",
   day: "2-digit",
 });
+export const kinds = [
+  "auction",
+  "age",
+  "movies",
+  "records",
+  "weight",
+  "wealth",
+];
+export function savedHistory(input) {
+  return Object.fromEntries(
+    kinds.map((k) => [
+      k,
+      Array.isArray(input?.[k])
+        ? [...new Set(input[k].filter(Number.isSafeInteger))]
+        : [],
+    ]),
+  );
+}
+function remaining(r, kind) {
+  const used = new Set(r.history?.[kind]);
+  return catalog(kind).filter((x) => !used.has(x.id));
+}
+function refreshLobby(r) {
+  const g = r.game;
+  const counts = { Misturado: 0 },
+    used = new Set(r.history?.[g.kind]);
+  for (const row of catalog(g.kind)) {
+    counts[row.tema] ??= 0;
+    if (!used.has(row.id)) {
+      counts[row.tema]++;
+      counts.Misturado++;
+    }
+  }
+  g.counts = counts;
+  g.maxRounds = g.themes.length
+    ? g.themes.reduce((n, t) => n + counts[t], 0)
+    : counts.Misturado;
+  g.total = Math.min(g.total || 5, g.maxRounds);
+}
+// Faixas sobrepostas ou empatadas não têm resposta inequívoca.
+const beats = (a, b) =>
+  (a.minimo ?? a.valor) > (b.semTeto ? Infinity : (b.maximo ?? b.valor));
 function catalog(kind) {
+  if (kind === "weight")
+    return JSON.parse(readFileSync("quilomania.json", "utf8"));
+  if (kind === "wealth") {
+    const people = JSON.parse(readFileSync("fortuna.json", "utf8")),
+      pairs = [];
+    for (const a of people)
+      for (const b of people)
+        if (a.id < b.id && (beats(a, b) || beats(b, a)))
+          pairs.push({
+            id: a.id * 1000 + b.id,
+            tema: a.pais === b.pais ? a.pais : "Brasil × Mundo",
+            choices: [a, b],
+          });
+    return pairs;
+  }
+
   if (kind === "movies" || kind === "records")
     return JSON.parse(
       readFileSync(
@@ -46,7 +104,7 @@ function reveal(g) {
   const gap = (p) => Math.abs(p.bid - Math.round(g.item.valor * 100));
   const best = Math.min(...bids.map(gap));
   g.winners = bids
-    .filter((p) => gap(p) === best)
+    .filter((p) => (g.kind === "wealth" ? gap(p) === 0 : gap(p) === best))
     .map((p) => {
       p.score++;
       return p.name;
@@ -54,8 +112,17 @@ function reveal(g) {
   g.phase = "result";
   g.until = null;
 }
-function open(g) {
+function open(r) {
+  const g = r.game;
   g.item = g.deck[g.round++];
+  r.history ??= savedHistory();
+  r.history[g.kind].push(g.item.id);
+  r.rev = (r.rev || 0) + 1;
+  if (g.kind === "wealth") {
+    if (randomInt(2)) g.item.choices.reverse();
+    const [a, b] = g.item.choices;
+    g.item.valor = beats(a, b) ? 1 : 2;
+  }
   if (g.kind === "age") {
     g.item.valor = ageOn(g.item.nascimento, brasilia.format(new Date()));
   }
@@ -81,6 +148,12 @@ function view(g, role, me) {
     g;
   const data = {
     kind: g.kind,
+    ...(g.kind === "wealth" && g.item
+      ? {
+          names: g.item.choices.map((x) => x.nome),
+          bios: g.item.choices.map((x) => x.descricao),
+        }
+      : {}),
     limit: g.limit,
     unit: g.item?.unidade,
     digits: g.item?.casas,
@@ -127,6 +200,15 @@ function view(g, role, me) {
   if (role === "tv" && g.item) {
     const { id, nome, descricao, imagem, tema, foco, zoom } = g.item;
     data.item = { id, nome, descricao, imagem, tema, foco, zoom };
+    if (g.kind === "wealth")
+      data.item.choices = g.item.choices.map(
+        ({ nome, imagem, valor, ano, fonte, faixa, descricao }) => ({
+          descricao,
+          nome,
+          imagem,
+          ...(phase === "result" ? { valor, ano, fonte, faixa } : {}),
+        }),
+      );
   }
   return data;
 }
@@ -170,7 +252,9 @@ function placeBid(g, p, v) {
     g.phase === "bid" && g.roundId === v.roundId && p.bid == null,
     g.kind !== "auction" ? "Palpites encerrados" : "Lance encerrado",
   );
-  if (g.kind === "movies")
+  if (g.kind === "wealth")
+    must([100, 200].includes(v.cents), "Escolha uma pessoa.");
+  else if (g.kind === "movies")
     must(
       Number.isInteger(v.cents) &&
         v.cents % 100 === 0 &&
@@ -210,11 +294,16 @@ export function manage(r, a, v) {
   }
   must(g);
   tick(g);
-  if (["auction", "age", "movies", "records"].includes(a)) {
-    const list = catalog(a),
-      counts = { Misturado: list.length };
-    for (const entry of list)
-      counts[entry.tema] = (counts[entry.tema] || 0) + 1;
+  if (a === "resetSeen") {
+    must(g.phase === "lobby" && v === g.kind);
+    r.history ??= savedHistory();
+    r.history[g.kind] = [];
+    r.rev = (r.rev || 0) + 1;
+    refreshLobby(r);
+    return;
+  }
+  if (kinds.includes(a)) {
+    const counts = {};
     r.game = {
       phase: "lobby",
       kind: a,
@@ -227,9 +316,10 @@ export function manage(r, a, v) {
       rank: true,
       theme: "Misturado",
       themes: [],
-      maxRounds: list.length,
+      maxRounds: 0,
       seconds: 30,
     };
+    refreshLobby(r);
     return;
   }
   if (a === "bid") {
@@ -246,7 +336,7 @@ export function manage(r, a, v) {
   }
   if (a === "setup") {
     must(g.phase === "lobby");
-    const options = { ...g, ...v };
+    const options = { ...g, total: g.total || 5, ...v };
     let themes = g.themes;
     const valid = (key) =>
       typeof key === "string" && Object.hasOwn(g.counts, key);
@@ -288,15 +378,19 @@ export function manage(r, a, v) {
       g.phase === "lobby" && g.people.length,
       "Aguarde pelo menos um jogador",
     );
-    g.deck = catalog(g.kind).filter(
+    must(g.total > 0, "Não há itens inéditos nessa seleção.");
+    g.deck = remaining(r, g.kind).filter(
       (x) => !g.themes.length || g.themes.includes(x.tema),
     );
-    must(g.deck.length >= g.total);
+    must(
+      g.deck.length >= g.total,
+      "Itens inéditos insuficientes. Reduza as rodadas.",
+    );
     for (let i = g.deck.length - 1; i > 0; i--) {
       const j = randomInt(i + 1);
       [g.deck[i], g.deck[j]] = [g.deck[j], g.deck[i]];
     }
-    open(g);
+    open(r);
     return;
   }
   if (a === "reveal") {
@@ -306,7 +400,7 @@ export function manage(r, a, v) {
   }
   if (a === "advance") {
     must(g.phase === "result" && g.roundId === v);
-    if (g.round < g.total) open(g);
+    if (g.round < g.total) open(r);
     else g.phase = "final";
     return;
   }
@@ -315,6 +409,7 @@ export function manage(r, a, v) {
     g.round = 0;
     g.item = null;
     g.phase = "lobby";
+    refreshLobby(r);
     g.people.forEach((p) => {
       p.score = 0;
       p.bid = null;

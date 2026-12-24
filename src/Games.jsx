@@ -3,6 +3,9 @@ import { useState, useEffect } from "react";
 import { QRCodeSVG } from "qrcode.react";
 import {
   Gavel,
+  Weight,
+  Coins,
+  Refrigerator,
   Film,
   Trophy,
   Car,
@@ -32,13 +35,16 @@ const isAge = (g) => g.kind === "age";
 const title = (g) =>
   ({
     movies: "Cinéfilo",
+    weight: "Quilomania",
+    wealth: "Fortuna",
     records: "Recordes",
     age: "Etarismo",
     auction: "Leilão",
   })[g.kind];
 const quiz = (g) => g.kind !== "auction";
 const answer = (g, value) => {
-  if (g.kind === "records")
+  if (g.kind === "wealth") return g.names[value - 1];
+  if (g.kind === "records" || g.kind === "weight")
     return (
       value.toLocaleString("pt-BR", {
         minimumFractionDigits:
@@ -82,6 +88,50 @@ function Art({ item }) {
         <b>{item.nome}</b>
       )}
     </div>
+  );
+}
+function Duel({ g }) {
+  const result = g.phase === "result";
+  return (
+    <section className={result ? "duel revealed" : "duel"}>
+      <h2>Quem tem a maior fortuna?</h2>
+      <div>
+        {g.item.choices.map((c, i) => (
+          <article
+            className={result && g.price === i + 1 ? "won" : ""}
+            key={c.nome}
+          >
+            <img src={"/imagens/" + c.imagem} alt={c.nome} />
+            <b>
+              {result && g.price === i + 1 ? "★" : i ? "B" : "A"} · {c.nome}
+            </b>
+            <span>{c.descricao}</span>
+            {result && (
+              <>
+                <strong>
+                  {c.faixa ||
+                    "R$ " +
+                      (c.valor >= 1000
+                        ? c.valor / 1000
+                        : c.valor
+                      ).toLocaleString("pt-BR", { maximumFractionDigits: 3 }) +
+                      (c.valor >= 1000 ? " bi" : " mi")}
+                </strong>
+                <small>
+                  {c.fonte} · {c.ano}
+                </small>
+              </>
+            )}
+          </article>
+        ))}
+      </div>
+      <small>Patrimônio estimado · US$ 1 = R$ 5 no jogo</small>
+      {result && (
+        <b>
+          {g.winners.length ? "★ " + g.winners.join(" e ") : "Ninguém acertou"}
+        </b>
+      )}
+    </section>
   );
 }
 function Scores({ people }) {
@@ -128,13 +178,19 @@ export function Board({ g, owner, url, tempo }) {
   const { phase, item, people, rank, round, total } = g;
   const age = quiz(g);
   const theme =
-    g.kind === "movies"
-      ? 10
-      : g.kind === "records"
-        ? 11
-        : age && g.kind === "age"
-          ? 9
-          : topics.indexOf(item?.tema);
+    g.kind === "weight"
+      ? 12
+      : g.kind === "wealth"
+        ? 13
+        : item?.tema === "Eletrodomésticos"
+          ? 14
+          : g.kind === "movies"
+            ? 10
+            : g.kind === "records"
+              ? 11
+              : age && g.kind === "age"
+                ? 9
+                : topics.indexOf(item?.tema);
   const Motif = [
     Gavel,
     Landmark,
@@ -148,6 +204,9 @@ export function Board({ g, owner, url, tempo }) {
     Clapperboard,
     Film,
     Trophy,
+    Weight,
+    Coins,
+    Refrigerator,
   ][Math.max(0, theme)];
   const bids = people.filter((p) => p.bid != null).sort((a, b) => b.at - a.at);
   return (
@@ -163,13 +222,17 @@ export function Board({ g, owner, url, tempo }) {
       ) : phase === "lobby" ? (
         <div className="inviteTV">
           <div className="eyebrow">
-            {g.kind === "movies"
-              ? "Adivinhe o ano de lançamento"
-              : g.kind === "records"
-                ? "Qual é a marca?"
-                : age
-                  ? "Adivinhe a idade de hoje"
-                  : "Descubra o valor disso"}
+            {g.kind === "weight"
+              ? "Quanto pesa?"
+              : g.kind === "wealth"
+                ? "Quem tem a maior fortuna?"
+                : g.kind === "movies"
+                  ? "Adivinhe o ano de lançamento"
+                  : g.kind === "records"
+                    ? "Qual é a marca?"
+                    : age
+                      ? "Adivinhe a idade de hoje"
+                      : "Descubra o valor disso"}
           </div>
           <h1>{title(g)}</h1>
           <section className="cornerQR">
@@ -178,8 +241,18 @@ export function Board({ g, owner, url, tempo }) {
           </section>
           <b>{people.length} na sala</b>
           <p>
-            {g.theme} · {total} rodada{total === 1 ? "" : "s"} ·{" "}
-            {g.seconds ? g.seconds + " s" : "Sem limite"}
+            {!total ? (
+              g.kind === "auction" ? (
+                "Todos os lotes desta seleção já apareceram."
+              ) : (
+                "Todas as rodadas desta seleção já apareceram."
+              )
+            ) : (
+              <>
+                {g.theme} · {total} rodada{total === 1 ? "" : "s"} ·{" "}
+                {g.seconds ? g.seconds + " s" : "Sem limite"}
+              </>
+            )}
           </p>
         </div>
       ) : phase === "final" ? (
@@ -200,58 +273,68 @@ export function Board({ g, owner, url, tempo }) {
                   ? "Vendido!"
                   : "Encerrado"}
           </div>
-          <div className="showcase">
-            <Art key={item.id} item={item} />
-            <div className="clue">
-              <h1>{item.nome}</h1>
-              <p>
-                {isAge(g)
-                  ? phase === "result"
-                    ? "Nascimento em " + g.born.split("-").reverse().join("/")
-                    : "Quantos anos tem hoje?"
-                  : item.descricao}
-              </p>
-              {phase === "result" ? (
-                <>
-                  <strong>{answer(g, g.price)}</strong>
+          {g.kind === "wealth" ? (
+            <Duel g={g} />
+          ) : (
+            <div className="showcase">
+              <Art key={item.id} item={item} />
+              <div className="clue">
+                <h1>{item.nome}</h1>
+                <p>
+                  {isAge(g)
+                    ? phase === "result"
+                      ? "Nascimento em " + g.born.split("-").reverse().join("/")
+                      : "Quantos anos tem hoje?"
+                    : item.descricao}
+                </p>
+                {phase === "result" ? (
+                  <>
+                    <strong>{answer(g, g.price)}</strong>
+                    <b>
+                      {g.limit && bids.length && !g.winners.length
+                        ? "Todos estouraram"
+                        : g.winners.length
+                          ? "★ " + g.winners.join(" e ")
+                          : age
+                            ? "Sem palpites"
+                            : "Sem lances"}
+                    </b>
+                  </>
+                ) : (
                   <b>
-                    {g.limit && bids.length && !g.winners.length
-                      ? "Todos estouraram"
-                      : g.winners.length
-                        ? "★ " + g.winners.join(" e ")
-                        : age
-                          ? "Sem palpites"
-                          : "Sem lances"}
+                    {bids.length} de {people.length}{" "}
+                    {age ? "palpites" : "lances"}
                   </b>
-                </>
-              ) : (
-                <b>
-                  {bids.length} de {people.length} {age ? "palpites" : "lances"}
-                </b>
-              )}
-              {g.kind === "movies" ? (
-                <small>Em que ano o filme estreou?</small>
-              ) : g.kind === "records" ? (
-                <small>
-                  Responda em {g.unit} ·{" "}
-                  {g.limit
-                    ? "Só vale até a marca, inclusive."
-                    : "Vence o palpite mais próximo."}
-                </small>
-              ) : age ? (
-                <small>
-                  {phase === "result"
-                    ? "A menor diferença vence."
-                    : "A foto pode ser antiga. Os palpites só aparecem no fim."}
-                </small>
-              ) : (
-                <small>
-                  Valor de referência do jogo{" "}
-                  {theme === 1 ? "· estimativa fictícia" : ""}
-                </small>
-              )}
+                )}
+                {g.kind === "weight" ? (
+                  <small>
+                    Peso de referência em {g.unit} · Vence o palpite mais
+                    próximo.
+                  </small>
+                ) : g.kind === "movies" ? (
+                  <small>Em que ano o filme estreou?</small>
+                ) : g.kind === "records" ? (
+                  <small>
+                    Responda em {g.unit} ·{" "}
+                    {g.limit
+                      ? "Só vale até a marca, inclusive."
+                      : "Vence o palpite mais próximo."}
+                  </small>
+                ) : age ? (
+                  <small>
+                    {phase === "result"
+                      ? "A menor diferença vence."
+                      : "A foto pode ser antiga. Os palpites só aparecem no fim."}
+                  </small>
+                ) : (
+                  <small>
+                    Valor de referência do jogo{" "}
+                    {theme === 1 ? "· estimativa fictícia" : ""}
+                  </small>
+                )}
+              </div>
             </div>
-          </div>
+          )}
           <BidStrip bids={bids} g={g} />
         </div>
       )}
@@ -295,6 +378,18 @@ export function Games({ g, send, url }) {
       {phase === "waiting" ? (
         <>
           <h2>Biblioteca de jogos</h2>
+          <button className="library" onClick={() => act("weight")}>
+            <Weight size={35} />
+            <span>
+              Quilomania<small>Adivinhe o peso · 60 itens</small>
+            </span>
+          </button>
+          <button className="library" onClick={() => act("wealth")}>
+            <Coins size={35} />
+            <span>
+              Fortuna<small>Quem tem o maior patrimônio? · 30 pessoas</small>
+            </span>
+          </button>
           <button className="library" onClick={() => act("movies")}>
             <Film size={35} />
             <span>
@@ -310,7 +405,7 @@ export function Games({ g, send, url }) {
           <button className="library" onClick={() => act("auction")}>
             <Gavel size={35} />
             <span>
-              Leilão<small>Descubra o valor disso · 180 itens</small>
+              Leilão<small>Descubra o valor disso · 200 itens</small>
             </span>
           </button>
           <button className="library" onClick={() => act("age")}>
@@ -358,16 +453,17 @@ export function Games({ g, send, url }) {
                 option("theme", "Tema", Object.keys(g.counts))
               )}
               {option("seconds", "Tempo", [0, 10, 15, 20, 30, 45, 60, 90, 120])}
-              {option(
-                "total",
-                "Rodadas",
-                Array.from(
-                  {
-                    length: g.maxRounds,
-                  },
-                  (_, i) => i + 1,
-                ),
-              )}
+              {g.maxRounds > 0 &&
+                option(
+                  "total",
+                  "Rodadas",
+                  Array.from(
+                    {
+                      length: g.maxRounds,
+                    },
+                    (_, i) => i + 1,
+                  ),
+                )}
               {g.kind === "records" && (
                 <>
                   <label>
@@ -395,8 +491,47 @@ export function Games({ g, send, url }) {
                   onChange={(e) => act("setup", { rank: e.target.checked })}
                 />
               </label>
-              <button disabled={!people.length} onClick={() => act("start")}>
+              {g.kind === "wealth" && (
+                <small>
+                  Estimativas de épocas diferentes. Para comparar, US$ 1 vale R$
+                  5 no jogo. Acertou, ganhou um ponto.
+                </small>
+              )}
+              {!g.maxRounds ? (
+                <p role="alert">
+                  {g.counts.Misturado
+                    ? "Você já viu todos os itens desta seleção. Escolha outro tema."
+                    : g.kind === "auction"
+                      ? "Você já viu todos os itens do Leilão nesta TV."
+                      : "Você já viu todas as rodadas de " +
+                        title(g) +
+                        " nesta TV."}
+                </p>
+              ) : (
+                <p>
+                  {g.maxRounds}{" "}
+                  {g.maxRounds === 1
+                    ? "rodada inédita disponível"
+                    : "rodadas inéditas disponíveis"}
+                </p>
+              )}
+              <button
+                disabled={!people.length || !g.maxRounds}
+                onClick={() => act("start")}
+              >
                 Começar
+              </button>
+              <button
+                className="plain"
+                onClick={() =>
+                  confirm(
+                    "Apagar o histórico de " +
+                      title(g) +
+                      " nesta TV e liberar todos os itens deste jogo?",
+                  ) && act("resetSeen", g.kind)
+                }
+              >
+                Limpar histórico de {title(g)}
               </button>
             </>
           ) : phase === "final" ? (
@@ -572,7 +707,27 @@ export function Bidder({ g, join, send }) {
 function Bid({ g, send }) {
   const [value, set] = useState(""),
     [busy, wait] = useState(false);
-  if (g.kind === "movies" || g.kind === "records") {
+  if (g.kind === "wealth")
+    return (
+      <div className="pick">
+        <small>{clock(g)} · Quem tem a maior fortuna?</small>
+        {g.names.map((name, i) => (
+          <button
+            key={name}
+            disabled={busy}
+            onClick={async () => {
+              wait(true);
+              await send("bid", { roundId: g.roundId, cents: (i + 1) * 100 });
+              wait(false);
+            }}
+          >
+            {i ? "B" : "A"} · {name}
+            <small>{g.bios[i]}</small>
+          </button>
+        ))}
+      </div>
+    );
+  if (g.kind === "movies" || g.kind === "records" || g.kind === "weight") {
     const film = g.kind === "movies";
     const number = Number(value.replace(",", "."));
     const valid =
@@ -582,7 +737,7 @@ function Bid({ g, send }) {
         ? value.length === 4 &&
           number >= 1888 &&
           number <= new Date().getFullYear()
-        : Math.abs(number) < 1e9);
+        : (g.kind !== "weight" || number >= 0.01) && Math.abs(number) < 1e9);
     return (
       <form
         className="years"

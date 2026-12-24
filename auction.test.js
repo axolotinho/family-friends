@@ -12,10 +12,10 @@ function setup(settings) {
   manage(r, "start");
   return { r, players };
 }
-test("180 lotes sem repetição, sigilo, empate, lance duplicado", () => {
-  const { r, players } = setup({ total: 180, seconds: 0 });
+test("200 lotes sem repetição, sigilo, empate, lance duplicado", () => {
+  const { r, players } = setup({ total: 200, seconds: 0 });
   const ids = new Set();
-  for (let i = 0; i < 180; i++) {
+  for (let i = 0; i < 200; i++) {
     const g = gameView(r, true);
     assert.equal(g.price, undefined);
     assert.equal(g.remaining, null);
@@ -29,9 +29,9 @@ test("180 lotes sem repetição, sigilo, empate, lance duplicado", () => {
     assert.equal(gameView(r, true).winners.length, 3);
     manage(r, "advance", g.roundId);
   }
-  assert.equal(ids.size, 180);
+  assert.equal(ids.size, 200);
   assert.equal(gameView(r, true).phase, "final");
-  assert.equal(gameView(r, true).people[0].score, 180);
+  assert.equal(gameView(r, true).people[0].score, 200);
 });
 test("tempo, tema e ranking desativado", () => {
   const { r, players } = setup({ theme: "Animais", seconds: 10, rank: false });
@@ -97,15 +97,15 @@ test("Etarismo mantém os palpites em segredo até revelar o resultado", () => {
   assert.equal(gameView(r, true).phase, "final");
 });
 import { readFileSync, existsSync } from "node:fs";
-test("os oito temas do Leilão e os dois grupos de Etarismo têm imagens locais", () => {
+test("os nove temas do Leilão e os dois grupos de Etarismo têm imagens locais", () => {
   for (const [kind, groups, n] of [
-    ["leilao", 8, 20],
+    ["leilao", 9, 20],
     ["etarismo", 2, 30],
   ]) {
     const rows = JSON.parse(readFileSync(kind + ".json", "utf8"));
     assert.equal(
       new Set(rows.map((x) => x.id)).size,
-      kind === "leilao" ? 180 : groups * n,
+      kind === "leilao" ? 200 : groups * n,
     );
     const themes = new Set(rows.map((x) => x.tema));
     assert.equal(themes.size, groups);
@@ -176,16 +176,95 @@ test("Leilão combina Mercado com Carros e respeita o limite do conjunto", () =>
   assert.throws(() => toggle("inválido"));
   toggle("Mercado");
   toggle("Carros");
-  manage(r, "setup", { total: 180 });
+  manage(r, "setup", { total: 200 });
   assert.equal(r.game.total, 60);
   toggle("Mercado");
   assert.equal(r.game.total, 20);
   manage(r, "setup", { theme: "Misturado" });
-  assert.equal(r.game.maxRounds, 180);
+  assert.equal(r.game.maxRounds, 200);
   toggle("Mercado");
   toggle("Carros");
   manage(r, "setup", { total: 60 });
   manage(r, "start");
   assert.equal(new Set(r.game.deck.map((x) => x.id)).size, 60);
   assert.ok(r.game.deck.every((x) => ["Mercado", "Carros"].includes(x.tema)));
+});
+
+for (const [kind, count] of Object.entries({
+  auction: 200,
+  movies: 40,
+  age: 60,
+  records: 60,
+  weight: 60,
+  wealth: 409,
+})) {
+  test(kind + " • esgotamento, histórico em outra sala e reinício", () => {
+    const r = { s: { name: "Bia" } };
+    manage(r, "games");
+    manage(r, kind);
+    manage(r, "setup", { total: count, seconds: 0 });
+    manage(r, "start");
+    for (let i = 0; i < count; i++) {
+      const { item, roundId } = gameView(r, true);
+      assert.equal(item.valor, undefined);
+      if (kind === "wealth") {
+        assert.equal(item.choices[0].valor, undefined);
+        const correct = r.game.item.valor;
+        manage(r, "bid", { roundId, cents: (3 - correct) * 100 });
+        assert.deepEqual(r.game.winners, []);
+        const c = gameView(r, true).item.choices[0];
+        assert.ok(c.valor || c.faixa);
+        assert.ok(c.descricao);
+      } else manage(r, "reveal");
+      manage(r, "advance", roundId);
+    }
+    assert.equal(new Set(r.history[kind]).size, count);
+    manage(r, "again");
+    assert.equal(r.game.maxRounds, 0);
+    const next = { s: { name: "Ivo" }, history: structuredClone(r.history) };
+    manage(next, "games");
+    manage(next, kind);
+    assert.throws(() => manage(next, "start"));
+    manage(next, "resetSeen", kind);
+    assert.equal(next.game.maxRounds, count);
+    manage(next, "start");
+    assert.equal(next.history[kind].length, 1);
+  });
+}
+test("Quilomania e Fortuna têm fotos locais e gabaritos válidos", () => {
+  for (const file of ["quilomania", "fortuna"]) {
+    const rows = JSON.parse(readFileSync(file + ".json"));
+    for (const x of rows) {
+      assert.ok(
+        existsSync("imagens/" + x.imagem) && (x.valor > 0 || x.faixa) && x.nome,
+      );
+      if (file === "quilomania")
+        assert.ok(x.descricao && ["kg", "toneladas"].includes(x.unidade));
+      else assert.ok(x.ano && x.fonte && x.url.startsWith("https://"));
+    }
+  }
+});
+test("Fortuna mantém 30 perfis, descrições e duplas sem sobreposição", () => {
+  const rows = JSON.parse(readFileSync("fortuna.json"));
+  assert.equal(new Set(rows.map((p) => p.id)).size, 30);
+  assert.ok(rows.every((p) => p.descricao && p.id !== 48));
+  const r = { s: { name: "Gabi" } };
+  manage(r, "games");
+  manage(r, "wealth");
+  manage(r, "start");
+  for (const {
+    choices: [a, b],
+  } of r.game.deck) {
+    const min = (x) => x.minimo ?? x.valor;
+    const max = (x) => (x.semTeto ? Infinity : (x.maximo ?? x.valor));
+    assert.ok(min(a) > max(b) || min(b) > max(a));
+  }
+  const tv = gameView(r, true);
+  assert.deepEqual(
+    tv.bios,
+    tv.item.choices.map((c) => c.descricao),
+  );
+  assert.ok(
+    tv.item.choices.every((c) => !c.faixa && !c.fonte && c.valor === undefined),
+  );
 });
